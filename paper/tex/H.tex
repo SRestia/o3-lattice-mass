@@ -1,0 +1,266 @@
+\partstart{H}{Appendix H (Chinese)}{附录 H　真实观测给出的有限位移}
+\section*{\color{ink}1　同一匹配解与固定次数的方环}
+本附录证明正文由 (IV) 到 (X) 的推论。取正文给定的 $L,H$ 与匹配带。在每个 $\beta$ 允许的表示及全部满足 (IV) 和\par
+\begin{equation*}\displayfit{.994}{%
+|b-\beta|+\beta|r-1|+\max_i|c_i-\beta|\le C_L
+}\end{equation*}
+的解上同时估计。令 $M=F,B$ 分别代表平坦参考和热环，以下 $M$ 不作窗口长度。用微观单元作横向单位，热条每段时长为 $r/b$，纵向相互作用强度为 $br$。$K_i^M(s)$ 为包含初始化重置、再作 $s$ 次观测后的球面方向动能，$i=x,t$。裸值记作\par
+\begin{equation*}\displayfit{.994}{%
+a_x^F=a_t^F=\beta,\qquad a_x^B=b/r,\quad a_t^B=br.
+}\end{equation*}
+固定正整数 $s$（与正文的温度偏移不同），置\par
+\begin{equation*}\displayfit{.994}{%
+d=L^s,\quad m=\text{不小于 }(\log\beta)^6\text{ 的最小二幂},\qquad
+n=md,\quad p=2\pi/m,\qquad g=\beta^{-1/2}.
+}\end{equation*}
+此处 $g$ 是统一展开参数。下标 $s$ 的常数可依赖固定 $s,L$ 及共同带宽，$o_{\beta;s}(1)$ 表示固定 $s$ 后在上述所有表示、所有解上一致趋零。前 $s$ 步均有 $H_{N-h}=\beta+O_s(\log\beta)$、$K_i^M(h)=\beta+O_s(1)$。后者由单步有界改动及裸带宽。各次球面观测精度为 $\beta+O_s(1)$。实变量始终转回原 $v$，输入单位的观测精度乘 $R_{N-h}^2$。初始实精度在该单位是 $R_N^{-2}(\beta+O_s(1))$，且 $R_{N-h}^2/R_N^2=1+O_s(1/\beta)$。故各实观测精度也为 $\beta+O_s(1)$。\par
+在无缝方环上作前 $s$ 步，边长依次为 $mL^{s-h}$。每一步均可铺整块，所有权边距与窗口 $O_L(\log^2\beta)$ 小于各级周期的任意预定固定比例，$\beta$ 足大后逐层满足附录 B 的短提升条件。使用与原匹配轨道完全相同的观测精度、截断、修正与体相表。附录 B 的证明仅要求当前和下一周期，并不要求该试验环还能再铺 $N-s$ 层。因而 $K_i^M(s)$ \textbf{就是} (IV) 所用的数。绕行记录仍在环上，不参与提取。具体地，对 $0\le h\le s$，两种计算在第 $h$ 步读取同一层号 $N-h$，保留原 $R_{N-h}$ 与 $H_{N-h}$，不以 $s$ 重设初层。初值由附录 E §8 的体相提取相同。若至 $h<s$ 体相表相同，则下一步的观测精度和覆盖格上的逐锚运算相同。由附录 B (4)、(12)，两个环各自的长记录留在实际项与有界反项中，不能改变公共低阶部分。故重置后的体相表仍相同，归纳即得。\par
+各层点以其微观块中心 $X$ 标记，取 $h(X)=\cos(pX_i/d),\sin(pX_i/d)$ 两种测试。热条内沿连续横坐标也用此定义。令 $R(\phi)$ 是 $12$ 平面的转动，末层全部点取 $v=0,\ q=R(g\eta h)e_1$，所有末层整数取零。实代表区间以零为内点。相对于末层概率面积与实坐标 Lebesgue 测度记实际密度为 $P_s(h,\eta)$。计算\par
+\begin{equation*}\displayfit{.855}{%
+Y_s^M=\frac{-1}{g^2m^2p^2}\sum_{h=\cos,\sin}
+\left.\partial_\eta^2\log P_s(h,\eta)\right|_{\eta=0}.
+}\tag{H1}\end{equation*}
+常数密度因子无关。局部对数导数按比值定义，§3 证明分母非零。\par
+\section*{\color{ink}2　保留式和相同的谐和参照}
+令 $\mathfrak Q_{M,s}(a_x,a_t;\mathbf c;p)$ 为微观精度 $a$、逐级球面观测精度 $\mathbf c=(c^{(0)},\ldots,c^{(s-1)})$ 的谐和末层精度符号在 $pe_i$ 处的值除以 $p^2$。热条用 $a_x(-\partial_x^2)+a_tD_t$，在整数点取样，或先对端点间桥作附录 D 的 Schur 消元。$D_j$ 表示正差分 Laplacian，乘子为 $4\sin^2(k_j/2)$。全核周期化的 Fourier 消元恰给该有限周期上 (H1) 的谐和响应，因两测试平方和为一。记全部精度等于 $\beta$ 时的值为 $\mathfrak Q_0^M$，仍依赖 $s,p$，两个模型各用自己的参照。\par
+取 $a,\mathbf c$ 除以 $\beta$ 后在一附近的固定正紧带。将每一步的非主别名与观测噪声合并为 $R$，主频的中心相位去除后，末层符号可写成\par
+\begin{equation*}\displayfit{.994}{%
+\frac{D(p)}{|\widehat W(p)|^2+D(p)R(p)},\qquad
+D(p)=d^2K_{\rm mic}(pe_i/d).
+}\end{equation*}
+$K_{\rm mic}$ 含微观刚度，$W$ 是逐层取样积，$\widehat W(0)=1$，中心化后偶。观测噪声只以各 $1/c^{(h)}$ 乘后续取样行的平方范数进入 $R$。固定 $s$ 时非主项在原点邻域解析，热条可先用端点 Schur 核。故 $D(p)=a_i p^2+O_s(\beta p^4)$，$R=O_s(1/\beta)$，且这些估计对归一参数的固定阶导数成立。除以 $p^2$ 给\par
+\begin{equation*}\displayfit{.855}{%
+\mathfrak Q_{M,s}=a_i+O_s(\beta p^2),\quad
+\partial_{a_j}\mathfrak Q_{M,s}=\mathbf1_{i=j}+O_s(p^2),\quad
+\partial_{c^{(h)}}\mathfrak Q_{M,s}=O_s(p^2).
+}\tag{H2}\end{equation*}
+具体地，符号对 $R$ 的微分是 $-D^2/(|\widehat W|^2+DR)^2=O_s(\beta^2 p^4)$，而 $\partial_{c^{(h)}}R=O_s(\beta^{-2})$。形状对 $D$ 的主变分由 $a_i$ 计入，其余仍为四次零。此处使用的是两模型各自的全核，不能将 $\mathfrak Q_0^M$ 单独换成 $\beta$，因 $\beta p^2$ 发散。\par
+常场附近掩码全开，覆盖为一。球面旋转测试仅作用于球面项，高次规范槽的二阶导数为零。二次槽对两位移 $a,b'$ 的测试积给\par
+\begin{equation*}\displayfit{.994}{%
+\cos(p(a_i-b'_i))-\cos(pa_i)-\cos(pb'_i)+1
+=p^2a_i b'_i+O(p^4(|a|+|b'|)^4).
+}\end{equation*}
+仿射补偿消去主项，指数路径矩使商为 $O_s(p^2)$，折叠路径也满足上式。正则误差含绕行，在商中至多 $C_s H_{N-s}^{-2.05}t_{N-s}^{-2}p^{-2}=o_{\beta;s}(1)$。截断动能的误差至多 $C_s\beta p^{-2}e^{-c_L M_{N-s}}=o_{\beta;s}(1)$。保留动能的全核按\textbf{当前}形状重算自由历史，即上式 $a=K^M(s)$，各 $c^{(h)}=\sqrt{K_x^M(s)K_t^M(s)}$。这与真实观测逐级精度可以不同。两者各距 $\beta$ 至多 $C_s$，故 (H2) 的中值公式给\par
+\begin{equation*}\displayfit{.855}{%
+Y_s^M-\mathfrak Q_0^M=K_i^M(s)-\beta+o_{\beta;s}(1).
+}\tag{H3}\end{equation*}
+真实联合谐和积分则用 $a=a^M$ 和实际逐层 $\mathbf c$。同一中值公式给\par
+\begin{equation*}\displayfit{.855}{%
+\mathfrak Q_{M,s}(a^M;\mathbf c;p)-\mathfrak Q_0^M
+=a_i^M-\beta+O_s(p^2).
+}\tag{H4}\end{equation*}
+这两行只把 $O_s(1)$ 的精度改变量乘 $O_s(p^2)$。实场的谐和部分独立，对球面测试没有贡献。\par
+\section*{\color{ink}3　真实积分的有限体积展开}
+\subsection*{\color{ink}3.1　尾与光滑版本}
+在原始微观环及 $s$ 层归一观测中直接固定末层。起初只对最后观测的球面目标取导数。输入的中值点、回退分支和坏块不随目标改变，平坦相邻块的输出整数由拟合片确定。其余情形在末层目标靠近常场且实提升近零时，最短商距离整数唯一为零。故在末层开邻域得到光滑密度。前两阶 $\eta$ 导数至多损失 $C_s\beta^C m^C$ 乘总变差的界。保留式在该邻域至少两阶连续，故即使原等式先只在几乎处处成立，也可在所需片内逐点认同。\par
+先提出最大微观作用的常量，记 $D_*=(\log\beta)^K$，取固定 $K>20$。设每条微观边的输送后距离、各层实际观测噪声均 $\le gD_*$，每条热路径的四维驱动二进量 $N$ 均 $\le D_*$。距离允许用 $v$ 或其等价的 $R_{N-h}v$，固定倍率只改下式常数。任一条件失效时，积分连同在零的前两阶导数总绝对值至多\par
+\begin{equation*}\displayfit{.855}{%
+\exp\{-c_sD_*^2+C_s m^2\log\beta\}.
+}\tag{H5}\end{equation*}
+平坦参考用弦能和实高斯，必要时去掉平坦限制，逐边作几何高斯和。热条横边用附录 E (E.2) 的端点与大驱动同时衰减。对指定的大纵边，由主片 $|\Delta v|\le\pi/2$ 下\par
+$1-\Re(e^{i\Delta v}q\cdot q')\ge c(|\Delta v|^2+|q-q'|^2)$，以及实际路径距端点 $\le CgN$，沿路径积分的损失乘 $br$ 后至少为\par
+\begin{equation*}\displayfit{.994}{%
+c\beta r_e^2-C(N_1^2+N_2^2).
+}\end{equation*}
+这里 $r_e$ 是该列端点边长。取此不等式的小固定比例，用 (E.2) 吸收两份 $N^2$，并保留横向整数的高斯和。其余纵边去常量后的模至多一。每个观测即使回退仍是归一的球面弦高斯和实高斯。对前 $s-1$ 层放弃输出整数的后续限制，按给定输入的条件概率积分。末层有固定目标，先用密度 $\le C_s g^{-3}$ 每点，实噪声对同余类求和也有相同型尾。若指定大噪声，在相应位置保留高斯尾即可。总点数 $O_s(m^2)$，并界与上述导数损失包含在 (H5)。\par
+在这些条件内，微观边小排除曲率，沿一圈实差绝对和 $\le C_s mgD_*=o(1)$，故绕数为零。每个块直径 $O_s(gD_*)$，取值处于归一均值分支，邻块差同阶。逐级向上传递后再从末层常场向下锚定，可取所有层的点均距 $(e_1,0)$ 至多 $C_s gD_*$，所有整数在该片均为零。微观实线性相位沿时间精确望远镜。取光滑截止仅用被积的\textbf{端点及层变量}，在全体整数为零且上述距离界内为一，在其两倍外为零。其余积分用 (H5)。选截止时不要求对驱动或任何不连续判断取导数。\par
+\subsection*{\color{ink}3.2　共转变换与水平热测度}
+在所有层及水平路径作\par
+\begin{equation*}\displayfit{.994}{%
+q=\big(\sqrt{1-z^2}\cos(u+\epsilon h),
+\sqrt{1-z^2}\sin(u+\epsilon h),z\big),\qquad \epsilon=g\eta .
+}\end{equation*}
+球面面积元为 $du\,dz$，$u,z,v$ 按 $g$ 缩放，末层三个涨落皆零。$z$ 在本附录是球面的第三坐标。路径换元先用全局转动，最后才在小路径上用此坐标。热条水平方向记 $\sigma^2=r/b$，$Aq=e_3\times q$。去掉转角后的热测度在负对数中新增\par
+\begin{equation*}\displayfit{.855}{%
+\frac1{\sigma^2}
+\left(\epsilon\int h'(x)(Aq)\cdot\circ dq+
+\frac{\epsilon^2}{2}\int h'(x)^2|Aq|^2\,dx\right).
+}\tag{H6}\end{equation*}
+本式右侧 $q$ 是去掉转角的路径。图上 $(Aq)\cdot dq=(1-z^2)\,du$，$|Aq|^2=1-z^2$。\par
+给出条件路径下的证明。以 $dX$ 表示三维转动驱动。附录 E §1.2 的确定旋转换元给额外密度\par
+\begin{equation*}\displayfit{.994}{%
+\exp\{-\epsilon\sigma^{-1}\int h'\,dX_3
+-\epsilon^2(2\sigma^2)^{-1}\int (h')^2\,dx\}.
+}\end{equation*}
+设 $dU=q\cdot dX$，增添一个独立标量布朗运动 $B_0$，令 $dY=dX\times q+q\,dB_0$。此正交随机积分使 $(Y,U)$ 为标准四维布朗运动。Itô 式 $dq=\sigma(I-qq^\mathsf t)dY-\sigma^2 q\,dx$ 在球面上强唯一，故给定起点时 $U$ 独立于物理路径。由\par
+\begin{equation*}\displayfit{.994}{%
+dX_3=\sigma^{-1}(Aq)\cdot\circ dq+z\,dU
+}\end{equation*}
+（反对称性使 Stratonovich 修正为零），对 $U$ 条件积分即得 (H6)。此恒等式先在终点集合上成立，再按端点分解。微观所有顶点都积分，逐段几乎处处的端点等式已足够，首尾闭合不需在同一段规定两端相同。实际 $n>2$。即使有实提升与符号，常转动也与负号可交换。\par
+前两阶导数可在换元后计算。固定端点时，$\sigma^{-1}\int h'(Aq)\cdot\circ dq$ 是 $\int h'\,dX_3$ 给定物理路径后的条件均值。确定被积函数分部积分使后一随机量模 $\le C_s N$，故 Jensen 与 (E.2) 给前者的任意固定矩和小指数矩。由一次 Cauchy–Schwarz，与 $N>D_*$ 同现仍有 (H5) 型尾。导数落在端点截止时，必有端点离开内平台，按 §3.1 至少一个较小固定倍护栏失效。相关裕量可用第二次 Cauchy–Schwarz 保留，或对大纵边只取更小比例的上述损失。导数至多乘 $\beta,m$ 的固定多项式。因此截止的导数可略去，换元后在零求导即可再排除大驱动。重复取固定次矩并不改变 (H5) 的结论。\par
+\subsection*{\color{ink}3.3　小球展开与余项}
+对热条小路径用附录 E (E.4) 的端点换元，保留完整稳定子方向的桥和端值。该处的小参数是 $b^{-1/2}$，即本节 $g$ 乘归一比值。剖面半径在此取 $D_*$ 的足够大固定倍数，因 $gD_*\to0$，其解析构造仍成立。共同片内每条路径至一次是端点插值加 $\sigma$ 倍标准桥，稳定子在零阶独立。球面旁的切向标架可在固定的小图中光滑选取。所有 $g$ 的展开把各实际精度与 $\beta$ 的比值视为固定常数，允许它们事后随 $\beta$ 变化。\par
+为明确 (H6) 的随机积分也能这样展开，在一个单位段中令 $V_j(q)=e_j\times q$。对任意光滑时间系数乘图内解析一形式 $F$，相邻端点 $a,b'$ 取\par
+\begin{equation*}\displayfit{.994}{%
+\sigma(F_a V_j)(q_a)\,X_{ab'}^j+
+\sigma^2 V_i(F_a V_j)(q_a)\,\mathbb X_{ab'}^{ij}
+}\end{equation*}
+并对重复指标求和。由附录 E 的二级拼接和路径的一阶展开，二分前后误差\par
+$\le C(\rho^3|b'-a|^{3\nu}+\rho|b'-a|^{1+\nu})$，\par
+$\rho$ 控制缩放后驱动及其他小输入，$\nu>1/3$。第一项来自对 $F V_j$ 展开到一次后与二级交叉相消，第二项来自时间变化。逐层求和收敛，在较小复球一致解析，折线极限或 Itô 分段求和给同一 Stratonovich 积分。特别 $\int h'z^2\circ du$ 至少三次，$h'$ 及其再一阶导数均带 $O_s(p)$。端点换元中的桥加线性漂移由附录 E §1.1 同样控制，故在 (H6) 的两次外导中均有固定阶解析余量。\par
+零外角下的联合高斯是微观 Dirichlet 能量加上所有 $\|f_{j+1}-Qf_j\|^2$ 的加权和，$f_s=0$，各权为实际正比值，三种物理分量独立。热条的微观能量为连续横导数与纵差分的平方和，观测只取整数横坐标。固定 $s$ 时，仅保留每个末层块内的微观边及其中各层观测，端点矩阵已有正下界。对离散模型，这是有限矩阵，零能量使整块为常数，$Q1=1$ 再传到末层给零。热条每块保留最左至最右的 $d-1$ 个横向单位段及块内纵向能，$d=L^s\ge2$。按桥作最小化，Schur 补同理无零向量。各块自成有限端点矩阵，参数紧致给统一 $c_s$，全矩阵上界用分段线性插值。热条剩余桥的白化变量的精度块为 $I+\ell^2D_t/(\pi l)^2$，$l\ge1$，$\ell$ 在一附近。每行对数行列式之和有 $C_s\sum_l l^{-2}$ 界。$Z_0$ 为含各常量的零外角谐和积分，维数 $O_s(m^2)$ 的端点矩阵和每点固定次幂的归一因子给\par
+\begin{equation*}\displayfit{.994}{%
+e^{-C_sm^2\log\beta}\le Z_0\le e^{C_sm^2\log\beta}.
+}\end{equation*}
+在此高斯律中每个端点的方差有界。给定端点后，桥均值是端点插值加正弦系数 $O_s(l^{-3})$ 的线性修正，中心桥的白化平方根偏离恒等 $O_s(l^{-2})$。乘桥系数 $1/(\pi l)$ 后其一阶导数绝对可和，故修正的 $C^1$ 范数有一致次高斯尾（各模用高斯矩根界再用三角不等式）。附录 E 的桥尾与漂移估计给每行 $N$ 的次高斯尾。反向，若端点、桥及稳定子均在小固定倍 $D_*$ 内，(E.4) 的逆映射恢复全部小场护栏的平台。故有限阶高斯矩去掉这些护栏所犯的相对误差为任意幂小。\par
+把谐和项以外的局部负对数及其两次 $\eta$ 导数展开至 $g^2$，余项至多 $g^3\operatorname{poly}_s(D_*)$。在显式 $g^{-2}$ 的项先取分子至四次，$\log J_*$ 直接至二次。谐和外导只是有界次数的多项式。所有局部余项相加并指数化，因 $g\operatorname{poly}_s(D_*,m)=o(1)$，对积分及其两次导数的误差相对 $Z_0$ 仍为 $g^3\operatorname{poly}_s(D_*,m)$。使用 (H5) 并在分子分母提出同样常量，得到 $P_s(h,0)/Z_0=1+o_{\beta;s}(1)$。故对复值密度也能按幂相除、取对数导数。一次 $g$ 系数在全部缩放变量及 $\eta$ 同时反号时为奇，因每个噪声或相对量带一次 $g$，显式 $g^{-2}$ 不变，端点 Jacobian 亦按解析输入齐次展开。其二次外导积分为零。由于 $m^2p^2=4\pi^2$，余量在 (H1) 中为 $o_{\beta;s}(1)$。\par
+\section*{\color{ink}4　共转后的二阶系数}
+为控制位置求和，给所有微观端点及各层观测变量取微观位置。端点 Schur 核的指数行列矩由附录 D 给出。联合精度矩阵有 §3.3 的统一谱隙，按距一点的指数权 $e^{c_s\operatorname{dist}}$ 共轭引入 $O_s(c_s)$ 的算子扰动。取固定谱围道可得逆及逆平方根的指数行列矩。用独立白噪声经逆平方根生成端点。桥均值修正与平方根修正中，$(I+\ell^2D_t/(\pi l)^2)^{-1}$ 及其正平方根减恒等有 $O_s(l^{-2})$ 的时间指数行和，因 $4\ell^2/\pi^2<1$。故在任一固定矩中，去掉距一个局部顶点 $R$ 外的独立来源，端点及桥的 $C^1$ 修正误差为 $O_s(e^{-c_s R})$。未修正的独立桥本身只在该行。由 §3.2 的拼接界及附录 E 的解析展开，局部多项式顶点本身有同一固定矩误差。参数微分在同一略大带上满足同界。\par
+固定阶连通累积量的每锚点和及任意固定位置矩因此有 $C_s$ 界。删去顶点最小生成树的最长边，若其长度为 $r_*$，把各顶点的来源截于 $r_*/4$，两组独立使连通量为零，原值由多线性及 Hölder 至多 $C_s e^{-c_s r_*}$。顶点数固定，按 $r_*$ 定位只花固定幂。截断至小比例周期后，周期与无限体积的局部随机变量可用相同来源，核折叠余量也指数小，累积量差每锚点 $O_s(e^{-c_s m})$，除 $p^2$ 仍消失。\par
+设变换后负对数被积量为 $S$，含路径或桥密度及观测。写\par
+\begin{equation*}\displayfit{.994}{%
+S|_{\eta=0}=S_2+gS_3+g^2 S_4+\cdots,\quad
+\partial_\eta S|_0=A_0+gA_1+g^2 A_2+\cdots,\quad
+\partial_\eta^2 S|_0=E_0+gE_1+g^2 E_2+\cdots .
+}\end{equation*}
+与场无关的归一量略去。$S_2$ 是联合受限高斯。以常数阶相对参数作计算时，裸与观测的实际精度可先作为独立的固定比值，再令其趋一。\par
+下列四点是从全阶累积量简化至行列式计算的关键。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}$A_0$ 为线性项且为 $O_s(p^2)$。微观边上把 $\Delta h\,\Delta u$ 周期分部求和，得到二阶差分。横向热路径以 (H6) 分部积分得到 $h''$。块上 $h_{\rm parent}-Qh_{\rm child}=O_s(p^2)$ 因 $Q$ 保持中心。$A_1,A_2$ 都是 $O_s(p)$，所有角度差至少给一次差分。在桥展开中 $u/g$ 的首项以外若有高阶修正，乘上谐和一次导数也按分部积分只给 $O_s(p^2)$。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}$E_0$ 为常量。$E_1$ 在 Wilson 及观测上均为零，因 $u\mapsto-u,\ h\mapsto-h$ 与 $z\mapsto-z$ 对称。(H6) 中的二次项也无一次 $z$ 项。热条纵向唯一候选为常数倍 $i\sum_t\int (\Delta_t h)^2\Delta_t(v/g)\,dx$。两个测试的 $(\Delta_t h)^2$ 相加为与位置无关的常数，故相加后 $E_1=0$。这一消去是在与 $S_3$ 配对之前进行。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}负对数积分的二阶外导是 $\langle E\rangle-\operatorname{cum}(A,A)$，第二项用双线性，不能取复共轭。展开到 $g^2$ 后，除 $\langle E_2\rangle_2-\operatorname{cum}_2(A_1,A_1)$ 外，只可能有 $E_1,S_3$ 的连通项及次数组\par
+$(A_0,A_2),(A_0,A_1,S_3),(A_0,A_0,S_4),(A_0,A_0,S_3,S_3)$。\par
+第一项已消去，后四项每锚点至多 $O_s(p^3)$。下标 2 表示联合高斯。除以 $m^2p^2$ 后，只有前述两项存留。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}在这两项中每个 $h$ 因子皆以相对差或导数出现。可把各个相对差代为其锚点的线性斜率。两个相隔 $r$ 的锚点其斜率再统一，误差至多 $C_s p^2(1+|r|)$，连通和的相应矩有限。两种测试的斜率平方和为 $(p/d)^2$。所以可在每个局部顶点直接用\textbf{微观单位斜率}，最后把总量除以 $(md)^2$。这里只取局部线性化，未在无缝方环放一个全局非周期函数。\par
+在局部单位斜率下，微观边的一次角度流是常量乘差分，求和为零，水平热路径的线性流是端点差，亦相消。纵向虚实一次流只有恒定系数乘 $\Delta_t v$，同样望远镜。归一均值观测在这条大圆上恰取父块中心，失配为零。于是 $E_2$ 与 $A_1$ 只由物理作用的涨落二次项给出。更具体地，若物理斜率为 $\delta=g\eta$，涨落用缩放后变量 $X$，二次项写成 $\tfrac12 X^*(\mathcal K+\delta V+\delta^2 W)X$。这给 $A_1=X^*VX/2$ 和 $E_2=X^*WX$。路径中二阶以上坐标修正若乘线性流已由分部求和消失，面积与端点反解因子不含外角，(H6) 中的漂移已单独计入。对热条 $X$ 包括端点间的一次路径，其余稳定子方向在此阶不进入这两个顶点。由高斯二次矩公式，所求正是联合高斯精度关于微观斜率的系数\par
+\begin{equation*}\displayfit{.855}{%
+\frac{1}{n^2}[\delta^2]\log\det\mathcal K(\delta).
+}\tag{H7}\end{equation*}
+记号 $[\delta^2]$ 表示幂级数系数。高斯对数前的 $1/2$ 与二阶导数的 $2$ 抵消。对热条只取相对行列式的此阶系数，其迹公式在第 5 节绝对收敛，也可先在有限模态下做。由于没有谐和斜率的一阶驻点误差，未对任何真积分在固定非零 $\delta$ 作低温极限。\par
+以上保持各级相对参数为实际值。求和并除 $m^2p^2$ 后，含 $A_0$ 的余项为 $O_s(p)$，其余项对各精度比的微分在上述每锚点矩界中有相同的两份 $p$。故可在这个二阶系数内把所有精度比换成一，误差 $O_s(\beta^{-1})$。记得到的 (H7) 极限为 $A_i^M(s)$，则由 (H1)–(H4) 给\par
+\begin{equation*}\displayfit{.855}{%
+K_i^M(s)-a_i^M=A_i^M(s)+o_{\beta;s}(1).
+}\tag{H8}\end{equation*}
+这里 $O_s(p)$、精度比误差、护栏尾及 $g\operatorname{poly}_s(D_*,m)$ 全由带宽一致控制。特别不需要匹配解随 $\beta$ 连续或具有任何预先给定的常数阶极限。\par
+\section*{\color{ink}5　受限高斯的迹与观测噪声}
+令\par
+\begin{equation*}\displayfit{.994}{%
+D_i=4\sin^2(k_i/2),\qquad \lambda_F=D_x+D_t,\qquad
+\lambda_B=k_x^2+D_t .
+}\end{equation*}
+两种动量积分 $\int_F,\int_B$ 均除以 $(2\pi)^2$，第一种在 $[-\pi,\pi)^2$，第二种在 $\mathbb R\times[-\pi,\pi)$。令 $C_M$ 为含 $s$ 层观测且末层固定为零时，微观单分量的协方差。下文 $\mathrm{tr}$ 表示除以微观面积的迹，在周期极限下取值。\par
+\textbf{微观精度。} 对一条方向 $i$ 的 Wilson 边，精度相对于零斜率的变化在 $u$ 上为 $(\cos\delta-1)D_i$，在 $z$ 上为 $2(\cos\delta-1)$。这是展开\par
+$1-\sqrt{1-z_y^2}\sqrt{1-z_x^2}\cos(\delta+\Delta u)-z_yz_x$ 后所得。热条横向由 (H6) 只有 $z$ 的 $-\delta^2$。热条纵向乘 $e^{\pm i\Delta v}$，$z$ 与离散相同，$(u,v)$ 子块的变化为\par
+\begin{equation*}\displayfit{.994}{%
+D_t\begin{pmatrix}
+\cos\delta-1 & \pm i\sin\delta\\
+\pm i\sin\delta&\cos\delta-1
+\end{pmatrix}.
+}\end{equation*}
+符号不影响平方项。观测精度无 $\delta$ 一次变化，故由\par
+$[\delta^2]\log\det(K+\delta V+\delta^2 W) =\operatorname{Tr}(K^{-1}W)-\tfrac12\operatorname{Tr}(K^{-1}V K^{-1}V)$\par
+得到 (H7) 中来自微观精度的部分\par
+\begin{equation*}\displayfit{.855}{%
+\begin{array}{ll}
+F,i &-\mathrm{tr}\, C_F-\tfrac12\mathrm{tr}(C_F D_i),\\
+B,x &-\mathrm{tr}\, C_B,\\
+B,t &-\mathrm{tr}\, C_B-\mathrm{tr}(C_B D_t)
++\mathrm{tr}(C_B D_t C_B D_t).
+\end{array}
+}\tag{H9}\end{equation*}
+最后正号来自 $i^2=-1$。实提升和球面在零斜率极限具有相同协方差。计算中不要求 $C_M$ 对微观单步平移不变。\par
+\textbf{观测消元。} 在第 $h$ 层 $0\le h<s$ 以子格为单位，块内位移为 $a$，权为 $Q(a)$。设\par
+$c_h(\delta)=\sum_a Q(a)\cos(\delta L^h a_i)$。\par
+将球面均值投影至父点的两个单位切向，再除均值长度，得到精确线性化的观测行\par
+\begin{equation*}\displayfit{.855}{%
+Q_h^\parallel(a;\delta)=Q(a)\frac{\cos(\delta L^h a_i)}{c_h(\delta)},\qquad
+Q_h^\perp(a;\delta)=\frac{Q(a)}{c_h(\delta)} .
+}\tag{H10}\end{equation*}
+实提升行无变化。固定一种切向。各级观测噪声为独立方差一的高斯。令 $R(\delta)$ 为 $s$ 次相应观测行复合成的一行，$\tau(\delta)$ 为噪声传播到末层的方差。不同父格支撑不交，故\par
+\begin{equation*}\displayfit{.994}{%
+\tau(\delta)=\sum_{j=0}^{s-1}\prod_{h=j+1}^{s-1}
+\|Q_h(\cdot;\delta)\|_2^2 .
+}\end{equation*}
+记 $R=R(0),\ \tau=\tau(0),\ \alpha=\sum Q(a)^2<1$。有\par
+$1\le\tau\le(1-\alpha)^{-1},\ \|R\|_2^2=\alpha^s,\ \sum R=1$。\par
+以点表示 $d^{-2}[\delta^2]$。由 $\sum_{h<s}L^{2h}/d^2\le 1/(L^2-1)$ 得\par
+\begin{equation*}\displayfit{.855}{%
+|\dot R(x)|\le C_L R(x),\qquad |\dot\tau|\le C_L.
+}\tag{H11}\end{equation*}
+每层端点的归一高斯核只平移均值，归一因子不含 $\delta$。故把前 $s-1$ 个观测变量积分掉时，末层固定零产生的全部因子就是方差 $\tau(\delta)$、均值 $R(\delta) f$ 在零的密度。这里 $f$ 表示微观场。\par
+\textbf{每个末层动量一个秩一修正。} 取 $\xi\in[-\pi,\pi)^2$，令 $k=(\xi+2\pi j)/d$，$j\in\mathbb Z^2$ 遍历对应模型动量域内全部别名。记\par
+\begin{equation*}\displayfit{.994}{%
+f_M(k)=1/\lambda_M(k),\quad
+a_M(k)=d^{-1}\widehat R(k),\quad
+S_M=\tau+\sum_k|a_M(k)|^2 f_M(k),\quad
+T_M=\sum_k|a_M(k)|^2 f_M(k)^2 .
+}\end{equation*}
+横向连续时 $\widehat R$ 在横坐标以 $2\pi$ 周期重复，因观测只在整数取样。行以某个子格原点计坐标，不影响模。归一傅里叶基的因子 $d^{-1}$ 来自微观和末层面积的平方根比。下文可略去零测集 $\xi=0$，或先在微观精度加同一正数再取零。对 $\xi\ne0$，有\par
+\begin{equation*}\displayfit{.855}{%
+C_M=\operatorname{diag}(f_M)-
+\frac{f_M a_M^* a_M f_M}{S_M}.
+}\tag{H12}\end{equation*}
+连续横坐标的公式由独立高斯 Fourier 系数对取样线性泛函条件化得到，$\sum f_B$ 在每个非零 $\xi$ 有限。(H12) 是正的算子，逐纤维迹再乘 $d^{-2}$ 并对 $\xi$ 作归一平均就是 $\mathrm{tr}$。先固定 $s$ 后，受限协方差有谱隙对应的一致上界。热条高横频的迹可由 $C_B\le\operatorname{diag}(f_B)$ 控制。这也说明周期取极限时，单个 $\xi=0$ 纤维无权重。\par
+对 $\mathrm{tr}(C_M D_i)$（$B$ 只需 $i=t$），$D_i^{1/2}C_M D_i^{1/2}$ 是正压缩，其与自由值之差为秩至多一的正算子或其相反数，故取迹的损失不超过一。平方迹的损失至多二，由 $\operatorname{Tr}(P^2-Q^2)=\operatorname{Tr}((P-Q)(P+Q))$ 即得。故 (H9) 中所有含 $D_i$ 项可代入无约束传播子，误差 $O(d^{-2})$。\par
+对无导数的传播子项必须\textbf{先相减}。把热条别名按 $k_x\bmod 2\pi$ 折回 $F$ 的动量域。公共代表上\par
+\begin{equation*}\displayfit{.994}{%
+f_B-f_F=O(1),\qquad
+f_B^2-f_F^2=O(f_B+f_F).
+}\end{equation*}
+其它横向别名及其平方的和均为 $O(1)$。离散 Parseval 给出对每个 $\xi$\par
+$d^{-2}\sum_{k\in F}|\widehat R(k)|^2=\alpha^s$，对 $\dot R$ 同样有 $C_L\alpha^s$ 的上界。于是\par
+\begin{equation*}\displayfit{.994}{%
+|S_B-S_F|\le C_L\alpha^s,\qquad |T_B-T_F|\le C_L(S_B+S_F).
+}\end{equation*}
+另有 $d^{-2}T_M/S_M^2\le C_L$。确切地说，除最靠近原点的主别名外 $f_M\le C d^2$，故它们对 $d^{-2} T_M$ 的和至多 $C S_M$。主别名在 $|\xi|\ge c>0$ 时同样成立，余下小球中由 $R$ 支撑直径 $O(d)$、非负且和一，得 $|\widehat R(\xi/d)|\ge1/2$。此时用 $S_M\ge |a_M|^2 f_M$ 即得所需界。因此\par
+\begin{equation*}\displayfit{.855}{%
+d^{-2}\left|T_B/S_B-T_F/S_F\right|
+\le C_L(d^{-2}+\alpha^s),
+\quad
+\mathrm{tr}(C_B-C_F)
+=\left(\int_B f_B-\int_F f_F\right)+O_L(d^{-2}+\alpha^s).
+}\tag{H13}\end{equation*}
+这里 $\mathrm{tr}(C_B-C_F)$ 指两种归一迹之差。右端两个积分共同删去原点邻域后再取极限。\par
+\textbf{观测行变化本身。} 此项由固定微观精度、只改 (H10) 来算。每个切向在一个末层动量下，末层输出密度的方差为 $S_M(\delta)$，故 (H7) 给出的每微观面积贡献是 $\dot S_M/S_M$ 的归一 $\xi$ 平均。$d^{-2}$ 已在点记号里。用 (H11) 和刚才的 Parseval 得\par
+\begin{equation*}\displayfit{.994}{%
+|\dot S_B-\dot S_F|\le C_L\alpha^s,\qquad
+|\dot S_M|\le C_L(1+\log d)S_M .
+}\end{equation*}
+第二个估计的主别名由 $|\widehat{\dot R}|\le C_L$ 和原点小球内 $|\widehat R|\ge1/2$ 得到。\par
+其它别名在公共动量域用\par
+$d^{-2} f_M\le C/(1+|j|^2)$\par
+和\par
+$|\widehat R\,\widehat{\dot R}|\le C_L$，求和至 $|j|\le C d$ 至多 $C_L(1+\log d)$。折回所余的热条尾有界。因此\par
+\begin{equation*}\displayfit{.855}{%
+|\dot S_B/S_B-\dot S_F/S_F|
+\le C_L (1+\log d)\alpha^s .
+}\tag{H14}\end{equation*}
+(H13)–(H14) 表明观测噪声和观测行的修正不能单独丢掉，但两模型的差趋零。\par
+\section*{\color{ink}6　两条有限位移}
+记 $J$ 为两传播子在共同截断下的积分差，$U,V$ 为两个标量积分。此处 $J$ 与单步参数 $H_j$ 分开，$U,V$ 与附录 P 的半线函数分开。具体为\par
+\begin{equation*}\displayfit{.994}{%
+J=\int_B\frac1{\lambda_B}-\int_F\frac1{\lambda_F},\qquad
+U=\int_B\frac{D_t}{\lambda_B},\qquad
+V=\int_B\frac{D_t^2}{\lambda_B^2}.
+}\end{equation*}
+取 $s$ 固定、$\beta\to\infty$，由 (H9)–(H14) 以及 $\int_F D_i/\lambda_F=1/2$ 得\par
+\begin{equation*}\displayfit{.855}{%
+\begin{aligned}
+K_x^B(s)-K_x^F(s)&=b/r-\beta+\tfrac14-J
++O_L(d^{-2}+(1+\log d)\alpha^s)+o_{\beta;s}(1),\\
+K_t^B(s)-K_t^F(s)&=br-\beta+\tfrac14-J-U+V
++O_L(d^{-2}+(1+\log d)\alpha^s)+o_{\beta;s}(1).
+\end{aligned}
+}\tag{H15}\end{equation*}
+令 $a=2|\sin(k_t/2)|$。横向连续传播子及其平方的归一积分分别为 $1/(2a),1/(4a^3)$，离散传播子积分为 $1/(a\sqrt{4+a^2})$，后式由半角代换可得。因原点的差有界，可先折回再用 Fubini。故 $U=2/\pi,\ V=1/\pi$，且\par
+\begin{equation*}\displayfit{.994}{%
+J=\frac1{2\pi}\int_0^{\pi/2}
+\frac{1-(1+\sin^2 y)^{-1/2}}{\sin y}\,dy
+=\frac{\log2}{4\pi}.
+}\end{equation*}
+最后一步在根号内将 $\sin^2 y$ 换成 $z\sin^2 y$，积分对 $z$ 的导数为 $1/(2(1+z))$。\par
+最后取每个 $\beta$ 全部匹配解的上确界。对同一组裸参数 $(b,r,c_x,c_t)$，只在证明中改变试验深度 $s$，始终读该轨道的第 $s$ 个系数。由 (IV) 与 (H15) 对每个固定 $s\ge1$ 得\par
+\begin{equation*}\displayfit{.994}{%
+\begin{aligned}
+\limsup_{\beta\to\infty}\ \sup_{\text{匹配解}}
+\max\!\big\{&|b/r-\beta+\tfrac14-J|,\,
+|br-\beta+\tfrac14-J-U+V|\big\}\\
+&\le C_L\rho^s+C_L\big(L^{-2s}+(1+s\log L)\alpha^s\big).
+\end{aligned}
+}\end{equation*}
+两项中的 $C_L$ 都与 $s$ 无关。左端不含 $s$，令 $s\to\infty$ 得零。相减得 $b(r-r^{-1})=1/\pi+o(1)$。取平均用 $b(r+r^{-1})/2=b+O_L(\beta^{-1})$，于是\par
+\begin{equation*}\displayfit{.855}{%
+\boxed{\displaystyle
+\beta(r-1)=\frac1{2\pi}+o(1),\qquad
+\beta-b=\frac14-\frac{1+\tfrac12\log 2}{2\pi}+o(1).}
+}\tag{X}\end{equation*}
+本推导只使用同一体相的局部保留表示和 (IV)，不对大矩形两种配分的近似等式取导数，也不假设热环的谱常数。\par

@@ -1,0 +1,75 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{xeCJK,amsmath,amssymb,graphicx,booktabs,geometry,fancyhdr,xcolor}
+\usepackage[unicode,bookmarksopen=true,bookmarksopenlevel=0]{hyperref}
+\geometry{left=23mm,right=23mm,top=25mm,bottom=24mm,headheight=16pt}
+\IfFontExistsTF{SimSun}{\setCJKmainfont[BoldFont=SimHei]{SimSun}}{\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}}
+
+
+\xeCJKsetup{CJKmath=true}
+\providecommand{\mathscr}{\mathcal}
+\definecolor{ink}{HTML}{142F43}
+\definecolor{sea}{HTML}{006862}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={Low-temperature asymptotics of the exponential mass in the square-lattice O(3) model},pdfauthor={Shuo Zhang}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}SHUO ZHANG\quad / \quad SQUARE-LATTICE O(3)}
+\fancyhead[R]{\small\sffamily\color{sea}\nouppercase{\leftmark}}
+\fancyfoot[C]{\thepage}
+\setlength\parindent{0pt}\setlength\parskip{4pt plus .8pt minus .8pt}
+\linespread{1.16}
+\setcounter{secnumdepth}{-1}
+\setcounter{tocdepth}{0}
+\emergencystretch=5em
+\tolerance=2000
+\raggedbottom
+\newsavebox{\formula}
+\newcommand{\displayfit}[2]{\sbox{\formula}{$\displaystyle #2$}\ifdim\wd\formula>#1\linewidth\typeout{Fit: \the\wd\formula\space on input line \the\inputlineno}\resizebox{#1\linewidth}{!}{\usebox{\formula}}\else\usebox{\formula}\fi}
+\newcommand{\partstart}[3]{\clearpage\phantomsection\hypertarget{#1}{}\label{entry#1}\pdfbookmark[0]{#2}{part#1}\markboth{#2}{}\noindent{\color{sea}\sffamily\bfseries #2}\par\medskip{\LARGE\bfseries\color{ink}#3\par}\medskip}
+\begin{document}
+\thispagestyle{empty}
+{\color{sea}\sffamily\bfseries MATHEMATICAL PHYSICS\hfill PREPRINT \quad 21 DECEMBER 2026}\par
+\vspace{2mm}{\color{sea}\hrule height .9pt}\vspace{8mm}
+{\fontsize{21}{26}\selectfont\raggedright\bfseries\color{ink}Low-temperature asymptotics of the\\exponential mass in the\\square-lattice \(O(3)\) model\par}
+\vspace{4mm}
+{\large Shuo Zhang}\hspace{1em}Independent researcher\quad\href{https://orcid.org/0009-0001-3612-7703}{0009-0001-3612-7703}\par
+\vspace{6mm}
+\textbf{Abstract.} We study the classical nearest-neighbor Heisenberg model on the square lattice in zero field, with unit spins and each undirected bond counted once. In the periodic thermodynamic limit let \(m(\beta)\) denote the axial exponential decay rate of the spin two-point function, in original lattice units. We give an argument for the low-temperature asymptotic
+\[
+ m(\beta)\sim\frac{8}{e}\sqrt{32}\,e^{\pi/2}\,(2\pi\beta)e^{-2\pi\beta}
+ \qquad(\beta\to\infty).
+\]
+The coefficient is the physical prediction of Hasenfratz, Maggiore and Niedermayer in the lattice normalization recorded by Caracciolo, Edwards, Pelissetto and Sokal. The proof compares parity sectors at two time lengths, estimates their spectral separation using a paired gas, and determines the finite coupling shift that survives in the prefactor.\par
+\medskip
+\textbf{Dependencies.} The argument uses specified results from the OpenAI preprints [O3], [Pole] and [Sharp], and develops the comparison method of [O4] for three components. The cited results have not been independently re-proved here. See Section 7.2 for the versions and scope of use.\par
+\medskip
+\textbf{AI assistance.} Shuo Zhang directed the project and made the research and publication decisions. OpenAI GPT models developed and wrote the argument. Anthropic Claude models reviewed the manuscript in separate sessions. This is an AI-assisted preprint. Internal checks do not constitute external peer review or formal verification.\par
+\vfill
+{\small\color{ink}Version 1.0\quad\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}\hfill\href{https://github.com/SRestia/o3-lattice-mass}{github.com/SRestia/o3-lattice-mass}}
+
+\clearpage\markboth{Contents}{}\section*{Contents}
+\noindent\hyperlink{main}{\makebox[2.8em][l]{\textbf{1--7}}Main text (English)}\dotfill\pageref{entrymain}\par
+\noindent\hyperlink{zh}{\makebox[2.8em][l]{\textbf{zh}}Main text, Chinese original}\dotfill\pageref{entryzh}\par
+\noindent\hyperlink{A}{\makebox[2.8em][l]{\textbf{A}}Reflection and contraction}\dotfill\pageref{entryA}\par
+\noindent\hyperlink{B}{\makebox[2.8em][l]{\textbf{B}}Finite rings and the bulk}\dotfill\pageref{entryB}\par
+\noindent\hyperlink{C}{\makebox[2.8em][l]{\textbf{C}}Integration and regrouping}\dotfill\pageref{entryC}\par
+\noindent\hyperlink{D}{\makebox[2.8em][l]{\textbf{D}}Free kernels}\dotfill\pageref{entryD}\par
+\noindent\hyperlink{E}{\makebox[2.8em][l]{\textbf{E}}Initial heat strips}\dotfill\pageref{entryE}\par
+\noindent\hyperlink{G}{\makebox[2.8em][l]{\textbf{G}}Spin spectrum}\dotfill\pageref{entryG}\par
+\noindent\hyperlink{H}{\makebox[2.8em][l]{\textbf{H}}Finite coupling shift}\dotfill\pageref{entryH}\par
+\noindent\hyperlink{K}{\makebox[2.8em][l]{\textbf{K}}Local integration}\dotfill\pageref{entryK}\par
+\noindent\hyperlink{P}{\makebox[2.8em][l]{\textbf{P}}Scalar equation}\dotfill\pageref{entryP}\par
+\noindent\hyperlink{S}{\makebox[2.8em][l]{\textbf{S}}Paired spectrum}\dotfill\pageref{entryS}\par
+\noindent\hyperlink{T}{\makebox[2.8em][l]{\textbf{T}}Terminal comparison}\dotfill\pageref{entryT}\par
+\input{tex/main}
+\input{tex/zh}
+\input{tex/A}
+\input{tex/B}
+\input{tex/C}
+\input{tex/D}
+\input{tex/E}
+\input{tex/G}
+\input{tex/H}
+\input{tex/K}
+\input{tex/P}
+\input{tex/S}
+\input{tex/T}
+\end{document}

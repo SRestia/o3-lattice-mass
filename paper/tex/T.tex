@@ -1,0 +1,269 @@
+\partstart{T}{Appendix T (Chinese)}{附录 T　实提升的终层积分与两种时长}
+这里证明从四动能匹配到粒子数奇偶扇区算子范数的转换。论证沿用 OpenAI, \emph{Exact mass asymptotics for the two-dimensional O(4) lattice model}（2026 年 10 月 5 日稿）§§9.3–9.6、11 的方法。下面在 $S^2$ 上证明所需的替换、实提升反射正性与覆盖比较。OpenAI, \emph{The canonical massive continuum limit of the two-dimensional O(3) model}（2026 年 10 月 4 日稿）命题 7.1、推论 7.5 和引理 13.2 处理普通球面标准终层环，其有界长宽比假设不用于这里的长矩形。\par
+\section*{\color{ink}T.1　输入及结论}
+固定足够大的二幂 $L$ 及随后选定的 $H$。$\beta\to\infty$，$N\asymp\beta,\ a=L^{-N}\asymp_{H,L}\beta e^{-2\pi\beta}$。取二幂 $w\asymp\beta(\log\beta)^2$、$t\asymp\sqrt\beta(\log\beta)^4$，用 $u=t,2t$，$X=w/a,\ n_u=u/a$。终层矩形 $\Lambda$ 的周期为 $w,u$，$V=wu$。初始矩形的周期为 $X,n_u$。时间方向有符号缝 $\eta=\pm1$。上标 $Q,F,B$ 分别为 Wilson 球面、平坦实提升参考、热环模型。$\ell=0,1$ 表时间两缝的半和、半差，即\par
+\begin{equation*}\displayfit{.994}{%
+Z_\ell(u)=\tfrac12\sum_{\eta=\pm1}\eta^\ell Z_\eta(u).
+}\end{equation*}
+用正文的同一组 $b=\beta+O_L(1)$、$r=1+O_L(\beta^{-1})$、$c_x,c_t=\beta+O_L(1)$ 作两时长、两缝的局部变换。$H_j=H+j(\log L)/(2\pi)$，$R_j=\sqrt{\beta/H_j}$，实变量为 $z=R_j v$，单点测度为球面概率乘 $dz$，基本区间长 $\pi R_j$。初始参考球面为耦合 $\beta$ 的 Wilson 权，实权为\par
+$\exp[-\tfrac12\sum_e c_{\mathrm{dir}(e)}(d_ev+\pi k_e)^2]$，要求整一阶上链 $k$ 平坦。正时间方向与热环的 $G_j\cdot\overline{G_{j+1}}$ 一致，从第 $j+1$ 行指向第 $j$ 行。参考中还可乘 $\exp(i\varphi\sum_{e_t}(d_ev+\pi k_e))$，其配分记为 $Z^F_\eta(\varphi;u)$。下文先用 $\varphi=0$ 观察。若初值把每点常数从上述定义移出，计入相应体积标量即可。\par
+假定正文的局部表示和匹配结论，即终层四个动能相同，规范系数、正则项和覆盖的带权差为 $O_H(\rho^N)$，某个固定 $\rho<1$。正历史自由核差为 $O_L(L^{-N})$，在启用行所需的指数矩内成立。还用到曲率受限帽和各步观测的精确、局部、反射协变性质。这里先推出某个共同实标量 $\mathfrak s$ 和各时长对应的实相位参数 $\varphi$ 满足\par
+\begin{equation*}\displayfit{.855}{%
+Z^B_\eta(u)=e^{\mathfrak s X n_u}
+\left[ Z^F_\eta(\varphi;u)+O(e^{-c\beta})Z^F_+(0;u)\right] .
+}\tag{T.1}\end{equation*}
+随后使用附录 G (G17)–(G18) 的普通球面谱推论和附录 P §P.1.1 的热环正迹公式，即\par
+\begin{equation*}\displayfit{.855}{%
+\begin{aligned}
+&m(\beta)/a=O(1),\quad
+\log(Z^Q_1(u)/Z^Q_0(u))=-u\,m(\beta)/a+o(t),\quad
+2\log Z^Q_0(t)-\log Z^Q_0(2t)=o(1),\\
+& Z^B_\ell(u)=\operatorname{Tr}\mathcal T_\ell^{\,n_u},\qquad
+\mathcal T_\ell\ge0,\quad 0<\operatorname{Tr}\mathcal T_\ell^{\,n_t}<\infty .
+\end{aligned}
+}\tag{T.2}\end{equation*}
+$\mathcal T_\ell$ 为同一空间周长 $W=Xr/b$ 下粒子数与 $\ell$ 同奇偶的直和，两时长不变。由此以 $\tau_\ell=\|\mathcal T_\ell\|$ 得\par
+\begin{equation*}\displayfit{.855}{%
+m(\beta)=\log\tau_0-\log\tau_1+o(a).
+}\tag{T.3}\end{equation*}
+\section*{\color{ink}T.2　终层的支撑与积分界}
+本附录写 $P=\pi R_0,\ M=\lceil\log^2 H\rceil,\ p_0=(\log H)^{P_0},\ t_0=p_0/\sqrt H$。$P$ 只需正下界，允许随 $\beta$ 发散。令 $\zeta=(q,z,k)$，$\nu$ 为各点球面概率及 $[0,P)$ 的 Lebesgue 测度、每条无向边选定一次方向的整数计数之积。反向取负。记\par
+\begin{equation*}\displayfit{.994}{%
+u_e=d_e z+Pk_e,\quad r_e^2=u_e^2+|q_y-(-1)^{k_e}\eta_e q_x|^2,\quad
+D(\zeta)=\{e:r_e>t_0\},\qquad \mathcal F=\{dk=0\}.
+}\end{equation*}
+$\eta_e$ 在一条时间截面上为 $\eta$，其余为一。$u_e$ 是增量，与时长 $u$ 不同。\par
+去掉体积标量和全局时间相位，记两终层密度为 $e^{X_B}\Xi_B$、$e^{X_F}\Xi_F$，略去缝下标。$F$ 的观测把平坦输入送到平坦输出，保持两绕数。事实上在覆盖格按平坦整数累加提升，每块观测输出按同一提升取值，输出还原至基本域时相邻块片差恰为拟合整数。沿一个周期累加，块内的片移相消，留下原绕数。没有相位的 $F$ 可全程取实，各步用实积分、实幂级数和实对称重置，$X_F$ 为实数，完整密度非负，支撑于 $\mathcal F$。$B$ 的标量为实，传播相位系数 $\theta$ 也为实。因为 $(v,k)\mapsto(-v,-k)$ 使 $G=e^{iv}q$ 变成共轭，热核、观测和整数规则与此对合相容，体相对数级数保留共轭对称，实一次系数纯虚。对 $F$ 可再用独立实取负对称消去一次项。\par
+将非负直接项和第二平方行按无向边归在一起，写\par
+\begin{equation*}\displayfit{.994}{%
+X_F=-\sum_e Y_e+\mathcal R,\qquad Y_e\ge D_e^{\rm dir}\ge
+c_L H\min(r_e^2,t_0r_e).
+}\end{equation*}
+$D_e^{\rm dir}$ 为实际直接项。每行以及是否启用的全体测试在距该边 $D_1=C_L M$ 内，只测试有限数值模板、模板中的指定运输路和固定邻域，故该半径与实变量大小无关，方向反射使 $Y_e$ 作为整行重编号。启用的第二行在真图的增量上用 $r_f\le t_0 e^{\operatorname{dist}(e,f)/R_*}$，故由自由核指数矩其平方能至多 $C_L Ht_0^2$。若 $\zeta,\zeta'$ 只在 $k_0$ 点及其关联整数上不同，便有\par
+\begin{equation*}\displayfit{.855}{%
+|\mathcal R|\le C_L V,\qquad
+|\mathcal R(\zeta)-\mathcal R(\zeta')|\le C_L k_0 .
+}\tag{T.4}\end{equation*}
+确实，掩码内每条腿模至多 $C t_0$ 乘路径长度。三次以上带动能的项、二次及以上无此因子的项逐锚绝对和至多 $C_L(Ht_0^3+t_0^2)$，带短补偿的原包也由路径指数控制。改一处，只需枚举其命中支撑，规范包多固定路径幂，正则项锚只可能在半径 $C_L M s$ 内。后者按载荷求和给 $C_L M^2 H^{-2.05}$。这些界随 $H$ 大保持有界，掩码跳变直接用两端绝对价。\par
+覆盖标签 $\lambda$ 的支撑 $P_\lambda$ 含读整数的两个端点以及所有正反判断，$|P_\lambda|\le C_L M^2s_\lambda$，清单 $J_\lambda$ 非空且固定，完整和要求清单无交并成 $D$、支撑两两不交。以共同表、缺项零权记\par
+\begin{equation*}\displayfit{.994}{%
+b_\lambda=\|\kappa_{\lambda,B}\|_\infty+\|\kappa_{\lambda,F}\|_\infty,\qquad
+d_\lambda=\|\kappa_{\lambda,B}-\kappa_{\lambda,F}\|_\infty .
+}\end{equation*}
+由匹配、共同启用模板和完整支撑帽，\par
+\begin{equation*}\displayfit{.855}{%
+\begin{aligned}
+\sup_x\sum_{P_\lambda\ni x}e^{64s_\lambda} b_\lambda&\le C e^{-p_0^{1/4}},\\
+\|X_B-X_F\|_\infty&\le C_H V e^{-c_H\beta},\qquad
+\sup_x\sum_{P_\lambda\ni x}e^{2s_\lambda} d_\lambda
+\le C_H e^{-c_H\beta}.                                           
+\end{aligned}
+}\tag{T.5}\end{equation*}
+无界直接项由动能完全匹配逐条相同。其余行的历史差用相同启用条件和指数行和，正则与规范差用上述掩码内估计。终层差范数中的 $\sqrt H$ 倍数只进入 $C_H$。这里 (T.5) 的上确界包括非平坦构形，按覆盖和之外的指数计算。也可直接对 $B$ 端用 (T.4) 的逐锚绝对界，第二平方行非负，得 $\operatorname{Re}X_B\le-\sum_e D_e^{\rm dir}+C_LV$。故 (T.6) 的积分上界同样控制 $B$ 端非平坦部分去掉覆盖后的模，另乘 $e^{C_LV}$。\par
+记 $Z_*=\int_{\mathcal F} e^{X_F}\Xi_F\,d\nu$ 取无缝。供以后反复使用的积分界为\par
+\begin{equation*}\displayfit{.855}{%
+Z_*\ge P e^{-C_L V\log H},\qquad
+\int e^{-\delta\sum_e D_e^{\rm dir}}\,d\nu\le P e^{C_L V\log H},
+\qquad \delta\in[(\log H)^{-12},1].
+}\tag{T.6}\end{equation*}
+下界在零绕数片，根的实坐标自由取基本区间，其余点在同一提升内距根 $cH^{-1/2}$ 以内，球面也取此半径。归约诱导整数且不重复，局部体积至少 $cH^{-3/2}$，无标志，覆盖为空积，行费至多 $C_L$。上界先弃球面依赖。置 $h(y)=\exp[-c_L H\delta\min(y^2,t_0|y|)]$，则\par
+$\int h\le C(1+(H\delta t_0)^{-1})$，$\sup_s\sum_{m\in\mathbb Z} h(s+Pm)\le 2+2P^{-1}\int h$，由单调性得出。非树边的整数先逐条求和，树上从叶开始把子点实积分及父边整量合成一次实线积分，根余 $P$。固定部分外部时同样可用以外部为根的森林。\par
+在 $\mathcal F^c$ 至少一个非平坦面上有 $|u_e|\ge P/4>t_0$，其所有者按受限覆盖帽多得\par
+\begin{equation*}\displayfit{.994}{%
+e^{-F_N},\qquad
+F_N=c_{\rm cur}\sqrt\beta\sum_{j=1}^N p_j
+\ge c_L\beta^{3/2}(\log\beta)^{P_0}
+}\end{equation*}
+（只需 $j\ge N/2$）。标记一个此类所有者，余者舍去相容限制，绝对和至多 $C V e^{-F_N}\exp(C V)$。结合 (T.4)–(T.6)，热环端在非平坦区的绝对积分除以 $Z_*$ 至多\par
+$\exp[-F_N+C_H V]$。因 $V=O(\beta^{3/2}\log^6\beta)$，该比值小于 $e^{-c\beta}$。平坦区必须另作相对估计。\par
+\section*{\color{ink}T.3　两种时间缝下指定行集合的指数矩}
+在任一时间缝下，对所有无向行集合 $I$，令 $B_T$ 为 $\asymp(\log H)^{16}$ 的二幂。两周期都是 $2B_T$ 的倍数，取 $\delta=(\log H)^{-12}$，则\par
+\begin{equation*}\displayfit{.855}{%
+\frac1{Z_*}\int_{\mathcal F} e^{X_F}\Xi_F
+\exp\Big(\vartheta\sum_{e\in I}Y_e\Big)\,d\nu
+\le e^{C_L |I| B_T^2\log H},\qquad
+\vartheta=(1-\delta)(1-C_LD_1/B_T).
+}\tag{T.7}\end{equation*}
+这里基准始终是无缝配分。\par
+\textbf{从微观反射到块内试验。} 沿两条相对的块界面将无缝初始参考分为两个半圆柱。反射时法向整边反向，切向方向保持。固定每半内部平坦整数和站点。半圆柱的切向绕数必须一致，不同绕数取直和。沿一个分隔面，在两侧均从同一切向原点起累加切向整数，得到边界各点片标 $l_y,r_y$。若跨边从左向右，逐格平坦等价于 $k_y=r_y-l_y+h$，$h\in\mathbb Z$ 在一个界面上恒定。切向绕数相同恰保证绕回后成立。另一分隔面同理，两个 $h$ 分别独立求和，因为没有固定法向总绕数。两侧内部的边权各留在本半。\par
+用片标同时提升边界实值并按奇偶变号球面变量。记 $g$ 为整个界面加一片同时反演球面。单界面的配对核为 $\sum_h K(z,g^h z')$，其中 $K$ 是逐边实高斯核和 $e^{\beta q\cdot q'}$ 的乘积。高斯的傅里叶表示及点积幂的张量积表示给 $K$ 正半定。对有限多个边界状态 $z_i$，\par
+\begin{equation*}\displayfit{.994}{%
+\frac1{2m+1}\sum_{p,q=-m}^m K(g^p z_i,g^q z_{i'})
+}\end{equation*}
+是半正定矩阵。利用同时移片不变性，右侧各差 $h=q-p$ 的系数趋于一且至多一，高斯尾可和，故极限即所需核。两界面取张量积，再对相等的切向绕数取直和。积分版 Cauchy–Schwarz 先对简单函数、有限内部整数和有界实域应用，再由直接高斯尾或正核的对角界取极限。界面对角核一致有界，因为同移片 $h$ 给全部边相同的实差 $\pi h$。这是无缝反射正性。负时间缝可移到一条时间分界，在该核中插入同时 $q\mapsto -q$。它与 $g$ 交换，保持 $K$ 并为对合，在核生成的内积空间中是等距。因此扭缝配对的模不超过两个\textbf{无缝}倍半配对的几何平均。\par
+终层一个半侧的试验只许使用内部站点和两端均在本半侧的整边。按附录 K §1 的目标选择、树换元和 (K1) 前的块间拟合规则，反推一步时，输出点由本块的内部整数、站点、备用标签和本块噪声决定。两块间的输出整数由两块内部、二者之间的跨边及这两个观测的还原片决定，平坦输入上没有其他分支。一个跨分隔面的输出整数只在其自身的归一条件中出现，不被任一半侧读取，给定输入和点观测后对它求和为一。跨面的一致平坦条件已经由拟合保证，无需再以共同的输出绕数限制该求和。每个半侧内没有被试验读取的其他输出按其条件概率积分。因此两半试验的积反推成两个半侧函数的积，分别只读本半的细数据，内部块间整数仍在其中。反射交换两函数，因为块平均及备用标签概率关于块心偶对称，噪声和移片规则同变。逐层迭代到上述初始配对，体积常数相同，除去后同一不等式成立。移动时间缝只需在两截面间作整带球面反演，不改 $z,k$。块界面的反演可逐层下拉，故移动前后 $Y_e$ 和试验按同一变换对应。\par
+\textbf{棋盘估计。} 在一个平移后的 $B_T\times B_T$ 方砖网中只保留 $I$ 中每条完整行窗都在砖内部且有固定倍 $D_1$ 边距的行。每砖试验取 $\exp((1-\delta)\sum Y_e)$，和限于该砖所保留的行，空和给一。先将各试验截于同一有限常数 $\ge1$。以每砖的横纵编号奇偶规定镜像方向，将试验拉回标准砖。无缝时记所有试验同时置于指定砖位的归一积分为 $J(f_1,\ldots,f_m)$，$m=V/B_T^2$。反射正性给\par
+\begin{equation*}\displayfit{.855}{%
+J(f_1,\ldots,f_m)\le
+\prod_{j=1}^m J(f_j,\ldots,f_j)^{1/m}.
+}\tag{T.8}\end{equation*}
+证明是把每个试验除以右侧相应因子，再从该有限试验表的全部砖阵列中取最大值。全同阵列的值为一。在所有取极大值的阵列中选择循环连续相同列最长者。若列未全同，从该段一端切半，复制含尽可能多该段的半环。Cauchy–Schwarz 及极大性使两个倍半阵列都仍极大。复制得到相同列的连续段长至少为原长两倍与全长之较小者，矛盾。于是可取列全同的最大阵列，再在这些阵列中按行使用同一论证。偶数砖数保证切面反射正好交换镜像规定。故最大值为一。对负缝先把缝移至时间砖界面，沿该界面和对面切半。等距插入给出无缝两倍半配对，再各用 (T.8)，每个原砖在其倍半阵列出现两次，外部平方根恢复原指数 $1/m$。\par
+散布同一试验时，其行窗在每砖内部，反射得到整行重编号，平方和和启用判断相同。不同砖没有重边。故每条直接行仍保留至少 $\delta$ 份。舍去覆盖相容性后其绝对和至多 $e^{CV}$，用 (T.4)、(T.6)，每个全同阵列未截断的归一积分至多 $e^{C_L V\log H}$，其中 $P$ 抵消。空砖全同阵列值为一，非空砖个数至多 $|I|$。放开截断，以非负密度用单调收敛，遂得保留行的指数矩至多 $e^{C_L |I| B_T^2\log H}$。对全部 $B_T^2$ 个平移，先把缝移回同一原坐标，每条行在至少 $1-C_LD_1/B_T$ 比例的网格中入选。由 $Y_e\ge0$ 与广义 Hölder 取几何平均得到 (T.7)。特别是空集时扭缝配分也不超过 $Z_*$。\par
+\section*{\color{ink}T.4　全尺度标记与 $S^2$ 填充}
+在 $\mathcal F$ 上升至 $\mathbb Z^2$，取整数势 $l$ 与缝势 $\epsilon_x=\pm1$，使 $d_e l=k_e$，$\epsilon_x\epsilon_y=\eta_e$。写\par
+\begin{equation*}\displayfit{.994}{%
+\widehat z_x=z_{[x]}+Pl_x,\qquad
+\widehat q_x=\epsilon_x(-1)^{l_x}q_{[x]} .
+}\end{equation*}
+这里 $[x]$ 是投影到 $\Lambda$。过一周期，实值增加 $P$ 乘该向绕数，球面乘相应绕数的奇偶号及缝号。相邻差在 $\mathbb R\times\mathbb R^3$ 的长度为 $r_e$。\par
+令 $f(x)=\max_{e\ni x}r_e$，取 $\alpha=\epsilon t_0$，$\epsilon>0$ 足小且固定。标出所有平均 $f$ 大于 $\alpha$ 的格方块的全部格点，允许单点及任意大方块。投影之并记为 $U$。令 $d$ 为固定大倍数 $D_1$ 的上整，取 $U$ 在最大距离下的 $d$ 邻域的八邻接连通分量，只保留含 $D$ 中边的分量，记作 $E_i$。每条标志边两端在 $U$ 内，其清单 $D_i$ 为位于 $E_i$ 的全部标志边，故 $D=\bigsqcup_i D_i$。标记只做一次。以下构造同时给全部区域采样，使任一子族可单独替换，且恰删去相应清单。\par
+\subsection*{\color{ink}T.4.1　延拓与采样}
+在 $U^c$ 的任一提升点，包含它的每个格方块平均 $f\le\alpha$。对边长 $m$ 的格方块 $Q$ 和四维数据 $F=(\widehat z,\widehat q)$，有\par
+\begin{equation*}\displayfit{.994}{%
+\frac1{|Q|}\sum_{x\in Q}|F(x)-F_Q|
+\le C m\,\frac1{|Q|}\sum_{x\in Q} f(x).
+}\end{equation*}
+将左侧由所有点对差的均值控制，对每对沿两轴依次连路，每条边被用至多 $m^3$ 次，得此式。以一个规定点为中心逐次把方块尺度加倍，用相邻面积比有界比较两次均值。给两个规定点 $x,y$，做到尺度与 $\|x-y\|_\infty$ 可比，再用一块同时覆盖两个末方块的大方块比较均值。几何和给\par
+\begin{equation*}\displayfit{.994}{%
+|F(x)-F(y)|\le C\alpha\|x-y\|_\infty .
+}\end{equation*}
+用到的平均值上界一直在覆盖格成立，尺度可以超过短周期。\par
+令 $A$ 为全部规定点的提升，先设非空。实坐标以\par
+$\inf_{y\in A}(\widehat z_y+C\alpha\|x-y\|_\infty)$\par
+延拓到 $\mathbb R^2$。在任一固定规定点用三角不等式知下确界有限。平移一周期同时重编 $A$，给出原来的加法周期。对球面三坐标分别取此下确界与对应上确界的平均，并裁在 $[-1,1]$，以使延拓与整体变号交换。在距 $A$ 小于 $c/\alpha$ 内，向量长度至少 $1/2$，归一后为 Lipschitz 常数 $\le C\alpha$ 的球面延拓。\par
+取二幂网距 $m_0\asymp c'/\alpha$，$c'\ll c$，两周期可被它整除且至少是它的四倍，因 $H$ 固定后才让 $\beta$ 增大。在每个含规定点的闭网格箱保留上述归一延拓。其余未定顶点按轨道任选固定球点，未定边按轨道取两端间的匀速短弧，反足情形选投影最长的坐标轴作切向，平局按固定次序。周期平移时按符号输送已定的顶点和边。对未填的箱，缩放到单位正方形后，边界映射 $\Gamma$ 的 Lipschitz 常数有统一上界，因为每边如此，周界距离与弦距可比。其反足曲线的 $\delta_*$ 管可由 $C/\delta_*$ 个半径 $2\delta_*$ 的球覆盖，在 $S^2$ 上面积 $O(\delta_*)$。取固定小 $\delta_*$，由一个固定有序 $\delta_*/4$ 网选首个离 $-\Gamma$ 至少 $\delta_*/2$ 的点 $q_*$。从正方形中心出发把内部点记为半径比例 $s\in[0,1]$ 和射线终点 $y$，取\par
+\begin{equation*}\displayfit{.994}{%
+\frac{(1-s)q_*+s\Gamma(y)}
+{|(1-s)q_*+s\Gamma(y)|}.
+}\end{equation*}
+分母由 $q_*$ 与边界的反足分离而有固定正下界。两点作差时 $|s-s'|+\min(s,s')|y-y'|$ 至多为两点距离的固定倍数，故该填充缩回后 Lipschitz 常数仍 $\le C\alpha$。共享边原已固定，逐箱线段分拆得全域同一界。所有选择按轨道作一次。若 $A$ 为空，则有标志时唯一分量为全环，可取零整数绕数、常实场和保留时间符号的同一网格填充。无标志时无需改动。\par
+每个所选点在其延拓值附近独立按球面概率与实线 Lebesgue 测度取半径 $c''t_0$ 的乘积小球，归一后采样。按上述周期规则延拓样本，未选点保留原提升。把实值归约得新整数势 $l'$ 及 $k'=dl'$，用 $\epsilon_x(-1)^{l'_x}$ 归约球面。于是仍平坦，未改两端的边整数不变。每个选区的外部邻点都在 $U^c$，因为内部标记点周围 $d$ 层已在同一分量。故新内部边和跨界边的长度至多 $C\alpha+C c''t_0<t_0$。不同选区之间没有邻边。所有采样可先一次作完，然后只取任一选中子族的样本。若全环为一个选区，另加均匀模 $P$ 的公共实平移再归约。这不改变增量。构造中只有可数方块判断、可数距离锥、有限网选择、明确的轨道代表及可测抽样，故给出可测核。\par
+记 $E$ 为选区并集，$k_0=|E|>0$。给定原配置，所有新点和关联整数的条件密度以相应乘积测度及计数测度为准，至多\par
+\begin{equation*}\displayfit{.855}{%
+e^{C_L k_0\log H}\,
+P^{-1_{\{E=\Lambda\}}}.
+}\tag{T.9}\end{equation*}
+每点小球体积至少 $c t_0^3$，实区间短于 $P$，给定平移和归约值至多一个原像，诱导整数无额外密度损失。全环时任选一个根点，给定其归约实值后允许的平移在长度 $P$ 的圆上长度至多 $2c''t_0$。对平移积分得额外 $C t_0/P$，即 (T.9)。全环只能是一个连通分量，故这一步不妨碍先采样再按子族替换。\par
+\subsection*{\color{ink}T.4.2　能量}
+取 $I_E$ 为行心距 $E$ 至多 $C'D_1$ 的行，含所有发生变化的行及与 $E$ 关联的直接行。先定 $C'$，再使 $d$ 大到 $I_E$ 的全部读取都在距 $E$ 小于 $d/2$ 内。有\par
+\begin{equation*}\displayfit{.855}{%
+|I_E|\le C_L d^2 k_0,\qquad
+\sum_{e\in I_E}Y_e(\zeta)\ge c_L p_0^2 k_0/d^2,\qquad
+\sum_{e\in I_E}Y_e(\zeta')\le C_L d^2 p_0^2 k_0 .
+}\tag{T.10}\end{equation*}
+为证中式，对每个选区只需取有限个生成标记方块的像覆盖其所有标记点。一个方块像在两方向各是一段或整个周期。所覆盖位置在各方向的重数至多相差两倍，故不带重数的平均 $f>\alpha/4$。按边长递减贪心选出互不相交的像。遇较大像而被舍去的像都在较大者固定倍放大中，因为各坐标为相交周期区间。一个边长 $m$ 的像的面积是 $\min(m,w)\min(m,u)$。放大固定倍再膨胀 $d$，面积至多乘 $C d^2$，所以选中不交像的总面积至少 $c k_0/d^2$。\par
+在每个这样的像内，每点取一条实现 $f$ 的边。若 $f>t_0$ 的点提供至少一半的总和，则线性分支给每单位面积至少 $c_L Ht_0\alpha$ 的能量。否则小增量平方和由 Cauchy–Schwarz 给每单位面积 $c_L H\alpha^2$。每条边最多被两端调用，且在 $I_E$ 中。利用 $H\alpha^2=\epsilon^2p_0^2$ 得中式。最后一式由填充后 $I_E$ 不读未选分量的标记点得到，因为这些点的 $d$ 邻域同样属于相应未选分量。余下所读边都不超阈值，直接和第二行各至多 $C_Lp_0^2$。\par
+\section*{\color{ink}T.5　一次指定替换的积分收益}
+指定原始选区的\textbf{确切点集}，$\mathcal Q$ 可再加只依赖原配置的任意可测限制。将这些选区全部填掉得 $\zeta'$。有\par
+\begin{equation*}\displayfit{.855}{%
+\frac1{Z_*}\int_{\mathcal Q\subset\mathcal F}
+e^{X_F(\zeta)}{\bf E}_{\rm fill\mid\zeta}\Xi_F(\zeta')\,d\nu(\zeta)
+\le \exp(-c_L p_0^2 k_0/d^2).
+}\tag{T.11}\end{equation*}
+$k_0=0$ 用 (T.7) 的空集情形。对 $k_0>0$，记 $D_E(\zeta)$ 为与 $E$ 关联的每条边的原直接能之和，每边一次。由 (T.4)、(T.10)，先保留原能量的一半供积分，再把新能量的系数从一降至 $\vartheta$。所得\par
+\begin{equation*}\displayfit{.994}{%
+X_F(\zeta)-X_F(\zeta')\le C_L k_0-c'_L p_0^2 k_0/d^2
++\vartheta\sum_{e\in I_E}Y_e(\zeta')-\tfrac12 D_E(\zeta).
+}\end{equation*}
+因为 $(1-\vartheta)d^4=o(1)$，新能量放弃的部分至多占原收益的四分之一。\par
+完整 $e^{X_F}\Xi_F$ 非负。若此结论只按几乎处处的版本取得，则 (T.9) 和未改点的乘积测度使它在填充积分中也几乎处处成立。对固定环只有有限个点集选择，所涉整量及标签至多可数。用 (T.9) 替换条件密度上界，固定外部点及外部边整数后，原、新两份内部实变量和关联整数分别积分，保留新配置平坦。舍去原来的几何、整量限制，在 $E\ne\Lambda$ 时将每个内部连通块接到一个未改外点，以该点为根按 (T.6) 的森林算法积原变量，代价至多 $e^{C_L k_0\log H}$。有多个内部块时不必使它们相互连接。若 $E=\Lambda$，原积分多出一根 $P$，恰与 (T.9) 的 $1/P$ 抵消。于是余下上界为\par
+\begin{equation*}\displayfit{.994}{%
+e^{C_L k_0\log H-c'_L p_0^2 k_0/d^2}
+\frac1{Z_*}\int_{\mathcal F}e^{X_F}\Xi_F
+\exp\Big(\vartheta\sum_{e\in I_E}Y_e\Big)\,d\nu .
+}\end{equation*}
+此处 $I_E$ 已由固定点集确定。由 (T.7) 整个额外代价的对数至多 $C_L k_0 d^2 B_T^2\log H$。$d\asymp_L\log^2 H$、$B_T\asymp(\log H)^{16}$，取 $P_0\ge22$ 时 $2P_0-4>37$，吸收后即 (T.11)。整个论证只用条件密度，无需替换映射单射。\par
+\section*{\color{ink}T.6　有符号强制覆盖的积分比较}
+以下证明\par
+\begin{equation*}\displayfit{.855}{%
+\frac1{Z_*}\int_{\mathcal F}e^{X_F}|\Xi_B-\Xi_F|\,d\nu
+\le \exp\Big(\sum_\lambda d_\lambda e^{2s_\lambda}\Big)-1 .
+}\tag{T.12}\end{equation*}
+关键在于将剩余的\textbf{完整}参考和保留到最后，受排斥限制的子和可有符号。\par
+固定原标记和所有填充样本，用 $I$ 表尚未填的区域指标集，$\zeta(I)$ 为对应配置。由构造 $D(\zeta(I))=\bigsqcup_{i\in I}D_i$，不重新标记。写 $\Xi(I),\widetilde\Xi(I)$ 为两模型在此配置的覆盖和，前者为参考。对完整覆盖取二部图，一侧为所选标签，另一侧为所有活跃区域 $E_i,\ i\in I$，相交即连边。每个标签和每个区域至少有一条边，因为指定清单非空且恰覆盖。一个连通组 $U$ 消费其相交区域的全部清单，记这些区域指标为 $B_U$。扩大支撑 $S_U$ 是所有组内标签支撑和区域点集的并，权 $w_U,\widetilde w_U$ 是相应标签的权积。不同组的扩大支撑不交。反向枚举组时要求成员支撑按原约定相容，成员清单恰无交分割所触区域的清单，列出所有所触活跃区域并且组内连通。实际权为零的选项仍可列出。这些规则只看原始几何和固定清单。\par
+取 $S$ 与所有活跃区域不交，$\Xi(I;S)$ 为所有扩大支撑避开 $S$ 的完整参考和。给一族彼此相容的组 $\mathcal A$，记 $B_{\mathcal A},S_{\mathcal A}$ 为各自的并。规定选取这些组时，其余标签恰给 $\Xi(I\setminus B_{\mathcal A};S_{\mathcal A})$。证明如下。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}余下组避开 $S_{\mathcal A}$，特别是所有刚填点。读一个关联整数的标签必含改变点，因为它含两个端点。所有变更对余下标签的变量、掩码以及否定回答都不可见。其权与原值相同。剩下的正好是未消费清单。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}反向，一个避开 $S_{\mathcal A}$ 的余下组在恢复原活跃集合时也不会触到恢复的区域。否则其标签或区域点集已碰到 $S_{\mathcal A}$。该组不与所选组相连，原有的连通性和权值都保留。故没有重复或遗漏。\par
+对避免 $S$ 的逐组指示作容斥，再在完整覆盖上按每组权之差展开，得到两个等式\par
+\begin{equation*}\displayfit{.855}{%
+\begin{aligned}
+\Xi(I;S)
+&=\sum_{\mathcal A:\ S_U\cap S\ne\varnothing\ (\forall U\in\mathcal A)}
+(-1)^{|\mathcal A|}\prod_{U\in\mathcal A} w_U(\zeta(I))\;
+\Xi(I\setminus B_{\mathcal A};S_{\mathcal A}),\\
+\widetilde\Xi(I)-\Xi(I)
+&=\sum_{\mathcal A\ne\varnothing}
+\prod_{U\in\mathcal A}(\widetilde w_U-w_U)(\zeta(I))\;
+\Xi(I\setminus B_{\mathcal A};S_{\mathcal A}).
+\end{aligned}
+}\tag{T.13}\end{equation*}
+所有组族按上述规则相容。第一式的空族给完整和 $\Xi(I)$，因容斥时未指定的其余组已解除对 $S$ 的限制，只有对 $S_{\mathcal A}$ 的限制。把第一式用于第二式中的各背景，每个非空世代消费至少一个原区域。递归终止时所剩是完整参考和。\par
+此时取绝对值。第一代各组作一次乘积差望远镜，按固定标签顺序标记一标签取 $d_\lambda$，其余和后代标签都取 $b_\lambda$。给所选组逐一编码为森林。\par
+1. 每组内用标签、确切区域点集作顶点，取二部相交图的一棵固定生成树。第一代的标记标签为根。每个后来组按第一式与前一代某一组扩大支撑相交，在这两个组的两棵树中选一对相交顶点，加一条异类边指向前代。选择可按固定次序，交点只用于估计。每个后来组恰有一个父组，因此得到森林。\par
+2. 区域不重复，因一触即消费。标签也不重复，因其固定非空清单在首次使用时已被消费。删去异类边还原各组，异类边给出世代和所属根。对给定原配置，从根代起便能检查各步的原始库存、相交、内部连通和相容条件，按标记确定望远镜的项，得到每次所填的区域。没有为未消费的区域另取子集。所有依赖填充后数值的判断保留在标签权内，以其上确界消去。故给定森林，对原配置所施加的限制为填充前确定的 $\mathcal Q$。确定的各代反复使用同一批样本，最后的完整和正是把全部已消费点集一次填掉所得。按 (T.11) 平均并积分，给每个被消费区域 $E$ 价格 $e^{-c_Lp_0^2|E|/d^2}$。\par
+3. 置 $R=C_LM^2\ge1$，尺寸为区域点数或标签载荷。通过给定点的八连通 $j$ 点集合至多 $C^j$ 个，因生成树有从该点出发长至多 $2j$ 的遍历，每步至多八种。由 (T.5) 及 (T.11)，充分大 $H$ 时\par
+\begin{equation*}\displayfit{.994}{%
+\sup_x\sum_{E\ni x}e^{2|E|-c_Lp_0^2 |E|/d^2}<\frac1{16R},\qquad
+\sup_x\sum_{\lambda:P_\lambda\ni x}e^{2s_\lambda} b_\lambda<\frac1{16R}.
+}\end{equation*}
+尺寸 $s$ 的父顶点至多有 $Rs$ 个交点，两种边，故一子代连同预留 $e^{s_{\rm child}}$ 的和至多 $s/4$。子女无序且互异，按有序列除阶乘再解除排斥，高度归纳给全部后代和至多 $e^s$。根于是至多收 $e^{2s_\lambda}d_\lambda$。非空根族同样按无序和处理即得 (T.12)。\par
+可数表中每份原覆盖的长度至多为边数，所有权模和由 (T.5) 在固定环有界。(T.13) 的深度至多为区域数，每层为有限重数的绝对可和列表，故可直接对完整可数表作这些运算。积分后由正森林和控制。无须假定截短覆盖表的和也非负。\par
+\section*{\color{ink}T.7　返回微观缝与绕数}
+按 (T.5) 有 $\sum_\lambda d_\lambda e^{2s_\lambda}\le C_H V e^{-c_H\beta}$。在 $\mathcal F$ 上，由 (T.7) 的空集情形及 (T.12)，$\int e^{X_F}|\Xi_B|\,d\nu\le Z_*(1+O(e^{-c\beta}))$，这里及以后适当减小 $c>0$。用 $|e^v-1|\le |v|e^{|v|}$ 换指数，再用 (T.12) 换强制和。两项误差之和至多 $O(e^{-c\beta})Z_*$，插入共同模一乘子仍成立。乘子取热环端实际终层相位，非平坦部分按 T.2 另计。\par
+平坦时终层时间增量之和为 $P w k_t$，其中 $k_t$ 为时间绕数，正方向如 T.1。初始未缩放实增量之和为 $\pi X k_t$。由绕数保持，终层相位 $e^{i\theta P w k_t}$ 对参考恰是初始的 $\varphi=\theta Pw/(\pi X)$，对每个时长只用 $\varphi\in\mathbb R$ 使相位模为一。每模型 $M'=B,F$ 的每微观点标量写成\par
+\begin{equation*}\displayfit{.994}{%
+s_{M'}=s_{M'}^{\rm init}+\sum_{h=0}^{N-1} L^{-2(h+1)}s_{M',h}^{\rm step},
+}\end{equation*}
+其中第 $h$ 步标量按该步输出点计。两时长与两缝有完全相同的体相表，周期修正都保留在有支撑项中。归一观测保持总积分，故 $Z_*=e^{-s_F Xn_u}Z^F_+(0;u)$，而上述比较给出 (T.1)，$\mathfrak s=s_B-s_F$。\par
+记 $Z^Q_{\eta,\xi}$ 为 Wilson 模型带时间符号 $\eta$、空间符号 $\xi$ 的配分。令 $Z_G$ 为平坦参考中零绕数的实高斯积分。则\par
+\begin{equation*}\displayfit{.855}{%
+Z^F_\eta(\varphi;u)=Z_G(u)\sum_{k_x,k_t\in\mathbb Z}
+e^{i\varphi\pi X k_t}
+\exp\left[-\frac{\pi^2}2\left(c_x\frac{u}{w}k_x^2+
+c_t\frac{w}{u}k_t^2\right)\right]
+Z^Q_{\eta(-1)^{k_t},(-1)^{k_x}}(u).
+}\tag{T.14}\end{equation*}
+确实，固定绕数，用整点势将全部整数移到两条切口。两种势相差常数，定一根处为零后唯一。伴随的球面变号保持概率面积，余下的两个切口恰改两缝。实变量取 $v$，根自由取长度 $\pi$ 的区间，其余点随势求和得到整条实线，测度含 $R_N^{Xn_u}$。再分出各方向的匀坡 $\pi k_x/X,\pi k_t/n_u$，与周期涨落梯度正交，给出 (T.14)。\par
+必须在\textbf{同一奇偶扇区}内估绕数误差。将各边指数按三分量幂级数展开，固定体积绝对收敛。单点球面单项式积分遇某个奇次时为零，其余非负。因此有 $A_\nu\ge0$ 使\par
+\begin{equation*}\displayfit{.994}{%
+Z^Q_{\eta,\xi}=\sum_\nu A_\nu\eta^{N_t(\nu)}\xi^{N_x(\nu)},
+}\end{equation*}
+$N_t,N_x$ 为穿过相应切口的总次数。对每个绕数，\par
+\begin{equation*}\displayfit{.994}{%
+\left|\tfrac12\sum_\eta\eta^\ell Z^Q_{\eta(-1)^{k_t},(-1)^{k_x}}\right|
+=
+\left|(-1)^{\ell k_t}\sum_{N_t\equiv\ell\ (2)}
+A_\nu(-1)^{k_x N_x(\nu)}\right|\le Z^Q_\ell.
+}\end{equation*}
+零绕数项恰为 $Z^Q_\ell$。$Z^Q_1>0$ 也可直接取一条绕时圈的单色一阶边幂。由此\par
+\begin{equation*}\displayfit{.994}{%
+\left|\frac{Z^F_\ell(\varphi;u)}{Z_G(u)Z^Q_\ell(u)}-1\right|
+\le \sum_{(k_x,k_t)\ne(0,0)}
+e^{-\pi^2(c_x u k_x^2/w+c_t w k_t^2/u)/2}
+\le C e^{-c\beta\min(u/w,w/u)}=o(1).
+}\end{equation*}
+这里 $\beta t/w\asymp\sqrt\beta\log^2\beta$ 可以小于 $t$，故不能先将空间绕数误差按全迹估再除以奇扇区迹。无缝全迹同理有 $Z^F_+(0;u)=Z_G(u)Z^Q_{+,+}(u)(1+o(1))$。由 (T.2)，$Z^Q_{+,+}=Z^Q_0+Z^Q_1\le e^{Ct} Z^Q_\ell$，故 (T.1) 的另一种误差相对至多 $C e^{-c\beta+Ct}=o(1)$。这里由 (G17) 的 $m/a\le\log 12$ 和 $u\le2t$ 可取 $C=2\log12+1$。指数衰减常数 $c>0$ 可依赖固定的 $H$，由 $\rho^N$、$L^{-N}$ 及更小的曲率余项在吸收体积多项式后给出，且 $t=o(\beta)$。热环扇区迹为正，主项也正，取对数得到\par
+\begin{equation*}\displayfit{.855}{%
+\log Z^B_\ell(u)=\mathfrak s Xn_u+\log Z_G(u)+\log Z^Q_\ell(u)+o(1).
+}\tag{T.15}\end{equation*}
+\section*{\color{ink}T.8　零模与迹倍增}
+以 $D_x,D_t$ 表初始矩形两方向的正最近邻 Laplacian，$n=n_u$。在常向量的单位归一化坐标上，根的基本区间对应长度 $\pi\sqrt{nX}$，这一长度不依赖其余正交坐标。于是\par
+\begin{equation*}\displayfit{.994}{%
+Z_G(u)=R_N^{nX}
+\frac{\pi\sqrt{nX}(2\pi/c_t)^{(nX-1)/2}}
+{\sqrt{\det'(D_t+(c_x/c_t)D_x)}} .
+}\end{equation*}
+横动量 $k=2\pi j/X$ 取居中一周期，$2\cosh\gamma(k)=2+4(c_x/c_t)\sin^2(k/2)$。对 $k\ne0$ 用\par
+$2\cosh\gamma-2\cos p=e^\gamma(1-e^{-\gamma+ip})(1-e^{-\gamma-ip})$\par
+对时间频率取积。$k=0$ 的排零积用 $\prod_{j=1}^{n-1}(1-e^{2\pi i j/n})=n$。合得\par
+\begin{equation*}\displayfit{.994}{%
+\sqrt{\det'}=n\prod_{k\ne0}2\sinh(n\gamma(k)/2).
+}\end{equation*}
+两个 $n$ 因子合成 $\pi\sqrt{X/n}$，故对数中没有单独的 $\log n$。倍增差消去全部线性于 $n$ 的项，剩余前因子为\par
+$\log(\pi\sqrt{X/n}\sqrt{c_t/(2\pi)})+\tfrac12\log 2$\par
+（此处 $n=n_t$），及 $\log(1-e^{-n\gamma})$ 与其倍时长对应项的和。由于 $\gamma(k)\ge c|k|$，$-\log(1-e^{-x})$ 单调且在正半轴可积，绝对和 $\le CX/n$。因此\par
+\begin{equation*}\displayfit{.994}{%
+|2\log Z_G(t)-\log Z_G(2t)|\le C(1+\log\beta+w/t)=o(t),
+}\end{equation*}
+末式使用 $w/t^2\asymp(\log\beta)^{-6}$。\par
+由 (T.15) 分别作比与作倍增差。面积项精确抵消，奇偶比中高斯项也精确抵消。偶扇区用 (T.2)，奇扇区再加两倍时长 $t$ 的对数比减时长 $2t$ 的对数比，质量的线性项相消。故\par
+\begin{equation*}\displayfit{.994}{%
+\log(Z^B_1(t)/Z^B_0(t))=-t\,m(\beta)/a+o(t),\qquad
+2\log Z^B_\ell(t)-\log Z^B_\ell(2t)=o(t).
+}\end{equation*}
+正算子 $\mathcal T_\ell$ 的 $n_t$ 次幂迹有限且非零，故它紧且范数为某一本征值。将本征值除以 $\tau_\ell$ 得 $x_i\in[0,1]$，至少一个等于一。于是 $1\le\sum x_i^{2n_t}\le\sum x_i^{n_t}$，即\par
+\begin{equation*}\displayfit{.994}{%
+0\le\log Z^B_\ell(t)-n_t\log\tau_\ell
+\le 2\log Z^B_\ell(t)-\log Z^B_\ell(2t)=o(t).
+}\end{equation*}
+相减除以 $n_t=t/a$ 得 (T.3)，精度为格点单位的 $o(a)$。\par

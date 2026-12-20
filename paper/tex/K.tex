@@ -1,0 +1,349 @@
+\partstart{K}{Appendix K (Chinese)}{附录 K　局部积分与预测}
+本附录证明\hyperlink{zh}{正文} §2 非平坦区的能量余量、带符号积分的一次差及远区预测。只考虑正文的两条轨道，含首次尝试的输出。$B$ 为输入球面刚度，$w=R_jv$ 为正文的实坐标 $z$，以便将 $z_x$ 留给辅助法向量。$W$ 在本附录中为固定的观测阈值倍数。球面用概率面积。距离为格距，块和边以指定中心计，固定的锚点偏差计入窗口。§§1–5 证明联合估计 (K11) 和曲率传递 (K12)，§§6–8 给出其中使用的截断、预测和失败支撑的独立证明，其输入只有附录 D 与本附录 §1 的几何。\par
+\section*{\color{ink}1　坐标、候选与查询}
+取 $J=H_j,\ J'=J-\gamma,\ T^2=J'/J,\ P=\pi\sqrt{\beta/J}=TP'$。$M,p,t,g$ 为本层量，$t=p/\sqrt J,\ g=B^{-1/2}$。固定略宽正带，写 $c_\chi\le\min(1,\chi,\chi T^2)$，$\max(1,\chi,\chi T^2)\le C_\chi$。$H$ 充分大后可取 $1/2\le t'/t,T\le2,\ P\ge c>0$。$r$ 是球弦与物理实差的合并长度。所有阈值、启用和整数判定都按此单位。实积分坐标是 $v_x=w_x-Tw'_{[x]}$，不乘 $\sqrt\chi$。实梯度、实观测、相应仿射行整体乘 $\sqrt\chi$，故其实精度含 $\chi$。在 $X'$ 的实输入列用 $T u'_E$。实相位用 $u$，无 $\sqrt\chi$。\par
+在细块各自用居中非负权 $Q$，总和为一，点权 $\le C/L^2$。平坦块取提升实均值和归一球面均值，模小于 $1/2$ 时球面按 $Q$ 选组成点。曲率块用商距离\par
+\begin{equation*}\displayfit{.994}{%
+d_P((q,w),(s,z))=\min_{n\in\mathbb Z}(|q-(-1)^ns|^2+|w-z+Pn|^2)^{1/2}
+}\end{equation*}
+的加权中值点（候选限块内点）。观测位移 $\eta_Y$ 为从所选目标到 $(q'_Y,Tw'_Y)$ 的球弦和实位移。噪声的密度正比于 $\exp[-B(|\eta_Y^q|^2+\chi|\eta_Y^w|^2)/2]$。所有平局按对称概率选择。相邻块并平坦时按共同提升拟合整数，其他块对取输出商距离最短整数，时间缝包含在球面输送中。\par
+每块可独立均匀取一个带根树的四个轴反射像，含重数。树与平局变量在读取处积分，登记整块，未读者质量为一。固定树后写 $w_x^{\rm lift}=w_x+Pn_x,\ q_x^{\rm lift}=(-1)^{n_x}q_x$，$\bar k_e=k_e+n_x-n_y$，树边 $\bar k=0$。观测输出片求和恰供应剩下的根平移。逆向逐点归约实线点值给 $n_x$，由 $\bar k$ 复原 $k$，根片还原观测平移。平坦块只剩同一提升，曲率块目标候选按商距离选取且其所在片随根一同移动，故树的选择仅为换元。球面概率面积不变，实输出每块给 Jacobian $T$。平坦块对所有跨边的 $\bar k$ 等于 $k'_E$，非平坦处不使用这个等式。取正文约定的时间边，以 $P=TP'$ 及每界面 $L$ 条跨边求和得\par
+\begin{equation*}\displayfit{.855}{%
+\sum_{e_t}u_e-LT\sum_{E_t}u'_E
+=P\left(\sum_{e_t\ {\text{内}}}\bar k_e+
+\sum_{E_t}\sum_{e_t\ {\text{跨}}\ E_t}(\bar k_e-k'_E)\right).
+}\tag{K1}\end{equation*}
+逐项在相应块、块对记下剩余相位，非一者必有细曲率。在同一提升中四粗边整数为块片势差，故 $dk'\ne0$ 的面必见四块并上某个 $dk\ne0$，检查包含四块公共角的细面。后一面有 $|u_e|\ge P/4$。缝在一小格上的符号积为一。\par
+固定边和观测的 $G+(1-G)$ 初选，$G$ 是 §6.1 的光滑剖面，闭支撑仍用原不等式。边补集 $I$ 给 $r\ge t/4$，观测补集 $J_{\rm n}$ 给 $|\eta|\ge Wt$，再加全部真输出坏边 $D'$。$s=|I|+|J_{\rm n}|+|D'|$。旧清单在此刻只按 $I$ 内实际 $r>t$ 的边恰覆盖一次。补剖面不是坏边指示。以后开默认不重判。每个曲率块、未拟合整数、回退目标与附近整块都冻结。理由是前两种由 $P/4$ 见证，回退若无内边种子则弦径 $\le Lt$，均值模 $>3/4$。空清单的输出延拓上固定无标志答案，$r'<4t'$，直接剪裁用恒等，第二行全启用。其他整数的实差 $\ge P'-4t'$，最短判别仍固定。非空时只在给定输出上估价。\par
+\textbf{半径与局部片。} 均用细距。$50M$ 足迹相交者归同组。$3M$ 内相交整块冻结，选距种子 $>2.5M$ 的细平方行与观测行做仿射抽取，$5M$ 内能量行、$8M$ 内定常行、$14M$ 内默认归组。非核心每个读处保留 $20M$ 查询及反查。数值模板本层半径 $\lfloor M/(KL^2)\rfloor$，列窗细半径 $\lfloor M/K\rfloor$，跨层取此合成预算的小固定比例。取 $K$ 大后再使 $H$ 大，固定次合成、填角和整块直径合计 $<M/100$。半径的边界归较内一侧，$O(L)$ 的行心差留在上述余裕内。实际行中心含热条两端的中点。种子组的基数、所有中心数及实读数分别至多 $s,C_LM^2s,C_LM^D s$。取 $P_0$ 前选的 $D$ 是固定有限幂，可逐式增大。\par
+选中行、外点列窗及其触窗行的局部填满矩形都能缩在半径 $<M/4$ 的无种子盒内。$dk$ 及粗曲率的上述见证排除其中非平坦面。局部离散势用从任一点沿格路累加 $k$ 给出，路径差由小面和消去。时间缝也如此作模二势。符号因此具有行列分解 $D_\sigma=S_{\rm row}D S_{\rm col}$，主子阵取完跨窗行后亦对角共轭。这里允许窗口切进冻结边沿。填满的矩形离中心种子仍远，冻结列保留实际已拟合片即可。每个非空冻结分量包含一座半径 $3M$ 的种子邻域，按格点取整直径 $\ge 6M-O(1)$，准入周期大于这些尺度。单个这样的短窗不能绕住整座核心。更直接地，矩形内每个面都已检查，故环上乘积为一。全外域的孔可有奇通量，既不选全局 $S$，也不把有号与无号算子的全环行列式相消。跨多个窗的乘积保留原符号，闭链在奇孔周围可得 $-1$。长旧路和冻结区真实行也保留指定输送。这包括没有时间缝的情形。\par
+\textbf{平台。} 保留整块内边和观测默认时，弦及实相对量各 $\le(2L+2W)t$。所有外点、归组且选中的行所读冻结点在原扇区均如此。用 §§6–8 的主角图、附着保护、冻结相对量裁剪及整行残差剖面。未归组残差采取 $A_i+\chi_i(L_i-A_i)$ 版本。修改后的未展开乘积若非零，外部主图与附着默认仍给同一相对量上界，故修改处均回到原值。打开外部默认后，归组能量行所需的内边及观测默认全在 $14M$ 中，估价继续成立。孤立旧图的每个读处与种子距 $>14M$。在 $4t'$ 延拓上，先把 (K18) 的输入相邻差常数取为 $8$ 倍并相应放大 (K13) 两个主系数，继而依次取 $W$ 和 $L$ 使观测主项 $\le Wt/8$、细边主项 $\le t/32$，最后 $H$ 使误差 $\le t/32$。$K_{L,W}$ 随已定平台常数放大。这是本篇调用远区预测的版本。\par
+\section*{\color{ink}2　逐行下界}
+一个组内求和，$s$ 暂限本组。令\par
+\begin{equation*}\displayfit{.994}{%
+A=t^2s,\quad D_{\rm in}=t\sum_{r_e>t}r_e,\quad
+D_{\rm out}=t'\sum_{E\in D'}r'_E,\quad
+N_0=\sum_{Y\in J_{\rm n}}|\eta_Y|^2,\qquad {\cal L}=A+D_{\rm in}+D_{\rm out}+N_0 .
+}\end{equation*}
+$D_{\rm in}$ 只按原初选的真坏边。以下先除掉刚度，直至 (K7) 再乘回。常数 $C,c$ 可依赖共同紧带及固定自由构造，与充分大 $L$ 无关。\par
+\subsection*{\color{ink}2.1　位移和行列和}
+对平坦块在本块提升上、曲率块在商上，记 $a_Y$ 为两独立 $Q$ 点的平均距离。中值点到 $Q$ 点的平均距离 $\le a_Y$，因为候选也可按 $Q$ 平均。平坦块实均值由 Jensen 得同一界。球面设 $m=\sum Q_xq_x$，则 $\sum Q_x|q_x-m|\le a_Y$，$1-|m|\le\sum Q_x|q_x-m|$。若 $|m|<1/2$，则 $1-|m|^2=\frac12\sum Q_xQ_z|q_x-q_z|^2\le a_Y$，故任意回退目标距离至多 $2\le(8/3)a_Y$。两块并平坦即以拟合片估计，否则在商上用三角不等式，平坦块内部距离给它的商距上界。各对随机端点沿横竖折路连接，每条水平边被用需指定一个端点的行，每条竖边需指定列，概率 $\le C/L$。折路在块或相邻块并内，跨缝先换片。$T^{-1}\le2$，输出最短商距可用任一输入单位候选再乘 $\max(1,T^{-1})$，故\par
+\begin{equation*}\displayfit{.855}{%
+r'_E\le (C/L)\sum_{e\subset Y\cup Y'}r_e+C(|\eta_Y|+|\eta_{Y'}|).
+}\tag{K2}\end{equation*}
+以 $X,X'$ 表示细、粗格两叠差分行，实分量分别乘 $\sqrt\chi,\sqrt\chi T$，$Y$ 作向量时表示带权观测位移。$X,X'$ 包括\textbf{未乘启用值}的第二行。$\zeta_1$ 是 $X'_1$ 乘 $\min(1,t'/r')$，$\zeta_2=m'X'_2$，空库存延拓见 §1。记 $(\nu,\omega)=M_s\zeta$，$M_s=(M_f,M_o)^t$ 分为细部和观测部，$s$ 在核下标指数值截断。由 \hyperlink{D}{附录 D} 的核矩，实际 $A_2,A'_2$ 有一致指数行列和，$M_f$ 的行和 $\le C/L$，$M_o,N_s$ 的行列和 $\le C$。形状核与输入、输出两色分别计算，$h=0$ 可用矩形行。令 $1/R_*$ 小于平方行共同指数的一小部分。启用的第二行有 $|X'_{2,E}|\le Ct'$，因为逐输入 $r'_f\le t'e^{d(E,f)/R_*}$，近邻固定半径只加强此条件。因而\par
+\begin{equation*}\displayfit{.855}{%
+|\zeta_E|\le Ct,\qquad |\nu_i|\le Ct/L,\qquad |\omega_Y|\le Ct.
+}\tag{K3}\end{equation*}
+这里及下文 $4t'$ 只放大固定常数。\par
+完整代数式为\par
+\begin{equation*}\displayfit{.855}{%
+\begin{aligned}
+{\cal E}+\tfrac12\|Y\|^2-{\cal E}'={}&
+\sum_e(S_t+\tfrac12 m_e|X_{2,e}|^2-\nu_e\cdot X_e+\tfrac12|\nu_e|^2)
++\tfrac12\|Y-\omega\|^2\\
+&+\sum_E(\zeta_E\cdot X'_E-\tfrac12|\zeta_E|^2-S'_{t'}-\tfrac12 m'_E|X'_{2,E}|^2)\\
+&+\langle\zeta,M_s^*(X,Y)-X'\rangle+\tfrac12\|N_s\zeta\|^2\\
+&+\tfrac12\langle\zeta,(I-M_s^*M_s-N_s^*N_s)\zeta\rangle .              
+\end{aligned}
+}\tag{K4}\end{equation*}
+按实际矩阵转置逐项展开即可核对，含真实路径的运输。因式不要求全环可去符号。下文只取分配给本组的\textbf{整行}，末两行第一内积记 $U$、末内积含 $1/2$ 记 $Z_{\rm d}$，均按左端粗锚分配。正平方按平方行中心分配。局部截取发生在 (K4) 已写成全局恒等式之后，不在分配后再次移转置。\par
+\subsection*{\color{ink}2.2　种子行和停用行}
+边、噪声种子本身均未被选作仿射抽取。未选直接行在 $r\le t$ 是 $\tfrac12|X_1-\nu_1|^2$。在 $t/4\le r\le t$，先令 $C/L\le\sqrt{c_0c_\chi}/8$，则下界为 $c_0c_\chi t^2/128$。$r>t$ 时下界为\par
+\begin{equation*}\displayfit{.994}{%
+(d_0 c_\chi-C\sqrt{c_0 C_\chi}/L)tr\ge d_0c_\chi tr/2.
+}\end{equation*}
+$|\eta|\ge Wt$ 的观测平方以 $W\ge2C/\sqrt{c_\chi}$ 给 $\ge c_\chi|\eta|^2/8$。输出第二行用 $(m')^2=m'$ 消去。输出直接行好时为零，坏时为\par
+\begin{equation*}\displayfit{.994}{%
+(t'/r')h'_E\{c_0(1-t'/(2r'))-d_0\}\ge c_\chi(c_0/2-d_0)t'r'_E ,
+\qquad h'_E=|\nabla_{\sigma'}q'|^2+\chi T^2(u'_E)^2 .
+}\end{equation*}
+未选的已启用细第二行非负。取 $W\ge1$，$t'\ge t/2$，从每个产生大值的下界留一半并分给相应 $t^2$ 项。比如可取\par
+\begin{equation*}\displayfit{.994}{%
+a=\tfrac18\min(c_0c_\chi/128,\ d_0c_\chi/2,\ c_\chi/8,\ c_\chi(c_0/2-d_0)).
+}\end{equation*}
+以上合计至少 $a{\cal L}$。系数故意取小，以同时覆盖 $t^2$ 与真实尾。\par
+未启用细第二行的负部至多 $(Ct/L)\sum_f |(A_2)_{if}| r_f$。其中 $r_f>t$ 按列求和成本 $\le CD_{\rm in}/L$。余下每行 $\le Ct^2/L$。停用必有一条 $r_f>t$ 的见证，中心距它至多 $D_0+R_*\log(r_f/t)+O(1)$，包括运输路径的不通过。每个见证至多对应 $C(1+\log(r_f/t))^2\le C'r_f/t$ 个中心，故总损失 $\le CD_{\rm in}/L$。该见证在本组，因为它在初选补集，超模板的启用查询也已登记。没有把窗口面积乘在任一无界增量上。\par
+\subsection*{\color{ink}2.3　末两行}
+先丢掉非负平方。每个左端粗锚把全部复合路径、反查、涉及的整块并、四块角和拟合条件填成一个短矩形。下面分能和不能在其中同时去片的两类。分组内这种矩形数 $\le C_LM^2s$，所需真实细边及噪声均在未打开的默认或补集测试中。\par
+\textbf{平坦类。} 在共同片内先以线性目标 $Qq$ 作观测，实部减同一常数，再将矩形外点值延零。矩形内实值相对所减常数的大小由 $C_LM^D\max(r,|\eta|)$ 控制，沿矩形细路径并经一个观测均值连到输出即可。$q$ 自身有界。对延拓场用全核 $M^*(Xu,V-Qu)=X'V$，用全核 $I-M^*M-N^*N=0$ 对任意延拓的 $\zeta$。各截断复合差的行和 $\le C_L e^{-c_LM}$。因而 $U$ 的线性部分和 $Z_{\rm d}$ 在本类的误差之和有界于\par
+\begin{equation*}\displayfit{.994}{%
+C_LM^D e^{-c_LM}\left(ts+t\sum_{\rm bad}r_e+
+t\sum_{J_{\rm n}}|\eta_Y|+t^2s\right)
+\le C_LM^D(e^{-c_LM}/t){\cal L}.
+}\end{equation*}
+这里按出现次数计，任一真实位置最多出现 $C_LM^D$ 次，对默认的小量使用每窗上界。实部绝不延拓未减掉根片的值。\par
+实际归一与线性目标的差按 $M_o$ 列和计为 $Ct\sum_Y|Qq_Y-\widehat m_Y|$。若块内各弦 $\le T_*=J^{-.49}$，直径 $\le2LT_*$ 且均值不回退，恒等式 $1-|Qq|^2=\frac12\sum Q_xQ_y|q_x-q_y|^2$ 给差 $\le C_LT_*^2$。其余块用 §2.1 的折路得差 $\le (C/L)\sum_{e\subset Y}r_e$，回退时也适用。大边花 $CD_{\rm in}/L$，小边每块花 $C_Lt^2$，本块有一条 $r>T_*$，故后者至多 $C_L(t/T_*)D_{\rm in}$。所有小弦块的总价至多 $C_LM^D(T_*^2/t)A$。\par
+\textbf{不平坦类。} 这包括不能让输入输出同时拟合的任何矩形。每个填角后有细曲率，否则 (K1) 前的拟合论证给共同片。$Z_{\rm d}$ 每锚 $\le C_Lt^2$。对 $U$ 先同时求和，固定细边 $f$ 的总系数由\par
+\begin{equation*}\displayfit{.855}{%
+Ct\sum_i |A_{if}|\sum_E|(M_f)_{iE}|\le Ct/L
+}\tag{K5}\end{equation*}
+控制。细部用的是行和。若换成细部列和会损失 $L^2$。观测与粗输入位置系数各 $\le Ct$。以 (K2) 消粗输入，每条细边只在有界多个块对中，所有大边花 $CD_{\rm in}/L$。大噪声花 $CN_0/W$。小量每个至多 $C_Wt^2$。每个此类窗指定一条 $r_e\ge P/4$ 的见证，所有涉及它的中心及位置合计 $\le C_LM^D$，故小量及 $Z_{\rm d}$ 花 $C_{L,W}M^D(t/P)D_{\rm in}$。面积重数在这一项只乘小量。\par
+由此在计选中行之前，上述全部损失至多\par
+\begin{equation*}\displayfit{.855}{%
+\left[\frac{C}{L}+\frac{C}{W}
++C_{L,W}M^D\left(\frac{e^{-c_LM}}t+\frac{T_*^2}t+\frac t{T_*}+\frac tP\right)\right]{\cal L}.
+}\tag{K6}\end{equation*}
+$C$ 不依赖 $W,L$。在使用 (K3) 的条件上依次取 $W$ 和 $L$ 使前两项各 $\le a/8$，其余在最后取 $H$ 时压至 $a/8$。$t/T_*=pJ^{-.01}\to0$，这里的极限在 $P_0$ 固定后取。\par
+\subsection*{\color{ink}2.4　抽取仿射行}
+外点写 $\xi_x=u_x+T_x z_x$，$T_x=q'_{[x]}$，此处 $u_x$ 是主对数切向量，$z_x$ 无符号。以 $D_\sigma$ 记球面选中行的有号外列，$D$ 为对应无号列，$D_w$ 为含 $\sqrt\chi$ 实列，$D_e=(D_\sigma\otimes I_3)\oplus D_w$。插入外点归一高斯 $\exp[-B\|Dz\|^2/2]$ 连同精确归一因子。角和法向到 $\xi$ 是正交换元。每个触外点的数值行都已选，因 $3M-M/100>2.5M$。每个外部整块仅靠内部直接边和 $Q$ 观测已有 $c_L$ 正谱隙，沿块内折路写 $f_x=Qf+\sum_y Q_y(f_x-f_y)$ 后平方求和即得。绝对行列和给上界。主子阵外延零继承两界。\par
+按 (K16) 取 $F$，在同行片把零角球面行投影到最近粗参考的切面（并列取投影平均），加冻结列裁过的相对角。实部不投影且冻结相对值裁在同一平台。减去已选的 $|D_e(\xi,v)+F|^2/2$ 每行一次。换元 $(\xi,v)=\mu+gZ$ 后加回 $|D_e\mu+F|^2/2$ 定常平方，非负。近核心的选中行都已启用且在真默认上。记其球面仿射部分（无法向）为 $a_i$。在同行片\par
+\begin{equation*}\displayfit{.994}{%
+T_i\cdot(T_y-T_x)=\tfrac12(|T_x-T_i|^2-|T_y-T_i|^2),\qquad
+T_i\cdot u_x=(T_i-T_x)\cdot u_x.
+}\end{equation*}
+故 $|a_i|\le C_LM^Dt$，$|T_i\cdot a_i|\le C_LM^Dt^2$。主图 $\mathrm{Exp}_{T_x}u_x=T_x+u_x+O(|u_x|^2)$，均值归一的首微分在同块切面为恒等，物理行差 $\le C_LM^Dt^2$，实部差为零。由\par
+\begin{equation*}\displayfit{.994}{%
+D_\sigma(Tz)_i=T_i(Dz)_i+b_i,\qquad
+|b_i|\le C_LM^Dt\sum_{I_i}|z_x|
+}\end{equation*}
+得法向平方相减后负部至多 $C_LM^D(t^2\sum_{I_i}|z_x|+t\sum_{I_i}|z_x|^2)$，具体四项为 $2(T_i\cdot a_i)(Dz)_i,2a_i\cdot b_i,2(Dz)_i T_i\cdot b_i,|b_i|^2$ 的绝对值之和的一半。纯物理平方再损 $C_LM^Dt^3$。冻结点没有法向列。所有估计在闭导数支撑上有效。\par
+$\mu=-\Pi^*D_e^*F$，$\Pi$ 是保留全部触窗行的主子阵逆列窗，下文 (K17) 与有界的 $F$ 给 $\|\mu\|_\infty\le C_LM^Dt$，与冻结实根及整数大小无关。代 $|z_x|\le C_LM^Dt+g|Z_x|$，乘回 $B$。单项的 $Bt^3,Bt^2g,Btg^2$ 分别至多 $C g(p^3+p^2+p)$。每个读坐标有至多 $C_L M^D$ 次出现。合并 (K6)，对本组分配的能量 $E_c$（包括法向、减仿射、加定常，不含行列式）有\par
+\begin{equation*}\displayfit{.855}{%
+B E_c\ \ge\ \tfrac a2 B{\cal L}
+-e_0\left(M^Ds+\sum_{I_c}|Z_x|^2\right),\qquad
+e_0=C_Lg\,\mathrm{poly}(M,p).
+}\tag{K7}\end{equation*}
+$5M$ 到 $8M$ 间只加定常平方，不曾要求它与未归组的残差同号。$s=0$ 时无归组项。未归组残差只对\textbf{整差}乘剖面，$Z$ 护栏内作普通顶点，护栏外归入失败，见 §4。\par
+\section*{\color{ink}3　冻结与余量分配}
+在 (K7) 置 $\kappa=a/16$，右边正款为 $8\kappa B{\cal L}$。分配下表中的份数。“一份”对该行所列的量表示乘 $\kappa B$。表中可以丢弃未用余额，不能把已用项再次提取。\par
+{\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.25}\begin{tabular}{@{}p{0.175\linewidth}p{0.77\linewidth}@{}}\toprule
+分项 & 份数及用途\\\midrule
+$A=t^2s$ & 两份给冻结归一、孔窗与实积分常数，两份给法向迹、导数及额外幂，四份留作选取的种子价\\
+$D_{\rm in}$ & 两份给整量及树差积分，两份给真实增量多项式，两份给新曲率，两份保留\\
+$D_{\rm out}$ & 两份给输出多项式，两份专供实际直尾和相位恢复，四份保留\\
+$N_0$ & 两份给冻结实根，两份给观测多项式，四份保留\\
+\bottomrule\end{tabular}\par}
+\textbf{冻结积分。} 固定 $Z$，取固定 $\alpha_0>0$。每冻结块的内部树边差、未拟合非树及跨边实增量和该块观测位移按\par
+\begin{equation*}\displayfit{.855}{%
+\exp\left[-\alpha_0\left(\sum_{\rm tree}|\Delta w|
++\sum_{\rm res}|\Delta w+P\bar k|
++\sum_{\rm fr}|\eta_Y^w|\right)\right]
+}\tag{K8}\end{equation*}
+提出。每条边至多一次，树差使用 $\bar k=0$。$r>t$ 用 $\kappa Bt\to\infty$，$r\le t$ 花 $\alpha_0t$。噪声种子用 $\kappa B|\eta|^2\ge\alpha_0|\eta|$，其余花 $2\alpha_0 Wt$。约束外延先固定各块分支，所有跨边未拟合整数只出现在残边项，\textbf{上界时}去掉判别和相互限制。若最接近零的整数项按 1 算，余项几何和给\par
+\begin{equation*}\displayfit{.994}{%
+\sup_y\sum_m e^{-\alpha_0|y+Pm|}
+\le1+2/(1-e^{-\alpha_0\inf P}).
+}\end{equation*}
+平坦块实目标是 $Q$ 均值，曲率块固定候选后实目标是该点的树提升。二者都等于根平移加上树差的函数。候选数与分支合计每块至多 $C_L$。在树根和树差坐标中 Jacobian 为一，先积根给 $2/\alpha_0$，各树差亦然。每个冻结球面质量为一。所有这些成本至多 $e^{C_LM^Ds}$，没有 $P$ 的正幂。混合边即便含外点变量，未拟合者的两块全冻结，已拟合者不需再作整数求和。\par
+每缺一细点、一个归一因子，代价至多 $e^{C_L(1+|\log g|)}$。每受孔影响的窗对角 $\log$ 项由主子阵谱带 $[c_L,C_L]$ 有界，$O_L(M^Ds)$ 个位置。导数按下节估计。$C_LM^D(1+|\log g|)=o(p^2)$，故首项两份足够。多项式估价用 $x^m e^{-b x}\le(m/(eb))^m$ 及其平方版，$m$ 有固定上界，$Bt,Bt',B$ 均有正下界。真实增量求和的次数只损失总载荷的固定幂。裸的 $P k$ 或未减根的实值从不单独求矩。\par
+\textbf{两个保留价。} 首先保留 $2\kappa Bt'\sum_{D'}r'_E$，供 \hyperlink{C}{附录 C} 在每边唯一所有者上合并两次动能改写及裁剪相位的恢复。两次刚度改动为 $O_L(1)$ 时，其实部向上至多 $C_Lt'r'_E$，$H$ 大后只用一份，纯相位模为一，差至多用一次 $C_Lr'_E$ 及其系数差。未改写时两份原封保留。其次，有本地细曲率时可以单列\par
+\begin{equation*}\displayfit{.855}{%
+2\kappa B D_{\rm in}\ge \kappa BtP/2
+\ge (\kappa\pi/4)\sqrt\beta\,p,\qquad B/J\ge1/2 .
+}\tag{K9}\end{equation*}
+只取一条见证一次。因 $A$ 已从独立的八份分配，保留这两价不降低种子价。若无曲率不取 (K9)。其他标志的直接值未被某个邻近大值代付。\par
+\section*{\color{ink}4　比值链、分数、联合尾}
+给全部外列精度 $\mathcal A=D_e^*D_e$ 及辅助标量精度分别作列窗。写 $\Pi_u$ 为各主子阵 $(\mathcal A[\Omega_x]+uI)^{-1}$ 的中心列补零，$E_u=(\mathcal A+uI)\Pi_u-I$。共轭 $e^{b\,d(\cdot,x)}$ 只改变矩阵算子范数 $O_L(b)$，先令 $b$ 小于统一谱隙允许值，逆矩阵逐元 $\le C_L(1+u)^{-1} e^{-b d(x,y)}$。窗内残差为零，窗外 $uI$ 不贡献，故略小指数行列和内 $\|E_u\|\le C_L e^{-c_LM}/(1+u)$。同一几何下求导使用 $\partial G=-G(\partial{\cal A})G$，残差仍在窗外。此处及以下用附录 D §§2–5 构造、§6 估计的正历史连续路径，在当前形状插值两种历史核，再对插值核做一次完整自由构造。由 D 的统一界，参数导数给 $C_L E$，$E=L^{-h}+|\lambda|/J$。$h=0$ 只做两次单端估价。\par
+取 $\Pi=\Pi_0,\ C_s=(\Pi+\Pi^*)/2,\ R_1={\cal A}C_s-I$。$\Pi-{\cal A}^{-1}={\cal A}^{-1}E_0$ 及其转置给 $C_s$ 一致正谱带，$R_1$ 和 $I-{\cal A}\Pi^*$ 的指数范数 $\le C_Le^{-c_LM}$。先缩并成整个有限矩阵元才取绝对值。参照测度为 $N(0,C_s)$。对已抽仿射平方换元后，除定常项还要保留\par
+\begin{equation*}\displayfit{.994}{%
+\tfrac12 Z^*(C_s^{-1}-\mathcal A)Z-g^{-1}[(I-\mathcal A\Pi^*)D_e^*F]^*Z,\qquad
+C_s^{-1}-\mathcal A=\sum_{\ell\ge1}(-R_1)^\ell\mathcal A .
+}\end{equation*}
+若外点数为 $n_e$，把法向归一化、环境高斯及面积常数合并恰为\par
+\begin{equation*}\displayfit{.994}{%
+(2\pi g^2)^{3n_e/2}(4\pi)^{-n_e}
+\det(D^*D)^{1/2}\det(C_s)^{1/2}.
+}\end{equation*}
+观测每块另有 $T\, Z_2(B)^{-1}\sqrt{B\chi/(2\pi)}$，其中 $Z_2(B)=(1-e^{-2B})/(2B)$。定常平方只计一次。以上体积因子的对数含 $\frac12\operatorname{Tr}\log(I+R_1)$ 及 $-\frac12\log\det\mathcal A$，辅助标量另加正半个对数行列式。后两类 $\log$ 用 $(1+u)^{-1}I-(\mathcal A+uI)^{-1}$ 的迹积分，抽掉窗对角后每链有 $\Pi_u$ 及至少一个 $E_u$，故有 $(1+u)^{-2}$。无号法向的长链按自身精度计算。实际窗对角与无孔全核体相的差分成孔附近的 §3 补偿和无孔处每位置 $C_Le^{-c_LM}$ 的局部数值误差。这里与正式 Wick 核替换分别估计，后者见 \hyperlink{B}{附录 B}。\par
+每条 $\ell\ge1$ 跳链取一个字母 $e^{Q_\alpha}-1$。其原指数有\par
+\begin{equation*}\displayfit{.994}{%
+|Q_\alpha|\le e_\alpha(1+\|\Pi_{J_\alpha}Z\|^2),\qquad
+e_\alpha=C_Lg^{-D}\mathrm{poly}(M,p,1+\ell)(C_Le^{-c_LM})^\ell .
+}\end{equation*}
+固定总阶导数在同一上界上至多附加多项式和相应参数因子。这里 $J_\alpha$ 是直接随机读集，行列式可为空，完整记录另含所有正反窗口。每次命中枚举至多 $(1+\ell)(C_L M^D)^{\ell+2}$，且读点 $\le C_LM^D(1+\ell)$。$M/\log(1/g)\to\infty$ 令 $e_\alpha^{1/8}$ 带任意预定的 $e^{C\ell}$ 仍有小命中和。链上的任一相位按原路径输送。相离分量的交叉协方差为零只指有限程参照的所读边际，恢复这些链后得到真积分。\par
+\textbf{一次共同输运。} 在给定连通选取中把所有硬物理点取并，只对这些点换成 $(q_x,w_x,z_x)$，冻结量也固定，其余点留 $Z$。逆坐标为\par
+\begin{equation*}\displayfit{.994}{%
+g^{-1}(\log_{T_x}q_x+T_xz_x-\mu_x^q,\ w_x-Tw'_{[x]}-\mu_x^w).
+}\end{equation*}
+逆 Jacobian（相对未归一球面面积）为 $g^{-4}|u_x|/\sin |u_x|$，对概率面积再乘 $4\pi$。闭保护离图边界有正距，速度可在稍大邻域延拓。此处 $I$ 为该连通选取的全部随机读点之并，含未换元点。取联合边际 $C=C_s[I,I]$，在这个空间求逆。记速度场为 $\mathcal V_x=\partial Z_x$，未换元点上的速度为零。对密度和 Jacobian 求导得到\par
+\begin{equation*}\displayfit{.855}{%
+\operatorname{div}\mathcal V-Z^*C^{-1}\mathcal V+
+\tfrac12\{Z^*C^{-1}\dot C C^{-1}Z-\operatorname{Tr}(C^{-1}\dot C)\}.
+}\tag{K10}\end{equation*}
+第一项由 $\partial(DZ)=(D_Z\mathcal V)DZ$。没有对硬权求导。固定物理变量的旧权显差单独望远镜。对硬边界的所有依赖已在输入物理点、临近冻结变量和固定整数上，最短输出规则在空库存延拓恒定。导数中不产生旧相位系数，规则见 §5。\par
+$C^{-1}$ 一致有界，读维数 $\le C_LM^D(1+S)^D$，$S$ 为全选取载荷。主角对数在保护内有界到各固定阶，$z_x$ 线性，$|z_x|\le C_LM^Dt+g|Z_x|$。用 $-C^{-1}(\partial C)C^{-1}$ 和乘积法则，至多八次输出微分或七次加一次比较，扣掉 §3 真实增量矩后，额外成本至多 $C_Lg^{-D}\mathrm{poly}(M,p,1+S)(1+\|Z\|)^D$，只发生一次总多项式。变更映射用未变旧正则项的第八阶，显差只用七阶。无硬读的普通项保持 $Z$，光滑剖面的 $t^{-1}$ 用相对量方向 $O_L(M^Dt)$ 和位置权抵消，不允许无条件提 $g^{-D}$。固定连通选取先作有限截断。固定物理点后，$|Z_x|^2=g^{-2}(|\log_{T_x}q_x-\mu_x^\perp|^2+|z_x-T_x\cdot\mu_x^q|^2+|w_x-Tw'_{[x]}-\mu_x^w|^2)$。角图项在闭保护内有界，冻结均值一致有界，后一线性项在该保护内也有界。小邻域中改参后的负二次型便可支配法向平方及未换元点的 $|Z|^2$，常数此时允许依赖固定层、选取和基点。闭保护外整项延零。凡同读硬点的光滑因子，须同时按此速度求导。在参数小邻域用稍损的负高斯平方及 (K8) 的一半支配导数，最后换回当前律估计。全选取和的独立换序支配见 C，不把下列逐选取包络再指数化。\par
+\textbf{一次倾斜。} 记 $n$ 为原始局部失败数。§§6–8 的试解 $b=(\mathcal P-\mathcal J)y$ 满足 $F^{\rm lin}=-D_\infty b$，代 $\mu-b=-\Pi^*D_e^*(F+D_e b)+E_0^*b$ 给平台。按 §1 的加大常数，每个失败及其混合导数闭支撑上 $\|\Pi_{I_\ell}Z\|^2\ge c_f^2p^2$，$c_f>0$ 可依赖 $L$。细边及观测用本边两点或整块，角图用本点（近孔也有 $g|Z_x|\ge3\pi/16$），法向尾用其 $p$ 护栏。旧长标签的去护栏不按任意多次局部失败计。$b_0=C_LM^2$ 同时界读集大小和每坐标重数，因每原始行至多一次，固定位置只遇 $O_L(M^2)$ 个局部行心。\par
+未归组行用 $\prod_{I_i} C_{p,2p}(Z_x)$ 分普通与尾。普通段不收法向迹，尾段的 $|e^V-1|$ 取 $2e^{|V|}$，以 (K7) 的法向计算对完整差逐行估计。故核心与尾共给 $\exp(d+Z^*D_0Z)2^n$，$d,D_0\ge0$，$\|D_0\|\le e_0=o(1)$，$d+\operatorname{Tr}D_0\le C_L e_0 M^D(s+n)$。记 $C\le c_* I,\ \eta_0=(16c_*)^{-1},\ v_\alpha=\sqrt{e_\alpha}$。每个选中比值减一由 $v_\alpha\exp(2v_\alpha(1+\|\Pi_{J_\alpha}Z\|^2))$ 界住，导后多项式同上。用\par
+\begin{equation*}\displayfit{.994}{%
+A_0=D_0+2\sum_\alpha v_\alpha\Pi_{J_\alpha}
++\frac{\eta_0}{b_0}\sum_{\ell=1}^n\Pi_{I_\ell}.
+}\end{equation*}
+取 $H$ 使 $\sup_x\sum_{\alpha:x\in J_\alpha}v_\alpha\le 1/(64c_*)$，则 $\|A_0\|\le1/(4c_*)$。失败换成倾斜留下 $-\eta_0 c_f^2 p^2 n/b_0$。完成一次平方得到协方差 $\le 2c_*I$ 和代价 $\exp(2c_*\operatorname{Tr}A_0)$。失败迹至多 $\eta_0 n$，与 $2^n$ 和法向的 $n$ 部分合计可压在失败价四分之一。核心部分用 §3 的 $A$ 第二笔。每条链连迹有 $v_\alpha\exp((2+4c_*|J_\alpha|)v_\alpha)\le e_\alpha^{1/4}$。固定负幂和对数只能在已有核心、失败或指数小价时使用，依次可由 $A$ 第二笔、失败价四分之一或一条链从四次根到八次根的差额支付。取 $P_0>2D+20$ 后 $H$ 足够大即同时满足。\par
+故舍去多余正款，选取积分有下列保守上界，$\kappa_1>0$ 可取 $\le\kappa$，$\kappa_2=\eta_0 c_f^2/4$，\par
+\begin{equation*}\displayfit{.855}{%
+C_L(1+S)^D\prod_i a_i\prod_\alpha e_\alpha^{1/8}
+e^{-\kappa_1 p^2s-\kappa_2 p^2 n/b_0}
+e^{-2\kappa Bt'\sum_{D'}r'_E}\,{\cal C}.
+}\tag{K11}\end{equation*}
+$a_i$ 是普通、旧标签各自的确定性价，$\mathcal C$ 表示下一节可取的曲率因子，无需时为一。确有 $4\kappa BA\ge2\kappa p^2s$。一次比较另带参数 $E$ 或一处旧差，此处尚未作树和。选取无异常时使用普通估计或孤立项专证。$s$ 价一半供计数及幂损，另一半允许从一开始在权上乘 $e^{2p^{3/10}|D'|}$，因 $|D'|\le s$。只在最终非空标签处恢复一次。命中和的覆盖补偿均按此规则，不再调用 (K9)。\par
+\section*{\color{ink}5　两种额外帽与一次差}
+令 $F_0=0,\ F_{h+1}=F_h+c_{\rm cur}\sqrt\beta\,p_j$，$0<c_{\rm cur}<\kappa\pi/4$ 固定。对任一覆盖标签 $\ell$ 写 $\mathcal K_\ell$ 为“其库存某边邻接 $dk\ne0$ 的面”，这项读数含相邻所有格边。证明单步保持\par
+\begin{equation*}\displayfit{.855}{%
+k^F_\ell{\bf1}_{\mathcal K_\ell}=0,\qquad
+\sup_x\sum_{\ell:x\in P_\ell}e^{64s_\ell}
+\|k^B_\ell{\bf1}_{\mathcal K_\ell}\|_\infty
+\le\omega_j e^{-F_h}.
+}\tag{K12}\end{equation*}
+初层参考直接检查，热环由普通覆盖帽即得。\par
+给定一条强制输出边邻接非平坦面。该边为真输出种子，四块、四块角和相关默认在同一 $50M$ 核心。由 §1 至少有一个本地细面非平坦，取一条 $|u|\ge P/4$ 的细见证，必在 $I$ 且其唯一旧所有者确已选取。若某配置没有此所有者，真库存测试先给零。旧所有者与该核心相交。参考端此分量逐项为零。热环端对旧所有者用 (K12) 的受限命中和，从当前 (K11) 单独取 $\mathcal C=e^{-c_{\rm cur}\sqrt\beta p_j}$，由 (K9) 保证。若不同积分点或上确界的场需要不同见证，可先用所有可能的见证所有者指示之和上界，或按固定顺序选第一条。对每个旧标签只使用“某边邻接”的上确界。标记数最多总载荷的固定幂乘 $C_LM^D$，或以一次形式变量树和支付。重组后每个非空库存是原非空库存的并，禁止背景、补偿与有界重置不删除原所有者。故本项在任一产生该限制的新分量上留 $e^{-F_{h+1}}$，其余仍有普通覆盖价。这是 (K12) 的两条单端归纳链。\par
+另算比较差。若本地有实际细曲率，先在原始积分的该分支作热环单端估价，参考值为零。旧受限标记给 $e^{-F_h}\le L^{-h}$，因为 $c_{\rm cur}\sqrt\beta\inf_j p_j\ge\log L$，对 $h=0$ 取一。无需同时领取旧差帽或再领取一次 $e^{-F_h}$。这同样适用于没有输出清单的带细曲率分量，空库存需要的导数由热环单端八阶支付。若差只因别的分量有曲率，此处不借该价。无本地细曲率时 (K1) 的余相位逐项为一，可在固定片沿自由路径或旧显差望远镜只作一次标记。曲率分类发生在取背景对数、系数归并和消低阶之前，不在最后对两个已合并的数追溯。每次重组分别传递普通、受限、显差三种估计。受限计算中的一个旧标记与差计算中的一个标记从不相乘。由此 $\theta$ 可任意大，改变 $LT\theta$ 后仍只对\textbf{新提取}的实一次系数支付裁剪恢复的差价。\par
+\section*{\color{ink}6　局部图、预测命题和实际仿射行}
+在 §1 的固定初选与共同片下，记外点 $x$ 所在块为 $[x]$，$T_x=q'_{[x]}$。采用三维环境坐标 $\xi_x$ 与物理实相对坐标 $v_x$，记\par
+\begin{equation*}\displayfit{.994}{%
+u_x=\operatorname{pr}_{T_x^\perp}\xi_x,\quad
+z_x=T_x\cdot\xi_x,\quad q_x=\operatorname{Exp}_{T_x}u_x,\quad
+w_x=Tw'_{[x]}+v_x,\qquad
+(\xi,v)=\mu+gZ .
+}\end{equation*}
+这里 $Z_x$ 合计四个实分量。实观测和实梯度行同乘 $\sqrt\chi$，故其实坐标精度中含 $\chi$。在预测上标 $0$ 处取 $Z=0$，$r_e$ 是输送后弦及实增量的合并欧氏范数，$\eta_Y$ 是观测目标与输入均值的弦及实差，实差在归约前用输入单位。记 $D_e$ 为选中仿射行的外部列矩阵，$F$ 为其常数部分，$r_s=D_e\mu+F$。\par
+\textbf{局部引理。} 设 $b_M=C_L M^D(t^2+t e^{-c_L M})$。均值用实际带孔列窗计算。对任意外点，统一于所有冻结变量，有 $|\mu_x|\le C_L M^Dt$。对锚点距种子 $>5M$ 的单条细边、单个块、单条选中行及其短读数，有\par
+\begin{equation*}\displayfit{.855}{%
+|\mu_x|\le Ct+b_M,\quad |T_x\cdot\mu_x^q|\le b_M,\quad
+r_e^0\le Ct/L+b_M,\quad |\eta_Y^0|\le Ct+b_M,\quad |r_{s,i}|\le b_M .
+}\tag{K13}\end{equation*}
+此处 $r_{s,i}$ 是整个仿射残差，不含高斯样本。实际用到的未归属定常行距种子 $>8M$，未归属默认因子距种子 $>14M$。全局角图失败在靠孔处也允许。一次差取\par
+$\epsilon=L^{-h}+|\lambda|/J$\par
+时，预测的光滑向量及残差有相应的差估计，见 §7.3。对任意 $n$ 个\textbf{原始}失败，含闭导数支撑，其联合高斯概率满足\par
+\begin{equation*}\displayfit{.855}{%
+{\mathbb P}(\mathcal E)\le
+\exp(-c_Lp^2n/M^d)
+}\tag{K14}\end{equation*}
+其中 $d$ 固定。§4 说明该估计如何在法向、比值与输运分数同时出现时使用。\par
+\textbf{标量输入。} 仅就预测，使用附录 D §§1–5 的下列标量结论。无穷覆盖格上写 $X=A d,\ X'=A'd'$，$\mathcal M$ 表正完成中的 $M$，$\mathcal P=P_h$ 表条件预测，不与周期 $P$ 混用。对两个形状分别有\par
+\begin{equation*}\displayfit{.855}{%
+\mathcal M X'=(X\mathcal P,\,I-Q\mathcal P),\quad
+\mathcal P 1=1,\quad
+\sup_x\sum_Y e^{c|Y-[x]|}|\nabla_f^k\mathcal P(x,Y)|
+\le C_k L^{-k},\qquad 0\le k\le2 .
+}\tag{K15}\end{equation*}
+第一式由附录 D (D12) 得出，第一分量用边交织式，第二分量用 $K'=I-Q\mathcal P$。实坐标各行同乘 $\sqrt\chi$ 不改变条件预测。$A,A',\mathcal M$ 有指数行列矩，实际截断算子加下标 $s$，与全算子之差在略小指数的行列矩中为 $C_Le^{-c_L M}$。相同模板下核及截断误差的一次差分别另带 $C_L\epsilon$，由附录 D、形状解析性与形状差 $O(|\lambda|/J)$ 得到，在 (D3) 中取 $L\ge A$。历史为零时，两种初值可在并集行空间补零，此时 $\epsilon\ge1$。没有用关于非平坦全环的自由恒等式。\par
+\subsection*{\color{ink}6.1　剖面和硬保护}
+令 $C_{a,b}(x)=\psi((|x|^2-a^2)/(b^2-a^2))$，其中 $\psi$ 光滑、值在 $[0,1]$，在 $(-\infty,0]$ 为一、在 $[1,\infty)$ 为零。第一轮在每边、每块开 $G+(1-G)$，\par
+\begin{equation*}\displayfit{.994}{%
+G_e=C_{t/4,t/2}(r_e),\qquad G_Y=C_{Wt,2Wt}(\eta_Y).
+}\end{equation*}
+所有剖面用未乘 $\sqrt\chi$ 的物理长度。\par
+设某整块的内边和观测默认均保留。块内两点用至多 $2L$ 步相连，逐步 $r_e\le t/2$，故球面弦与实差各 $\le Lt$，$|Qq|\ge1-Lt>3/4$。由观测默认和 $Q$ 的非负归一性，\par
+\begin{equation*}\displayfit{.994}{%
+|q_x-T_x|\le(2L+2W)t,\qquad |v_x|\le(L+2W)t .
+}\end{equation*}
+在主角图用 $|u|=2\arcsin(|q-T_x|/2)$。取 $a=K_{L,W} t$，先要求 $K_{L,W}\ge100(1+L+W)$，§8 还按预测常数放大，最后由 $H$ 使 $8a<\pi/4$。上述相对量 $|u|,|v|$ 均小于 $a/4$。这些结论对光滑剖面的闭导数支撑仍成立，因为默认及其导数的支撑分别在 $r_e\le t/2$ 和 $|\eta_Y|\le2Wt$。初始全乘积中每个外块都有这些默认。选中且归组的行所读整块也有，其所需默认都在 $14M$ 内。靠最外圈的归组默认本身可能缺少连带的其它默认，采用下列附着保护。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}每个外点另乘全局图因子 $G_x^{\rm ch}=C_{\pi/4,\pi/3}(u_x)$，在原主角域外延零，把切面延到整个平面。球面 Jacobian 除常数后用 $\operatorname{sinc}(|C_{2a,4a}(u_x)u_x|)$。前者可开成一加失败，后者只开普通增量。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}在核心、归组默认、旧覆盖及其它硬读的外点附\par
+$H_x=C_{\pi/2,3\pi/4}(u_x)C_{a,2a}(u_x)C_{a,2a}(v_x)$。对可选硬指数用 $1+(\prod H_x)(e^V-1)$，每个强制硬项连同保护整体使用，保护为零处整项延零，不单独打开 $H_x$。在选中行的仿射常数里，对冻结点用 $C_{a,2a}(u)u$ 与 $C_{a,2a}(v)v$，冻结主对数超出此图延零。真冻结积分里的实际能量仍用真物理量。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}未归组的边或观测默认先附全部实读外点的 $C_{a,2a}(u_x)C_{a,2a}(v_x)$，在此支撑内用真 $q,w$ 和归一均值算出 $\widetilde G$，支撑外延零。随后开成 $1+(\widetilde G-1)$。归一无奇点，因一个块内所有 $T_x$ 在同片相同，故 $|Qq|\ge1-2a$。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}未归组的选中行，设 $L_i$ 为小片物理半平方加辅助法向半平方，$A_i$ 为抽取的仿射半平方。用 $A_i+\chi_i(L_i-A_i)$，$\chi_i$ 是读点上 $\prod C_{a,2a}(u_x)C_{a,2a}(v_x)$，不裁法向。其它局部缺陷行需延拓时也只裁完整差。远处旧图在每条读边上用 $C_{t/2,3t/4}(r_e)$，保留原路径，旧图触及 $14M$ 内则仍按硬项处理。\par
+上述修改于第二轮打开之前精确。原全扇区非零时，平台均为一或保持原值。反向，若修改后的未展开乘积非零，则每个外点在全局主角图内，且外块每条内边及各观测都有真实默认约束。新默认的非零本身保证处在计算这些约束的真片上。再次应用块内路径界，得到 $|u|,|v|<a/4$，故所附保护和裁剪均恢复原值。冻结角的使用处同理。这个反向步骤排除了多余指数原像和截断后另生的样本。\par
+\subsection*{\color{ink}6.2　仿射行与局部逆}
+在每个选中行的共同片，记块复制算子 $\mathcal J y(x)=y_{[x]}$，$Q\mathcal J=I$。局部取 $V=q'$ 或 $V=Tw'$，实数据在拟合片上可先减同一常数。按 (K4)，物理行是 $R=(X_{\rm phys}-\nu,Y_{\rm phys}-\omega)$，其中 $(\nu,\omega)=\mathcal M_s \zeta$。选中行的整套读数上输出无标志，所以 $\zeta=X'_sV$，$X_s=A_s d$，$X_s'=A_s'd'$。输入相对角、相对实量全为零时，观测行 $Y_{\rm phys}=0$，故\par
+\begin{equation*}\displayfit{.855}{%
+R_s^0(V)=\binom{X_s\mathcal J V}{0}-\mathcal M_s X_s'V,\qquad
+D_s=\binom{X_s}{-Q}.
+}\tag{K16}\end{equation*}
+实坐标行的右边和 $D_s$ 另同乘 $\sqrt\chi$。球面行按各自三个环境分量作用。给每个行编号 $i$ 取一个读区内输出参考 $T_i$，对称并列时平均相应的投影且保留全部参考。令 $\mathcal R_i$ 为这个切面正交投影或其平均，在实坐标行取恒等。常数 $F_i$ 取 $\mathcal R_i R^0_{s,i}(V)$ 加 $D_s$ 在冻结列作用于已裁角或实差的值。写回原片时球面列按从点片到行片的符号输送，所有常数项也在行片书写。仅对全域延拓，如需要，可在 (K16) 内将读到的各粗边增量乘 $C_{5t',6t'}(r'_E)$，原支撑与 $4t'$ 延拓上都为一。由于复制场在块内差为零、跨块只有一条粗边差，(K16) 两项都只需增量，无裸实根或 $P k$。\par
+此处的行投影及其法向误差已于 §2.4 估计。令 $\rho=\lfloor M/K\rfloor$，§4 的列窗与估计写成\par
+\begin{equation*}\displayfit{.994}{%
+(\Pi_u)_{yx}=\mathbf1_{y\in\Omega_x}
+[(\mathcal A[\Omega_x]+uI)^{-1}]_{yx},\quad
+E_u=(\mathcal A+uI)\Pi_u-I,\qquad u\ge0 .
+}\end{equation*}
+在下式中指数取足够小的固定 $c_L>0$，范数为绝对指数行、列和的较大者。\par
+\begin{equation*}\displayfit{.855}{%
+\|\Pi_u\|_{\exp}\le C_L/(1+u),\qquad
+\|E_u\|_{\exp}\le C_Le^{-c_LM}/(1+u).
+}\tag{K17}\end{equation*}
+同一几何下，主子矩阵逆差用 $G_1-G_2=G_1(\mathcal A_2-\mathcal A_1)G_2$。在窗内残差差仍为零，窗外对乘积分差，故两式的差都另带 $C_L\epsilon$。这一步不要求孔洞有规则形状。\par
+置 $\Pi=\Pi_0$，$C_s=(\Pi+\Pi^*)/2$，$\mu=-\Pi^*D_e^*F$。$\Pi-\mathcal A^{-1}=\mathcal A^{-1}E_0$ 给 $C_s$ 与其任意主边际一致正定有界。$F$ 在全域只读裁过的冻结相对量、增量及有界投影，故 $\|F\|_\infty\le C_L M^Dt$。由 (K17) 得全域 $|\mu_x|\le C_L M^Dt$ 及差界 $C_L M^Dt\epsilon$。特别地，近孔洞估计不需要 (K13) 的远区三式。\par
+\section*{\color{ink}7　从实际列窗推出预测}
+\subsection*{\color{ink}7.1　一张局部图上的试解}
+固定 (K13) 中一个待估对象。取包含其所读各点、各点的 $\Omega_x$、所有触窗的行、这些行的全部输入输出和输送路的整块矩形 $\mathcal B$。可统一把锚点细格方盒半径 $M/20$ 内所遇整块的最小矩形加入读取，含矩形内全部粗边和无标志答案。按短合成预算及 $H$ 足够大，该矩形连同填角的半径 $<M/4$。矩形内没有冻结点或种子。若只定义空库存的局部光滑延拓，则就在该矩形取 $r'_E<4t'$，这些新增读数仍在 §8 的支撑内。\par
+在共同片选一个中心块 $O$，置 $e=q'_O$，用\par
+\begin{equation*}\displayfit{.994}{%
+y_Y^q=\operatorname{pr}_{e^\perp}q'_Y,\qquad
+y_Y^w=T(w'_Y-w'_O)
+}\end{equation*}
+表示数据，右端用提升后的值。相邻差 $\le Ct$，$|q'_Y-e|+|y_Y^w|\le Ct|Y-O|_1$。将 $y$ 按每个坐标截到矩形最近位置的办法延到无穷粗格，即 $y(Y)=y(\operatorname{clip}_{\mathcal B}Y)$。该映射对格距是 $1$-Lipschitz，故延拓后的相邻差仍 $\le Ct$，且 $\sup|y|\le C_L Mt$。这是估计试解的延拓，未将远处实值或整数送入任何无限行。球面有\par
+$q'_Y=e+y_Y^q-\frac12|q'_Y-e|^2e$。\par
+在两种标量核下分别设 $b=(\mathcal P-\mathcal J)y$。球面 $b$ 在固定的 $e^\perp$ 内。由 (K15) 的保常数和加权行和，\par
+\begin{equation*}\displayfit{.855}{%
+|b_x|\le \sum_Y|\mathcal P(x,Y)|\,Ct|Y-[x]|_1\le Ct,\qquad
+|d_f\mathcal P y(x)|
+\le \sum_Y|d_f\mathcal P(x,Y)|\,Ct|Y-[x]|_1\le Ct/L .
+}\tag{K18}\end{equation*}
+第二式对所有细边成立，包括跨块边。不能对复制场 $\mathcal J y$ 单独声称此细差增益。这里同一 $C$ 可用于所有 $L$，没有取半径 $O(M)$ 的无权最大值估计主项。\par
+令 $D_\infty=(X,-Q)^{\mathsf t}$ 表纵向叠放，下式在实坐标行整体乘 $\sqrt\chi$。代入 (K15) 直接得到\par
+\begin{equation*}\displayfit{.855}{%
+\begin{aligned}
+F^{\rm lin}(y)
+&=\binom{X\mathcal J y}{0}-\mathcal M X'y\\
+&=\binom{X(\mathcal J-\mathcal P)y}{-(I-Q\mathcal P)y}
+=-D_\infty b .
+\end{aligned}
+}\tag{K19}\end{equation*}
+因此全核线性化解的法向恰为零，实坐标也同时解\textbf{观测和梯度}两类方程。这是使用 $\nu,\omega$ 两项的地方。若只对 $X,Y$ 作平方完成，(K19) 最后一式不成立。\par
+对触及任一 $\Omega_x$ 的行 $i$，没有冻结列，且所有行的有限读数均在矩形内。将 (K16) 的球面 $V$ 换成 $e+y^q$ 只差 $C_L M^D t^2$，常向量被两处差分精确消去。投影 $\mathcal R_i$ 所差由 §2.4 也至多此量。实坐标行没有这两项误差。余下的具体截断差是\par
+\begin{equation*}\displayfit{.994}{%
+\binom{(X_s-X)\mathcal J y}{0}
+-(\mathcal M_s-\mathcal M)X_s'y
+-\mathcal M(X_s'-X')y+(D_s-D_\infty)b .
+}\end{equation*}
+由附录 D 和 (K18)，每项至多 $C_L M^Dt e^{-c_LM}$。结合 (K19)，在这些行上\par
+\begin{equation*}\displayfit{.855}{%
+|F_i+(D_e b)_i|\le b_M .
+}\tag{K20}\end{equation*}
+正规化实权按前述约定插入。所有球面等式都先在同一片计算，逐点和逐行换回原片只乘正负号。\par
+\subsection*{\color{ink}7.2　由试解到带孔均值}
+将试解 $b$ 在矩形内换回原片，矩形外所有外点置零，仍有 $\|b\|_\infty\le Ct$，不再对矩形外的行假设 (K20)。对待估读点 $x$ 有精确等式\par
+\begin{equation*}\displayfit{.855}{%
+\mu_x-b_x
+=-\big[\Pi^*D_e^*(F+D_e b)\big]_x
++\big[E_0^* b\big]_x .
+}\tag{K21}\end{equation*}
+确实，$\Pi^*\mathcal A-I=(\mathcal A\Pi-I)^*$。第一项只看触及 $\Omega_x$ 的行，由 (K20)、(K17) 估为 $C_L b_M$。第二项由 (K17) 估为 $C_L t e^{-c_LM}$。增加 $b_M$ 中的常数即得 $\mu_x=b_x+O(b_M)$。这里无需用全环真逆替换带孔数值均值，也无需比较两套冻结变量。每个所需行和点均用同一个 $\mathcal B$、同一试解，因而在原待估行上再用 (K20) 即得 $|r_{s,i}|\le b_M$。\par
+由于 $b_x^q\perp e$，$|T_x\cdot b_x^q|\le |T_x-e|\,|b_x^q|\le C_L M t^2$。球面回代和实回代分别为\par
+\begin{equation*}\displayfit{.855}{%
+q_x^0=e+(\mathcal P_q y^q)(x)+O(b_M),\qquad
+w_x^0=Tw'_O+(\mathcal P_w y^w)(x)+O(b_M).
+}\tag{K22}\end{equation*}
+这给出 (K13) 的法向和细边结论。块内任意点预测到块参考的弦及实差都由 $|\mu_x|$ 控制。$Q$ 非负归一，球面均值的模 $\ge1-Ct-b_M$，归一化映射在此处 Lipschitz 常数有统一上界。由此 $|\eta_Y^0|\le Ct+b_M$。等价地，观测首项为 $(I-Q\mathcal P)y=-Qb$。这就证完 (K13)。\par
+\subsection*{\color{ink}7.3　微分与比较}
+固定片、库存及开合状态。空输出库存取粗方向上限 $t'(1+\operatorname{dist}(Y,o))^8$ 的独立旋转场及实平移方向，非空库存不对输出场取导。对一次参数差的光滑部分用七个输出导数，其余用八个。以下 $\Lambda_0$ 可取所有所读粗点上 $(1+\operatorname{dist}(Y,o))^8$ 的最大值，换到原输出记录上至多损失 $(1+M(1+S))^8$ 的一固定倍数，$S$ 为记录总载荷。\par
+1. 在给定场处，§7.1 的 $e$ 和实参考常数可固定为基点值再作局部微分。球面恒等式 $e\cdot(V-e)=-|V-e|^2/2$ 在此邻域仍成立。正阶导数落在 $V$ 上一次给 $O(t'\Lambda_0)$，连续 $k$ 次给 $O_k((t'\Lambda_0)^k)$。$V-e$ 的值为 $O_L(Mt)$，所以 (K20) 中的二次差在 $k$ 次导数后仍 $\le C_L M^D t^2\Lambda_0^k$。投影损失可直接用 §2.4 的两弦平方差作乘积微分。$\mathcal B$ 的位置截断是线性复制，故核截断的误差导数 $\le C_L M^D t e^{-c_L M}\Lambda_0^k$。在 (K21) 中 $\Pi,D_e,E_0$ 对这些方向固定，余项仍 $\le b_M\Lambda_0^k$，(K22) 同理。若让参考随场变，也只需对同一二次乘积逐项求导。§2.4 中对固定物理点作主对数及裁剪时，$C_{a,2a}(x)x$ 的第 $k$ 阶微分至多 $C_k a^{1-k}$，外方向微分的 $t$ 因子抵消相应负幂。对固定 $Z$ 的外点，角本身小不能约束法向，须在 §4 另记多项式。这里始终微分等式和余项的乘积表达，不对模长上界作微分。\par
+2. (K18) 的值和主导数不必付 $M^D$。例如 $k=1$ 时由位置截断的距离不增性，\par
+\begin{equation*}\displayfit{.994}{%
+\sum_Y|\nabla_f^r\mathcal P(x,Y)|\,|\dot y_Y|
+\le C t' L^{-r}(1+\operatorname{dist}([x],o))^8,\qquad 0\le r\le 2 .
+}\end{equation*}
+这里固定基点参考，$\dot y_Y$ 是粗方向导数，因 $|\dot y_Y|\le C t'(1+\operatorname{dist}([x],o))^8(1+|Y-[x]|)^8$ 可直接用 (K15)。$b$ 的零阶细差情形另有复制场导数，费用同阶。对两点或小载荷的一个完整多项式包取包含全部所需窗的同一平坦好图，统一填满矩形并只作一次位置截断，只要图有共同提升且其填充仍在指定输出域内。长路不假设可这样填充，使用逐窗实际提升和原输送路径。$k\ge2$ 时每个主场项本身也已有至少两个 $t'$ 因子。\par
+3. 对 $h\ge1$ 取附录 D §§2–5 的连续自由核路径。对路径每一点，(K15)、(K19) 精确成立，核的一次路径导数在相同行列矩、截断差和 (K17) 中另带 $C_L\epsilon$，$|\dot g|\le Cg\epsilon$，几何、$T$、实单位与当前片不变。在 (K19) 的零等式中求导，再对 (K20) 的四项截断差及二次项分别用乘积法则，得到相应带 $C_L\epsilon$ 的界。(K21) 中的 $\dot\Pi^*$ 乘已小的残差，$\dot E_0$ 仍指数小，故余项仍为 $C_L\epsilon\,b_M$，正规导数再乘以上位置权。全域则 $|\dot\mu_x|\le C_L M^Dt\epsilon$，$\|\dot C_s\|\le C_L\epsilon$。$h=0$ 时可分别用两端单轨道估计。对任一历史，若只在失败估计中线性插值 $\mu,g,C_s$，也可将 (K22) 的两端首项凸组合，指数图回代只加 $O_L(M^Dt^2)$。不能以任意线性插值的 $D_e,F,\mu$ 三者相乘断言 (K20)。\par
+4. 推导差估计时 (K22) 对弦、实差和观测用光滑向量形式，取模只用于最后的判定。符号、曲率和整数依旧固定，掩码阈值不带形状或 $g$。因此没有在真实输出标志跳跃处微分，也没有把实提升归约函数当作可微函数。\par
+\section*{\color{ink}8　失败位置及完整读集}
+\subsection*{\color{ink}8.1　物理读点与几何查询分开记}
+每个字母分别登记需要进入高斯边际的随机坐标及计算系数、几何、状态用的完整支撑。下表中的 $I$ 只列前者。按点登记即取该点全部四个实分量，允许冗余。\par
+{\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.25}\begin{tabular}{@{}p{0.22\linewidth}p{0.305\linewidth}p{0.395\linewidth}@{}}\toprule
+原始因子 & 随机读点 $I$ & 其它直接读数\\\midrule
+未归组 $\widetilde G_e-1$ & 细边的两端 $x,y$ & 所属一或两块、拟合整数和缝、附着对齐剖面\\
+未归组 $\widetilde G_Y-1$ & 整块 $Y$ 的 $L^2$ 点 & 块树、目标、$Q$、归一分支、实噪声、对齐剖面\\
+$G_x^{\rm ch}-1$ & 单点 $x$ & 目标和角图，允许靠孔\\
+未归组残差的法向尾 & $I_i$，含该行实际模板各端点及保护点，观测取整块 & 全部参考、运输路径、裁剪和选行测试、该行的数值叠放\\
+单点 Jacobian 若另拆尾 & 单点 $x$ & 同全局图因子\\
+\bottomrule\end{tabular}\par}
+对所有这些点 $x$ 及一般因子再作如下补全。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}登记 $T_x,Tw'_{[x]}$ 和生成 $\mu_x$ 的全列窗 $\Omega_x$。构造 $\mathcal A[\Omega_x]$ 和 $(D_e^*F)[\Omega_x]$ 需所有触窗行，包括跨窗行的系数、冻结列、裁剪参考、输送路、拟合片和选行答案。形成 $C_s[I,I]$ 还登记每个读点的正反列窗，即每个可能配对的两端各自的窗。窗中缺失与存在各需 $3M+O(L)$ 的种子查询。登记 §7.1 的局部矩形粗边，及构成 $5M,8M,14M$ 归属判断所需的正反应答。所有这些短查询都在各个实读位置 $20M$ 的增厚之内，按最宽的 $14M+3M+M/4+O(L)<20M$ 即可。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}核心登记全部种子、冻结块与树、真实整数和标签、分配给它的实际行、被减仿射行、定常行、默认及补剖面、孔洞行列式补偿、旧库存核验和硬保护。其局部读数都在本组 $50M$ 足迹内。组的最大性只靠不同足迹相容确定。比值与行列式链每跳登记两端和相应窗口，旧图登记原路径、真实支撑、掩码及是否碰到 $14M$ 区域。不得只增厚一条长记录的锚点。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}高斯边际的分离使用有限程 $N(0,C_s)$。两个完整支撑分离时，所有跨组配对距离超过列窗半径，所以交叉协方差严格为零。删去另一组的资料，没有改变保留组的任何正反答案或窗中矩阵元。在只有局部资料的定义中，可将其余块、片符号和外部测试在所读各窗以外任意补齐来验正谱界，块内保持树规，内部直边与 $Q$ 的证明原样成立。该补齐不允许改变已登记的跨窗行，也无需构造全局合法覆盖。真逆 $\mathcal A^{-1}$ 一般不具这种分离性，它不作为分量积分的参照律。\par
+\subsection*{\color{ink}8.2　逐类失败证书}
+由 (K13)，先选 $W$ 大于观测主项常数的八倍并满足核心吸收要求，$L$ 大到细边主项 $\le t/32$。将 $K_{L,W}$ 也取大于均值主项常数的十六倍。$H$ 最后取，使 $b_M\le t/32$，全域均值上界 $\le\pi/16$。因各主项常数与 $W$、充分大 $L$ 无关，此顺序相容。远区有\par
+\begin{equation*}\displayfit{.994}{%
+r_e^0\le t/16,\qquad |\eta_Y^0|\le Wt/4,\qquad
+|\mu_x^q|+|\mu_x^w|<a/4
+}\end{equation*}
+（可固定增大 $K_{L,W}$）。下面对任意 $|s|\le1$ 同时在所有读点代入 $s g Z_x$。若 $\max_I|Z_x|\le c_Lp$，则每点变化的切角和实相对坐标各至多 $C c_Lt$。球面指数图在此小片的角导数范数 $\le1$，见径向导数 $1$、横向导数 $\sin |u|/|u|$。统一减小 $0<c_L<1/2$ 可得下列严格平台。\par
+1. \textbf{细边。} 两端均留在 $|u|,|v|<a/2$。由三角不等式和输送等距，合并范数变化 $\le 2\sqrt2\,C c_Lt$，故 $r_e<t/8<t/4$，所有附着保护和 $G_e$ 均为一。实增量在共同片恰为 $T u'_E+v_y-v_x$（跨块）或 $v_y-v_x$（块内）。$P=TP'$ 使这条式子对跨缝也成立。\par
+2. \textbf{观测。} 若整块读点均满足上界，每点对齐成立，$Qq$ 的模始终 $>3/4$，两次 $Q$ 均值的差各 $\le C c_Lt$。归一后差至多 $4C c_Lt$，合并实坐标仍使 $|\eta_Y|<Wt/2<Wt$。故归一分支、$G_Y$ 及其附着保护均在固定平台。\par
+3. \textbf{全局图。} 任一外点，即使紧邻冻结块，$|u_x|\le|\mu_x|+g|Z_x|$。全局图失败要求 $|u_x|\ge\pi/4$，故 $g|Z_x|\ge3\pi/16$。这比 $|Z_x|\ge c_Lp$ 更强，未使用远区结论。在近孔处不把 $H_x$ 另开成失败。Jacobian 的光滑小角延拓只开普通增量，若另按 $Z$ 拆尾，使用下一条。\par
+4. \textbf{法向尾。} 用 $\rho_i(Z)=\prod_{x\in I_i}C_{p,2p}(Z_x)$ 把未归组残差的 $e^V-1$ 分成 $\rho_i(e^V-1)$ 与 $(1-\rho_i)(e^V-1)$。后者必有 $|Z_x|\ge p$。这一条检验的是 $Z$，不要求从无界法向变量 $z_x$ 反推角图失效。\par
+5. \textbf{旧图与短项的去平台。} 对远处旧图的每条读边套第 1 条，即使标签绕行也只在单边所在小片中检验。$|s|\le1$ 的整个收缩线段上 $r_e<t/8$，所以 $C_{t/2,3t/4}$ 及各点对齐平台恒为一，正阶导数为零。去掉护栏的孤立项或有限阶短图可以单独用 $\prod_{x\in I} C_{c_Lp/2,c_Lp}(Z_x)$，其补集概率 $\le C_L |I|e^{-c'_L p^2}$，由单点高斯尾和并界即得。这笔费用只在该项使用，任意多个重叠旧标签不能重复计为下文的 $n$ 个失败。\par
+各严格平台在参数、角和读点的共同邻域保持。零函数在开集上的任意光滑导数仍为零，故各失败及其混合导数的\textbf{闭支撑}都包含于 $\{\max_I|Z_x|\ge c_Lp\}$，取所有余量中的最小值即可。做硬读输运后，在新的积分变量中检查的是该处对应的原 $Z$。在上述开集的原像内复合函数仍恒零，输运分数也不会把失败支撑扩到开集内。沿比较路径逐参数使用该证书，无需在不同参数间固定同一个见证点。\par
+同一次展开内，表中前四类每个锚点及行号至多一次，坐标重数的计算和联合指数矩见 §4。在 (K11) 之前的共同倾斜中单取失败投影即为 (K14) 的证明，可取 $d=2$。\par

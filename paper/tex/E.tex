@@ -1,0 +1,345 @@
+\partstart{E}{Appendix E (Chinese)}{附录 E　球面热条的初值、整阵列和八槽}
+本附录证明热环初值的局部表示及其与平坦参考的初始距离。方法沿用文献 [O4] §8 的有限程分解。球面取三维转动加一维实驱动，须保留稳定子及其桥，端点密度和切面协方差在此直接求出。覆盖重组、有限环对应与自由核递推分别见附录 C、B、D。初值证明不使用后续收缩。\par
+\section*{\color{ink}1　参数、驱动、端点}
+取 $J=H_N,\ M=\lceil\log^2 J\rceil,\ p=(\log J)^{P_0},\ t=p/\sqrt J,\ R=R_N=\sqrt{\beta/J},\ z=Rv,\ P=\pi R$。本附录 $g=b^{-1/2}$，$\sigma=\sqrt r\,g$，用 $\sigma_*$ 表示槽路径指数。初值 $b/J,c_i/J$ 只需在覆盖准入段的固定正紧带，$\beta/J$ 由尺度近一。$r$ 在一附近紧带及略宽邻域中，略宽邻域也取 $\sup r<\pi/2$，统一取 $\delta$ 使 $4r^2/\pi^2<\delta<1$。射击半径固定后取大 $H$ 即落入此带。$C$ 只依赖这些带与预定几何、有限导数阶等，$C_L$ 还可依赖固定 $L$，都不按射击半径增大。$D$ 表示有限次运算产生的固定幂，$\mathcal P$ 表示 $M,p,1+s$ 的固定多项式，$s$ 是记录载荷。取共用大数 $K$，$N_e=\lfloor M/(KL^2)\rfloor,\ S=\lfloor M/(8K)\rfloor$，次数给端点、邻接及运输预留固定格数。一次短运算的合成范围 $<M/100$。\par
+\subsection*{\color{ink}1.1　二进尾与联合提升}
+取 $\nu=3/8,\ \nu'=7/16,\ m_0=8$，或任意 $1/3<\nu<\nu'<1/2,\ 4m_0(\nu'-\nu)>1$。对四维布朗运动 $X$、长度 $h$ 的二进段 $I=[a,b']$，记 $x_I=X_{b'}-X_a,\ \mathbb X_I^{ij}=\int_I (X^i-X_a^i)\circ dX^j$，二级用 Hilbert–Schmidt 范数。定义\par
+\begin{equation*}\displayfit{.994}{%
+N(X)^{4m_0}=\sum_{n\ge0}2^{4m_0\nu n}\sum_{I\in\mathcal D_n}
+(|x_I|^{4m_0}+|\mathbb X_I|^{2m_0}).
+}\end{equation*}
+一级有 $\Pr(|x_I|\ge u\sqrt h)\le C e^{-cu^2}$。二级对角元为 $(x_I^i)^2/2$，非对角 Itô 和为中心高斯二次式。其方差由等距至多 $h^2/2$。有限逼近正交对角化得 $\sum \lambda_a(Z_a^2-1)$，$2\sum\lambda_a^2\le h^2$。在 $2|v\lambda_a|\le 1/2$ 时对数矩母函数\par
+\begin{equation*}\displayfit{.994}{%
+\tfrac12\sum_a[-2v\lambda_a-\log(1-2v\lambda_a)]
+\le 2v^2\sum\lambda_a^2 .
+}\end{equation*}
+两号取 $|v|=1/(4h)$，沿均方收敛的几乎处处子列用 Fatou，得到 $\Pr(|\mathbb X_I|\ge u^2h)\le C e^{-cu^2}$。记 $A$ 为 $2^{\nu'n}(|x_I|+|\mathbb X_I|^{1/2})$ 对全段的上确界。$u\ge1$ 时\par
+\begin{equation*}\displayfit{.855}{%
+\Pr(A>u)\le C\sum_{n\ge0}2^n e^{-cu^2 2^{(1-2\nu')n}}
+\le C' e^{-c u^2/2},\qquad
+N\le A(1-2^{1-4m_0(\nu'-\nu)})^{-1/(4m_0)}.
+}\tag{E.1}\end{equation*}
+最后的尾和把指数均分，一半保留 $u^2$，另一半在 $u=1$ 求和。故有固定 $\epsilon_0>0$ 使 $\mathbb E e^{\epsilon_0 N^2}\le C$。任意区间每级用至多两个二进段覆盖，一级和 $\le C N|I|^\nu$，二级拼接交叉项不超过该绝对和之平方。二者唯一连续延拓。\par
+网格 $2^{-k}$ 折线在 $n\le k$ 段上遗漏的面积为独立中心反对称面积和，方差 $\le C2^{-n-k}$，一级不变。$n>k$ 时段在线段内，一级标准差 $\le\sqrt h$，二级为一次增量张量平方的一半。故折线同有 (E.1)，尾层 $n>a$ 对 $N^{4m_0}$ 的贡献在每个固定有限矩为 $O(2^{-a(4m_0(\nu'-\nu)-1)})$。有限层用上述方差和统一高矩得两级增量在各自带权序列空间的任意固定有限矩收敛。对桥 $Z=X-sX_1$ 用下述漂移界，$\mathcal N(Z)=N(Z)\le C(N(X)+|X_1|)$。提升由桥自身的折线极限给出，与 $X_1$ 独立。可统一取一个几乎处处收敛的折线子列作为可测实现，后文只在绝对连续的有限行边际上使用。\par
+具体地，若 $dY=O\,dX+dh$，置 $A_1=1+\|O\|_{C^1},\,A_2=\|h'\|_\infty,\ \epsilon_I=N(X)|I|^\nu$。一级减 $O_a x_I$ 的误差 $\le C A_1|I|\epsilon_I+A_2|I|$。将 $y_{au}=O_u x_{au}-\int_a^u O'_v x_{av}dv+h_{au}$ 代入二级积分，第一项对 $(O\otimes O)d\mathbb X$ 分部，后两项对 $O\,dX$ 再分部，其余直接积 $dh$。减冻结项后有\par
+\begin{equation*}\displayfit{.994}{%
+|\mathbb Y_I-O_a^{\otimes2}\mathbb X_I|
+\le C\big[A_1^2|I|\epsilon_I^2+
+A_1 A_2 |I|\epsilon_I+A_2^2|I|^2\big].
+}\end{equation*}
+加权后最慢的一级误差为 $O(|I|^{1-\nu})$，二级为 $O(|I|^{1-\nu})$，两者分别以 $4m_0,2m_0$ 次幂逐层可和。特别 $N(X+h)\le C(N(X)+A_2)$。公式对确定系数是多线性的，含全部混合面积。有限次参数微分对冻项用原序列范数，对误差用同样可和幂，再由 Hölder 得 $N^{4m_0}$ 的导数有固定多项式界。平滑随机插入只要逐样本有 $C^1$ 路径也适用，不用独立。\par
+\subsection*{\color{ink}1.2　路径发展和端点核}
+球面路径用 $dq=\sigma\,\circ dX^a\times q$，实路径用 $dv=\sigma\,dX^4$。为列清所用解析半径，矩阵 $A_i$ 左作用时一段取\par
+$S_I=1+\sum A_i x_I^i+\sum A_jA_i\mathbb X_I^{ij}$。桥乘参数、确定线性项及有限个 $C^1$ 插入各乘自己的复参数，用 $\rho$ 表示参数绝对值乘相应 $N$ 或导数范数之和再乘维数常数。若 $\rho |I|^\nu\le\eta$，左右段拼接使 $\|S_rS_l-S_I\|\le C\rho^3|I|^{3\nu}$。逐级乘积与 $S_I$ 之差不超过 $C_0\rho^3|I|^{3\nu}$，乘积范数 $\le1+C_1\rho|I|^\nu$。取 $C_1$ 大于线性界，$\eta$ 足小使 $a=2^{1-3\nu}(1+C_1\eta)<1$，再取 $C_0>C/(1-a)$ 并按需缩小 $\eta$ 即可由叶向根归纳。相邻深度差逐级乘 $a$，故小球一致解析收敛。对实反对称矩阵，大路径按有限切分拼接，折线极限保持等距。由小球一次界和球直径，任意时刻位移 $\le CgN(X)$。在小球，有限阶系数及对插入的极化由 Cauchy 估计给出，界为各插入范数之积乘桥量的固定多项式。折线极限由上述统一收敛及 (E.1) 得各固定矩收敛。布朗段缩放给二阶展开余项 $O_{L^q}((\sigma\sqrt h)^3)$，大路径补集用等距和 (E.1)。条件二级均值为 $hI/2$，中心化二级和的方差 $O(\sum h^2)$，故分段极限的 Itô 漂移为 $-\sigma^2 q$。结合 $\sum_i (e_i\times q)(e_i\times q)^*=I-qq^*$ 得所需球面热生成元 $\sigma^2\Delta/2$。\par
+$d\omega_2=d\mu$ 为正文的球面概率测度，故未归一面积元为 $4\pi d\omega_2$。给定起点，以 $\lambda=d\omega_2\,dz$ 作参考，$K$ 是完整驱动的未归一终点条件核。半程球面密度上界 $\sum_{\ell\ge0}(2\ell+1)e^{-c g^2\ell(\ell+1)}\le Cg^{-2}$，另乘实密度 $\le C/g$。若整段 $N>D$，按定义分拆 $n\ge1$ 的两半并用拼接控制 $n=0$，至少一半的重标度量 $>cD$。首半用 (E.1)，末半用与端点联合反演后的同一估计。事实上给定驱动，起点到终点为旋转和平移，保 $\lambda$，倒向驱动 $X(1-s)-X(1)$ 二级转置、同律且保 $N$。该论证未积分掉稳定子。又端点物理差 $r_x\le CgN$。在分半界中用 $\max(D,r_x/(Cg))^2\ge(D^2+r_x^2/(Cg)^2)/2$，得\par
+\begin{equation*}\displayfit{.994}{%
+\frac{K(1_{N\ge D})}{C_g}\le C e^{-aD^2-a b r_x^2},
+\qquad C_g=\frac{4\pi}{R}(2\pi r g^2)^{-3/2}.
+}\end{equation*}
+由尾积分，$0\le\epsilon\le a/4$ 时对每个固定 $d$\par
+\begin{equation*}\displayfit{.855}{%
+\frac{K(1_{N\ge D}(1+N)^d e^{\epsilon N^2})}{C_g}
+\le C_d e^{-aD^2/2-a b r_x^2/2}.
+}\tag{E.2}\end{equation*}
+这里先取几乎处处的同时有理阈值。为给所有相邻行同一版本，取如下测度值版本。端点局部变动用确定旋转 $A(s)$ 和 $z$ 平移 $d(s)$ 插值，驱动变成 $d(GX)=O\,dX+\beta_*ds$，$O=\operatorname{diag}(A,1)$，$\beta_*=(\sigma^{-1}(A'A^{-1})^\vee,d'/(R\sigma))$。对变动后的端点以\par
+\begin{equation*}\displayfit{.994}{%
+G_\#\left[\exp\{-\int O^*\beta_*\cdot dX-\|\beta_*\|_2^2/2\}\,K\right]
+}\end{equation*}
+作核。确定漂移换律、物理路径同步旋转及端点保测给出几乎处处核等式。用可数决定类、六个端点参数和 Fubini 取一个满足尾界且等式对几乎处处参数成立的基点。参数到端点局部满秩提供邻域版本，分部积分及 (E.2) 给弱连续，重叠处因几乎处处相同而处处相同。开阈值用弱下半连续再从下逼近得所有闭阈值界。因而固定 $G$ 也处处有核等式。无标志延拓中的端点微分在基点取 $G=1$，每阶只损 $(1+g^{-1}+N)^d$。物理路径只乘确定旋转、加实平移。剖面按 §1.1 微分，不对大路径作解析延拓。\par
+\section*{\color{ink}2　剖面、端点面积、精度和删行顺序}
+给定整边，横向按唯一连续提升取上述 $K$，竖边插入 $1_{\{|u|<P/2\}}+\tfrac12 1_{\{|u|=P/2\}}$，对其整数求和为一。非主值或平局必在真标志所有者中，只施行一次。设条的两横向行从 $y$ 到 $z'$ 为正时间方向，横整数 $k_y,k_{z'}$，两列纵整数 $k^0,k^1$。两种对齐实差为\par
+$U_0=v_{z'}(s)-v_y(s)+\pi k^0,\ U_1=v_{z'}(s)-v_y(s)+\pi(k^1-k_{z'}+k_y)$。点积乘相应片符号及缝，故 $W=e^{iU_i}q\cdot q'$（含该符号）对 $i=0,1$ 相同。取出每格 $br$ 和全局 $i(br/R)\sum_{e_t}u_e$ 后指数为\par
+\begin{equation*}\displayfit{.855}{%
+br\int_0^1\big(W-1-i(U_0+U_1)/2\big)\,ds.
+}\tag{E.3}\end{equation*}
+每条横路径从左列代表起作连续提升。对固定条及固定 $s$，沿时间周期有 $\sum_y(v_{z^\prime}(s)-v_y(s))=0$ 和 $\sum_y(k_y-k_{z^\prime})=0$，因为 $y\mapsto z^\prime$ 是循环置换。因此 $\sum_y (U_0+U_1)/2=\pi\sum_y(k^0+k^1)/2$。沿横向合并两端半份即得 $R^{-1}\sum_{e_t}u_e$，包括非平坦格。\par
+横标志删本行，竖标志删左右两条各两条接触行。余行插入 $1=\zeta+(1-\zeta)$，$\zeta$ 为 $N^{4m_0}/(D_s p)^{4m_0}$ 的光滑剖面，$N\le D_s p$ 为一，$N\ge2D_s p$ 为零，取 $1-\zeta$ 者随机删除。真标志和随机删除为种子。删行保留 $K$ 及所有触删的 (E.3)，只在其余正规行之间完成高斯。固定初选后，开默认 $\zeta=1+(\zeta-1)$ 即使选中 $-1$ 也不再删行。\par
+在正规横边令 $T_y=(q_0+q_1)/|q_0+q_1|$，$D_y=(\log_{T_y}q_1-\log_{T_y}q_0,v_1-v_0)$。分 $X=Z+s a$ 为独立桥和标准端点。先以独立 $T$ 定正交坐标\par
+$h=T\cdot a^a,\ A^q=\sigma(a^a\times T),\ A^v=\sigma a^4$。固定 $T,h,Z$ 和起点，$J_*$ 取 $A^q\mapsto q(1)$ 的二维面积 Jacobian。目标附近先得连续密度，再代入真实 $T_y$。这可对有界连续驱动测试做，由 §1 的版本即得测度等式。这里 $J_*$ 仅取固定 $T$ 的偏微分。此后对端点的外导作用于代入后的全部公式。\par
+在中点图两端对数为 $\mp D_y^q/2$，桥末端为零，故目标方程首项为 $A^q-D_y^q$。$N\le2D_s p$ 蕴含 $|a|+N(Z)\le C D_s p$。在固定放大倍数的球内，§1.2 给方程除首项外的误差 $\le C(|A|+|D_y|+gN(Z)+g|h|)^2$，关于 $A^q$ 的导数 $O_{D_s}(gp)$。先固定放大倍数，再令 $H$ 大，移余项至右侧的迭代映入球内且收缩，包含剖面内全部原像。于是\par
+\begin{equation*}\displayfit{.994}{%
+A=D_y+O((|D_y|+gN(Z)+g|h|)^2),\quad A^v=D_y^v,\quad J_*(0)=1.
+}\end{equation*}
+实解析面积用局部定向正支。解析解、$\log J_*$ 及路径可以在更大球内求出，在实际闭剖面外再加光滑大平台，平台可取决于 $N(Z)^{4m_0}$ 和 $h^2$。二维面积元 $4\pi d\omega_2$，实端点 $dz/R$，三维缩放 $\sigma^{-3}$。相对标准四维桥及标准 $h$，正规行密度为\par
+\begin{equation*}\displayfit{.855}{%
+C_g e^{-|D_y|^2/(2rg^2)}\zeta\,
+e^{-(|A|^2-|D_y|^2)/(2rg^2)}J_*^{-1}.
+}\tag{E.4}\end{equation*}
+完整轴向桥 $Y=T_y\cdot Z^a$ 仍在。整体 $U\in O(3)$ 作用于角驱动为 $(\det U)U$，保持剖面。单行换片使角驱动不变。横向反演令 $Z\mapsto Z(1-s),a\mapsto-a$，总旋转 $V$ 取逆，在原像 $d(V^{-1})q_1=-V^{-1}(dV)q_0$，故两面积相等。时间反射配实取负保持作用，单独实取负给共轭。这些变换连同模板路径取整轨道。\par
+\subsection*{\color{ink}2.1　切面矩阵}
+两条正规行之间格的四边皆好，在 $4t$ 延拓中 $16t<P$，故格平坦。令 $O_{yz'}$ 先按片及缝符号 $\varepsilon$ 搬运再沿短弧从 $\varepsilon T_{z'}$ 平行移到 $T_y$，实部恒等。下式 $Z_y$ 在 $d$ 的输入中表示 $(Z_y^{\rm tan},Z_y^4)$。设\par
+\begin{equation*}\displayfit{.994}{%
+dZ=O_{yz'}Z_{z'}-Z_y,\quad Z_y^{\rm tan}=Z_y^a\times T_y,\qquad
+D_\ell^q=\log_{T_y}(\varepsilon T_{z'})
++O_{yz'}\log_{T_{z'}}q_{\ell,z'}-\log_{T_y}q_{\ell,y}
+\quad(\ell=0,1)
+}\end{equation*}
+其中 $d$ 只作用于两切色和实色，$D_\ell^v$ 为相应列端实际 $v$ 差。$D_1-D_0=dD_y$。同一片内转动路径的一阶切坐标为两端点线性插值加 $\sigma Z_y^{\rm tan}$。由 $1-\Re W=1-\cos U+\frac12\cos U\,|q-q'|^2$ 及虚部减一次，(E.3) 的负指数至二次同于\par
+\begin{equation*}\displayfit{.994}{%
+\frac{r}{2g^2}\int |(1-s)D_0+sD_1+\sigma dZ|^2 ds .
+}\end{equation*}
+以此全式完成，差按局部顶点记。$g^{-2}$ 乘的差从三次起，(E.4) 的反解平方差同样，$\log J_*$ 从一次起。\par
+在正弦基 $\sqrt2\sin(\pi m s)$ 中桥系数为 $\xi_m/(\pi m)$，令\par
+\begin{equation*}\displayfit{.994}{%
+J_m=\frac{\sqrt2}{\pi m}(1,(-1)^{m+1}),\quad
+B_m=\alpha_m d^*d,\ \alpha_m=(r/\pi m)^2,\ A_m=1+B_m,\quad
+L_m=\frac{r^{3/2}}{g\pi m}d^*J_m(D_0,D_1).
+}\end{equation*}
+标准白化精度加竖项正是 $A_m$，线性项 $L_m$。取块范数后绝对行列和有 $\|d^*d\|,\|dd^*\|\le4$，$\|B_m\|\le\delta/m^2$，$\|L_m\|_\infty\le Cp/m^2$。在\textbf{实际全体正规行}作\par
+\begin{equation*}\displayfit{.994}{%
+C_m=\sum_{k=0}^S(-B_m)^k,\quad E_m=A_m C_m-I=(-1)^S B_m^{S+1},
+\qquad\mu_m=-C_mL_m,\qquad \xi_m=\eta_m+\mu_m .
+}\end{equation*}
+$1-\delta\le C_m\le1$ 按谱序。令 $\eta$ 的中心律为各 $N(0,C_m)$ 的乘积。精确换律的常因子为\par
+$\prod_m\sqrt{\det C_m}\exp[-\mu_m^*A_m\mu_m/2-L_m^*\mu_m]$，剩余指数为\par
+\begin{equation*}\displayfit{.855}{%
+\sum_m \big(\tfrac12\eta_m^*(C_m^{-1}-A_m)\eta_m-(A_m\mu_m+L_m)^*\eta_m\big).
+}\tag{E.5}\end{equation*}
+每个有限阵列的 $\sum_m\|I-C_m\|_1$ 有限（迹范数），相对标准中心律的有限模态密度 $\le e^{C n}$，$n$ 为行数。对数几乎处处绝对收敛，由支配收敛得同一无限乘积密度。平移因 $\sum_m|\mu_m|^2<\infty$ 用高斯平移公式或有限密度一致二次矩。故 (E.5) 可直接对非负可测测试实施，继而用于可积复权。$\mu$ 对应路径的 $C^1$ 范数逐行 $\le Cp\sum m^{-2}$，提升按 §1.1 平移，这里无需由正弦级数的 $L^2$ 收敛推断面积收敛。\par
+\textbf{未读正规行}仅在选取之后积去，所读并集 $I$ 的边际是 $C_m[I,I]$，不是在 $I$ 上重造 $d$ 或压缩精度后求逆。每行记录全部 $S$ 步窗和一侧邻接，均值还记录 $d^*J_mD$。删行位置只在种子初选时决定。两行一色例的保留单行方差是 $(1+\sum_{k\le S}(-2\alpha_m)^k)/2$，先删另一行则为一。后面的平方根只用于计算无孔短系数。\par
+\subsection*{\color{ink}2.2　定常矩阵与整阵列分配}
+记 $D=(D_0,D_1)$。平移留下 $(2g^2)^{-1}\langle D,\mathcal B^{\rm num}D\rangle$，\par
+\begin{equation*}\displayfit{.994}{%
+\mathcal B^{\rm num}=r\sum_m J_m^*[I-\alpha_m d(2C_m-C_m A_m C_m)d^*]J_m,
+\qquad B_r(\lambda)=r\sum_m J_m^*J_m/(1+\alpha_m\lambda).
+}\end{equation*}
+$2C-CAC=A^{-1}(1-E^2)$，故与 $B_r(dd^*)$ 之差为 $r\sum_m\alpha_m J_m^*d A_m^{-1} E_m^2d^*J_m$，绝对行列和 $\le Ce^{-cS}$，固定次导数只损固定多项式。$\sum J_m^*J_m$ 对角 $1/3$、非对角 $1/6$，所以谱下界为 $r/[6(1+4r^2/\pi^2)]$。在直链的双列频率向量 $(1,e^{ik_x})^t$ 上正是自由核附录的初核，$\lambda=4\sin^2(k_t/2)$。常纵坡双端同值给 $r$，横坡来自 (E.4) 给 $r^{-1}$，实色在 $z$ 单位多 $R^{-2}$。\par
+取共用小 $c_0$，$Q_r(\lambda)=(B_r(\lambda)-c_0 I/2)^{1/2}$。在 $[0,4]$ 固定复邻域和略大形状带解析，取次数 $\le N_e$ 的 Chebyshev 截断，校正常数项使零处精确。记截断为 $Q_{r,N_e}$，$Q=Q_{r,N_e}(dd^*)$。相邻校正多项式差在更小椭圆上 $\le Ce^{-cn}$，由解析 Laurent 展开即得。对任一实际切断阵列，围道积分给代入矩阵的同一算子界，因谱在 $[0,4]$，固定外导只插入有限个预解式与导矩阵。每次差的作用半径 $\le n$，每行每列各 $\le C(1+n)$ 块，故绝对行列和及任意预设有限距矩仍有指数尾。于是令 $H_c=\mathcal B^{\rm num}-c_0 I/2-Q^*Q$，在整阵列先做\par
+\begin{equation*}\displayfit{.855}{%
+\langle D,\mathcal B^{\rm num}D\rangle
+=\sum_a(c_0 |D_a|^2/2+|(QD)_a|^2)
++\sum_a\langle D_a,(H_cD)_a\rangle .
+}\tag{E.6}\end{equation*}
+末和按输入锚点记 \textbf{$H_c$ 全窗}，含 $2S+2$ 和 $2N_e$ 两种半径及邻接，误差 $C_L e^{-c_L M}$ 乘固定多项式。主和按输出中心记。分到 $8M$ 核心后不再移转置。\par
+保留能量在无孔模板上以带片和缝的环境弦及 $u/R$ 作输入，列端各半直项，双端第二行共用中心与启用测试，水平第二行取 $\sqrt{r^{-1}-c_0}$。直尾、近标志停用半径 $D_0$、许可增长 $e^{d/R_*}$ 同正文。矩形行在同一环境片上比较，固定运输路并按方向反射平均，全部零位置也在模板中。实际切断平方则读 $D$，缺格记零。后续调整形状时实色改用 $\sqrt\chi\,u$，两色组各用自己的 $l$ 重求同族行，真实驱动和 (E.5) 保持初始 $r,b$。\par
+\section*{\color{ink}3　联合边际、剖面失败、比值和行列式}
+方向上界 $t(1+\operatorname{dist}(x,o))^8$，合并载荷 $s$ 给距离 $\le CM(1+s)$。每个正规行选局部正交标架，改变标架时四维桥全段作定常正交变换，二级提升作同一张量变换。保持切面坐标的中心变量固定，均值在被积式中微分，中心律在并集上计分数。在 $\ell$ 步路径上到八次导数的插入位置不超过 $C(1+\ell)^8$，等距因子无导数时范数为一，插入位置损固定多项式。由 $\|B_m\|_{\rm abs}\le\delta/m^2$ 和 $g^{-1}D=O(p)$，有\par
+\begin{equation*}\displayfit{.994}{%
+\|\partial^a(C_m-I)\|_{\rm abs}+p^{-1}\|\partial^a\mu_m\|_\infty
+\le C\mathcal P m^{-2},\qquad
+\|\partial^a E_m\|_{\rm abs}\le C\mathcal P m^{-2} e^{-cS},
+\quad 0\le a\le8 .
+}\end{equation*}
+任意并集边际 $C=C_m[I,I]$ 有 $C\ge(1-\delta)I$，一阶对数导数为 $(\eta^*C^{-1}\dot C C^{-1}\eta-\operatorname{Tr}C^{-1}\dot C)/2$。高阶每项仍含一次以上正阶矩阵导数。各固定 $L^q$ 矩不超过 $C_q(1+|I|)\mathcal P/m^2$，先按 $m$ 相加后按至多八阶乘积微分。不以 $e^{C|I|}$ 对每个普通字母估价。闭支撑内，逆解和 $J_*$ 由 §2 的小球估计，均值和其导数的 $C^1$ 范数有固定多项式界，剖面微分由 §1.1。取任一局部标架时 $N$ 对整行定常旋转不变，故无随机 Cameron–Martin 外导。\par
+\subsection*{\color{ink}3.1　指定失败行}
+用 $N_c$ 记该行中心两切色、实色和 $Y$ 组成的四维桥量，$h$ 标准独立。若 $N_c,|h|\le c_1D_s p$，加均值后桥量 $\le C(c_1D_s+C_\mu)p$，$C_\mu$ 与 $D_s$ 无关。取扩大平台内解，有\par
+\begin{equation*}\displayfit{.994}{%
+|A|/\sigma\le C p+C g(1+D_s)^2p^2,\qquad
+N(X)\le C_1 c_1D_s p+C_2 p+C_3 g(1+D_s)^2p^2 .
+}\end{equation*}
+先使 $C_1 c_1<1/8$，再使 $C_2<D_s/8$，最后 $H$ 充分大使末项 $\le D_s p/8$。同样先留余量使反解处于平台内。故 $\zeta-1$ 及其闭导数支撑、扩大平台过渡都迫使 $N_c$ 或 $|h|$ 至少 $c_1D_s p$。在指定的 $n$ 条不同失败行上压缩中心律，相对标准独立桥的密度上界是\par
+\begin{equation*}\displayfit{.994}{%
+\prod_m \det(C_m[I,I])^{-1/2}
+\le\exp\!\left(\frac{3n}{2}
+\sum_m\frac{\delta/m^2}{1-\delta/m^2}\right).
+}\end{equation*}
+这里每模态至多 $3n$ 个特征值，均在 $[1-\delta/m^2,1]$，用 $-\log(1-y)\le y/(1-y)$。只在此 $I$ 收这一价。独立桥 (E.1) 和 $h$ 的尾于是给出\par
+\begin{equation*}\displayfit{.855}{%
+\Pr(\text{指定 $n$ 行皆失败})\le e^{C n-a_1D_s^2p^2 n}.
+}\tag{E.7}\end{equation*}
+所指定的是初选删除之外的正规失败，前者在 §4 单算。\par
+\subsection*{\color{ink}3.2　链和绝对换序}
+按 $C_m^{-1}-A_m=\sum_{\ell\ge1}(-E_m)^\ell A_m,\ A_m\mu_m+L_m=-E_m L_m$ 展开 (E.5)，并用\par
+$\tfrac12\operatorname{Tr}\log C_m=-\tfrac12\operatorname{Tr}\log A_m+\tfrac12\operatorname{Tr}\log(1+E_m)$。对每串指定跳点先缩并全部颜色、取内积或迹，再合计模态。开链指数及其导数（方向的总载荷多项式可单独提出）有\par
+\begin{equation*}\displayfit{.855}{%
+|\partial^i Q_\gamma|\le C(1+s)^D e_\gamma
+\left(1+\sum_{y\in I_\gamma}\sum_{m\ge1}m^{-2}|\eta_m(y)|^2\right),
+\quad e_\gamma\le \operatorname{poly}(M,p)(C e^{-cS})^\ell .
+}\tag{E.8}\end{equation*}
+$I_\gamma$ 取跳点含首末，大小 $\le C(1+\ell)$。由逐位置求导后几何衰减，线性项用 $2|x|\le1+x^2$ 即得。$\ell$ 跳支持载荷 $\le C(1+\ell)$，命中固定点的选择数 $\le\operatorname{poly}(M,\ell)(CM^D)^\ell$。故对任意预设 $A_*,d$，$\sup_x\sum_{\gamma:x\in P_\gamma}e^{A_* s_\gamma} e_\gamma^{1/8}=o(J^{-d})$。不对各模态单独开指数和开八次根。\par
+固定有限阵列先证明绝对换序。记 (E.8) 括号为 $U_\gamma$。整组选取的绝对和用\par
+$1+|e^{Q_\gamma}-1|\le e^{|Q_\gamma|}$，总指数 $\le\sum e_\gamma U_\gamma$。二次部分为非负对角矩阵，算子范数 $o(1)$，迹 $\le C\sum |I_\gamma| e_\gamma$ 有限。八阶以内的导数只附加 $\operatorname{poly}(1+\sum e_\gamma U_\gamma)$ 和固定阵列的分数多项式，因为每一正阶导数的链给至少一个 $e_\gamma U_\gamma$，同链其余幂可用该总和控制。标准中心实现上 $C\le I$，所有矩均可用小二次倾斜支配。普通顶点有平台，核心由 §4 控制，故可先对有限列表积分再取极限。取绝对和时不把单链放大的包络再作第二次指数。\par
+对一次已选定的乘积，为保留小量可另用\par
+$|e^{Q_\gamma}-1|\le \sqrt{e_\gamma}\exp(2\sqrt{e_\gamma}U_\gamma)$。固定次导数以 $x^a\le C_a e^x$ 留 $e_\gamma^{1/4}$ 和同型包络。对该包络的四倍二次型 $D_1$ 仍有 $4\|D_1\|\le1$，\par
+\begin{equation*}\displayfit{.994}{%
+\mathbf E_C e^{\eta^*D_1\eta}
+=\det(1-2C^{1/2}D_1 C^{1/2})^{-1/2}\le e^{2\operatorname{Tr}D_1}.
+}\end{equation*}
+有限截断后单调极限即可。每链常数及迹损失 $O((1+|I_\gamma|)\sqrt{e_\gamma})$ 吸收于预留小幂。联合使用失败指标、比值包络、并集分数及其他固定矩各四次 Hölder，给 (E.7) 指数的固定比例和每链 $e_\gamma^{1/8}$。一次选取内同一链或失败仅出现一次。Mayer 重复在积分完成以后。\par
+剩下的 $\log A_m$ 按 $B_m$ 展开。无孔且无回绕的前 $S$ 步对角闭路在直链逐段消去联络，三色给无限直链标量的对应部分。孔附近和缺行的前缀差只在距种子 $S+O(1)$ 内，逐行价 $\le C\sum_m\sum_{a\ge1}(\delta/m^2)^a/a<\infty$。余下每个 $a>S$ 的真实项和所缺体相尾各按锚点、长度、全区间登记，留全部联络和实际折回，绝对价 $\le C(1+a)^D\delta^a$，载荷 $\le C(1+a/M)$。任意预定支撑指数、位置计数和固定逆幂均可支付，剩 $C e^{-cS}$。此处路径绝对和已经含全部步法数。闭链常数将在 §8 合计。\par
+\section*{\color{ink}4　真标志与随机删除的定量储备}
+按半径 $50M$ 的种子足迹相交分组。删行全部 $K/C_g$、随机删除的 $1-\zeta$、触删的每个 (E.3) 和纵向主值权进所属组一次。按输出中心收 $8M$ 内成对平方、普通顶点、短数值差和局部行列式补偿，(E.6) 的末和按输入锚点收。$14M$ 内正规剖面原样各收一次，包括所有触删邻行。此时固定正规高斯变量，先对删行积分。令 $n_f,n_s$ 为组内真标志、随机删除数，$n=n_f+n_s$。每真标志至多引起四条必删，每个触删格的两删行必同组，无剩余正规行时 (E.5) 为空积。下列界对每一合法候选成立，候选先在实际读边集 $R_a$ 验 $D_{\rm bad}\cap R_a=J_a$，否则权为零。\par
+\subsection*{\color{ink}4.1　真实热测度给出的价}
+对横向标志用 (E.2) 的端点价，对随机删行取 $D=D_sp$。同一行若因多个真标志删除，横标志只收一次。对竖标志选邻条，该端两行已删。在有效主片上 $|U|\le\pi/2$，$G=e^{iv}q$ 含相应对齐，\par
+\begin{equation*}\displayfit{.994}{%
+\tfrac12|G-G'|^2=1-\cos U+\tfrac12\cos U|q-q'|^2
+\ \ge\ c r_e^2 .
+}\end{equation*}
+$|U|\le\pi/4$ 用两项下界，其余用第一项及 $r_e^2\le4+R^2\pi^2/4$。沿路径有 $|G(s)-G(\ell)|\le C g N$，两端 $\ell=0,1$ 同适用。由 $|a+b|^2\ge |a|^2/2-|b|^2$ 得\par
+\begin{equation*}\displayfit{.994}{%
+1-\Re W(s)\ge c_v r_e^2-C_vg^2(N_y^2+N_{z'}^2).
+}\end{equation*}
+每竖标志向左右条各收 $\epsilon/2$ 份相应真实格损失，同格最多收 $\epsilon$ 份，每行至多邻两格。取 $0<\epsilon<1/2$ 且 $2C_v(\sup r)\epsilon<a/4$，由 $brg^2=r$ 可在 (E.2) 一次吸收全部正 $N^2$。其余真实格作用模至多一，故对某个与 $c_0,d_0,D_0,D_s,L$ 无关的 $\kappa>0$，删行部分有界于\par
+\begin{equation*}\displayfit{.855}{%
+C^{4n}\exp[-\kappa b\sum_{e\in D_{\rm bad}(c)} r_e^2
+-\kappa D_s^2p^2 n_s].
+}\tag{E.9}\end{equation*}
+无标志扩展中仅随机删除，至八阶微分 (E.3) 的实损失仍在原点评价，路径和密度导数用 §1.2。$1-\zeta$ 被微分时仍要求 $N\ge D_s p$。触删正规解在保留闭剖面中。每次求导可多损固定次 $1+g^{-1}+N$、窗口和总载荷幂，(E.2) 留足尾。故减小 $\kappa$ 后仍用同一界，另计固定多项式。\par
+\subsection*{\color{ink}4.2　直项和第二行的差}
+记 $b/J\in[\underline b,\bar b]$。直尾在真标志上 $\le C d_0 b t r_e\le C d_0 b r_e^2$。未标志却失去正规直项的边（竖边按相邻条半份）至多 $Cn$，单价 $\le C c_0 bt^2$。这些 $C$ 只取决于紧带和固定邻接数。先缩小 $c_0,d_0$ 兼顾自由核的谱条件和 $d_0<c_0/16$，令两笔总价\par
+\begin{equation*}\displayfit{.994}{%
+\le (\kappa/8)b\sum_{\rm flags}r_e^2+
+(\kappa/8)p^2 n_s .
+}\end{equation*}
+这里用 $r_e>t$ 与 $bt^2\le\bar b p^2$，在无标志延拓把 $4t$ 的常数也预先计入。完整正规直项和环境弦半能相差 $O(bt^3)$，实部一致。\par
+第二行停用时，保留平方为零，切断平方带负号可舍。启用时保留行记 $a$，切断行记 $\tilde a$，两者不含 $\sqrt b$。启用规则和核指数 $\xi_0$ 给 $|a|\le Ct$，因为源边至多 $t e^{d/R_*}$，取 $R_*^{-1}<\xi_0/8$，$d$ 为中心到源的距离。切断行只读正规格，$\|\tilde a\|\le Ct$。延拓内用 $4t$ 和全好测试，缺行的 $\tilde a=0$。\par
+设中心到最近种子距离 $d_*$。若 $d_*\le C_*$，两行单独界足够。否则把校正多项式分成相邻次数差，次数 $l<d_*/4$ 的每一步只查无孔好格（固定距离的端点、运输预留在 $C_*$ 中）。选择同时包含所需两列及运输矩形的共同片，$16t<P$ 使其平坦。对切面沿竖向区间取平行标架，故每个核块为相同标量矩阵乘唯一等距运输。把两种行放到同一三维环境片。任一竖格源弦与 $D_\ell^q$ 相差 $\le Ct^2$，因为两者在常场的值和首微分相同，局部对数及平行移在短弧上有界二阶导数。相邻中点的平行移与环境恒等的差 $\le Ct$，由\par
+$v\mapsto v-(v\cdot b')(a'+b')/(1+a'\cdot b')$\par
+可见。沿长 $l$ 的运输差乘源量 $\le C(1+l)t^2$，实色无此项。水平端点对数与弦同理。以 §2.2 的相邻次数差行和求和，短项误差 $\le Ct^2$。余下 $l\ge d_*/4$ 按整次差与 $t e^{(l+C)/R_*}$ 估计，和 $\le Ct e^{-c d_*}$。若无剩余次数则为零。不逐个对 Chebyshev 单项式取绝对值。由此得到稍放宽的统一式\par
+\begin{equation*}\displayfit{.855}{%
+|a-\tilde a|\le C(1+M)^D t^2+C t e^{-c d_*}
++C_L t e^{-c_L M}.
+}\tag{E.10}\end{equation*}
+仅 $d_*$ 项需要求和常数独立于 $L$，由初形状带的固定椭圆保证。无标志延拓在共同好窗对差求导，短项值和首微分相同仍留两次小量，每次正规化方向给 $t$ 乘固定位置幂。大距离尾求导用矩阵围道界。对已取指数的核心八次导数只用未微分指数的价，乘固定次多项式即可。\par
+用 $b(|a|+|\tilde a|)|a-\tilde a|$ 计价。将 $e^{-c d_*}$ 指给最近种子，距最近真标志若小于 $D_0-O(1)$ 必停用。二维壳上每种子至多 $C(1+d)$ 个中心，包括两列分摊及反射。总增加量为\par
+\begin{equation*}\displayfit{.994}{%
+C bt^2 e^{-c' D_0} n_f+C bt^2 n_s+
+C_L b(1+M)^D (t^3+t^2 e^{-c_LM}) n .
+}\end{equation*}
+先取 $D_0$ 使 $C e^{-c'D_0}<\kappa/8$，再取 $D_s\ge1$ 兼顾 §3.1 和 $C\bar b<\kappa D_s^2/8$。末项除 $p^2n$ 后 $\le C_L(1+M)^D(t+e^{-c_LM})=o_H(1)$。核心普通顶点每种子总计 $C_L g\operatorname{poly}(M,p)$，行列式前缀、短数值差和几何损失合并至多 $C_L M^D(1+\log g^{-1})$ 每种子。取 $P_0>2D+20$ 后均为 $o(p^2)$。每个 $D$ 在选 $P_0$ 前固定。\par
+综上，先在每个种子组完成删行积分，在固定正规变量上有\par
+\begin{equation*}\displayfit{.855}{%
+|\mathcal K_c|\le
+\exp[-\kappa_1 p^2(n_f+n_s)-\kappa_1 b\sum_{\rm flags}r_e^2],
+\qquad\kappa_1>0 .
+}\tag{E.11}\end{equation*}
+可取足小的 $\kappa_1\le\kappa\min(1,\underline b)/8$，$H$ 再放大。无标志延拓的八阶界可另留一次合并图的固定载荷幂。这里没有用到任何正规失败价 (E.7)。把第一项一半预留给树计数和例外阶数、一半给真标志覆盖加强，足够预除 $e^{2p^{3/10}n_f}$。第二项单独留给实际动能形状更换的直尾。恢复相位为模一。没有将同一 $p^2$ 先用于删行再全额留作标志。\par
+\section*{\color{ink}5　共同图和正式系数}
+\subsection*{\color{ink}5.1　实际积分的局部展开}
+核验真清单后，核心按 §4，远处每行开一次 $1+(\zeta-1)$，每个普通指数开一次 $1+(e^V-1)$。普通负对数由 (E.4) 的反解差及 $\log J_*$、(E.3) 的负指数减二次完成项的差、完整无孔时的水平能和 (E.6) 主和减实际保留能量组成。若取 $V$ 作指数则统一取反号。所有触正规桥的普通式在真实剖面闭支撑上不变，在更大的光滑平台外置零。此操作在打开剖面前成立，触删邻行始终保留真剖面。远处 (E.6) 的短差、§3 的链和迹单独打开。核、均值和协方差的路径、运输、反查、所有整边及测试均纳入完整支持，非核心每个读处增厚 $20M$，长链逐跳增厚。找 $14M$ 保留带只须 $14M+M/100+O(1)$，在该支持内。两分量完整支持分离时，数值中心边际的交叉块严格为零，删行不共用。非空分量域外取零，空清单分量只在其读图全好时保留。反向合并一族支持不交且清单恰覆盖者，真标志及各随机删行的选择恢复，原判断和全部实际读数相同，其余合法行未选择随机删行，余因子取默认。这验证了附录 C §C.4.1 的双向对应条件。此处的独立性只用于数值边际，真实精度逆的远程相关已在 (E.5)。\par
+在平台上把普通式按小量至四阶展开，余项五阶。将 $g$ 及锚点外场同乘 $\tau$，显式 $g^{-2}$ 亦替换为 $(\tau g)^{-2}$，各次外导取正规化方向。$\sigma\mu$ 只含外部小量，$\mu$ 在 $\tau=0$ 可去。可先把带均值的实际桥视为固定桥变量，在它的剖面上展开，再代入变化的均值和协方差。由于反解及路径在固定半径解析，含 $g^{-2}$ 的分子展开至六次，其余至四次，带 $g^{-2}$ 项中的零至二次部分已扣净。平台留在多项式外，不对它作 Taylor。余项在八阶范数下 $\le C_L g^5\mathcal P$。具体地，固定窗口的场和缩放后的噪声范数 $\le Cg\operatorname{poly}(M,p)$，一次外导的场方向 $\le Ct(1+CM)^8$。给八个方向各加一个复参数，在固定小参数圆上仍有前一小量界。对分子的七阶及非负幂的五阶余项用几何级数和参数 Cauchy，除以原 $g^2$ 即得。均值路径和标架的微分由 §3 给出，平台微分只损多项式。下节再对代入的有限阶多项式作期望。指数 $e^V-1$ 在同一平台上展开，其 $j$ 阶普通字母价 $C_L g^j\operatorname{poly}(M,p)$，$1\le j\le5$，第 5 档含余项。固定次方向相对整图锚而非自身原点时，至多八个导数只再损一次整图的 $(1+s)^D$。\par
+给任意预设的固定支撑价格 $A_*$，普通阶 $j$ 先除去 $g^{.96j}$，例外（含 §3–4 的非普通物件）先除去 $g^{4.8}$。每中心普通类型数有固定上界。$n$ 种子组由相交足迹树编码，命中给定点至多 $(CM^D)^n$ 种且载荷 $\le Cn$。失败行用 (E.7)，链用 (E.8)。真实整边是给定数据。保留 (E.11) 的标志份额后，按 $e^{(A_*+2)s}$ 加权的基本命中和 $\epsilon$ 满足 $CM^2\epsilon=o_H(1)$。树根载荷 $s$ 时，子树余和按高度归纳至多 $\exp(CM^2\epsilon s)\le e^s$，整图固定次幂由预留指数付。Mayer 对数用有序生成树区间界及阶乘得同一估计。故总阶至少五或含任一例外者有 $C_L g^{4.8}$，有限对数幂后仍 $\le C_Lg^{4.6}$。只对空清单取背景对数，禁止项按原支撑命中非空族的整项各扣一次，再按新支撑合组。§3.2 的换序和此处树估计分别处理积分前与积分后的重数。其余精确重组见附录 C §§C.4–C.7。\par
+\subsection*{\color{ink}5.2　有限阶共同图}
+只需普通项的总阶 $j\le4$。至多四个原点，同一多重集的开合先取公共好盒 $Y$，含全部原窗、运输、反射并及所用相对坐标路。相交链直径 $O(M)$，盒内 $r_e<4t$ 时每格平坦，沿盒内提升的相对差 $\le CMt=o(1)$。定锚 $o$，用\par
+\begin{equation*}\displayfit{.994}{%
+y_x=\operatorname{proj}_{q_o^\perp}q_x^{(o)},\qquad
+w_x=\sum_{e\in[o,x]}u_e,\qquad
+q_x^{(o)}=\sqrt{1-|y_x|^2}\,q_o+y_x .
+}\end{equation*}
+共同盒外按\par
+\begin{equation*}\displayfit{.855}{%
+1_X F=1_Z G+1_Y(F-G)+(1_X-1_Y)F-(1_Z-1_Y)G
+}\tag{E.12}\end{equation*}
+逐项处理。末两项在本身的旧域求值，非零必触真标志。每个普通正阶改变量和 $G$ 的未相消价为 $C_Lg\operatorname{poly}(M,p)$ 或更小，动能只改差，绝不移动整个裸能。共同盒载荷有固定上界。\par
+给每个原点独立标记 $a_i$。对相同普通来源，把例外标记置零，在共同图上有限阶开合等于\par
+\begin{equation*}\displayfit{.994}{%
+\log\mathbf E\prod_i[1+(e^{a_iV_i}-1)]
+=\log\mathbf E\exp(\sum_i a_i V_i).
+}\end{equation*}
+系数为累积量除各原点的重复阶乘，后取负号给负对数。分离原窗的数值混合累积量为零。这是有限阶形式恒等式。平台外的改变量仅对有限次多项式用 (E.7) 和固定高矩，代价 $C_L\operatorname{poly}(M,p)e^{-cp^2}$，含八次导数，因平台导数也在相同大桥事件上。去平台后不对多项式指数积分。\par
+\section*{\color{ink}6　无孔直链计算及八个槽的完整性}
+\subsection*{\color{ink}6.1　标架与平方根}
+在短无绕行矩形中逐带取一个参与行 $o'$ 及局部正交切标架 $E_{o'}$，沿竖链递推 $E_z=O_{zy}E_y$。因此 $E_y^*O_{yz}E_z=I$。闭路在该区间只能回走。所有所需的至多 $S$ 步计算窗及邻接均含在好盒内，实际压缩 $C_m[I,I]$ 在此标架中\textbf{精确等于无限无孔直链}\par
+\begin{equation*}\displayfit{.994}{%
+C_m^{(S)}[I,I],\qquad
+C_m^{(S)}=\sum_{k=0}^S[-\alpha_m\Delta_{\mathbb Z}]^k
+}\end{equation*}
+的三份。均值按相同有限路径，边阵列 $dd^*$ 同理。下面 $C_m^{1/2}$ 一概指这条无限无孔直链的 $(C_m^{(S)})^{1/2}$，只为实现同一边际的多项式期望。它不在实际切断阵列上取，也不用于划分支撑。保留角桥的重建\par
+\begin{equation*}\displayfit{.994}{%
+Z_y^a=T_y\times(E_y Z_y^{\rm tan})+T_yY_y .
+}\end{equation*}
+故外导作用于 $T_y,E_y,E_y^*D_\ell$ 及均值。以标量核 $c_m(y,z)$ 表示的切面协方差变分为 $c_m(y,z)(\dot E_y E_z^*+E_y\dot E_z^*)$，已被计入。\par
+对直链令 $z$ 暂表复变量，\par
+\begin{equation*}\displayfit{.994}{%
+F_S(z)=\left(\frac{1-(-z)^{S+1}}{1+z}\right)^{1/2},\qquad
+F_\infty(z)=(1+z)^{-1/2}.
+}\end{equation*}
+在 $|z|<1$ 取原点为一的支。取 $\xi>0,\delta'<1$ 使 $\rho=\delta e^\xi<\delta'$。在 $|z|\le\delta'$ 上 $F_S,F_\infty$ 一致有界，$|F_S-F_\infty|\le C(\delta')^{S+1}$。Cauchy 对第 $k$ 个系数给 $(\delta')^{-k}$ 倍此界，常数项差为零。按每步 $e^\xi$ 收费，$\|\alpha_m\Delta_{\mathbb Z}\|_\xi\le\rho/m^2$，遂得\par
+\begin{equation*}\displayfit{.855}{%
+\|F_S(\alpha_m\Delta)-I\|_\xi+\|F_\infty(\alpha_m\Delta)-I\|_\xi
+\le C m^{-2},\qquad
+\|F_S(\alpha_m\Delta)-F_\infty(\alpha_m\Delta)\|_\xi
+\le C e^{-cS}m^{-2}.
+}\tag{E.13}\end{equation*}
+范数为按距离指数加权的绝对行列和，此证对实际步数也适用。全核均值用 $(1+z)^{-1}$，同样有界。标架路径不影响上面的标量界。\par
+每行取独立标准三色桥 $B_y^0$，白化模态 $\xi_m^0(y)$。中心桥实现为\par
+\begin{equation*}\displayfit{.994}{%
+B_y^0(s)+\sum_{z'\in\mathbb Z} H_{yz'}(s),\qquad
+H_{yz'}=\sum_{m\ge1}\frac{\sqrt2\sin\pi m s}{\pi m}
+[F_S(\alpha_m\Delta)-I]_{yz'}\xi_m^0(z').
+}\end{equation*}
+对固定 $q<\infty$ 有 $\sum_{z'}e^{\xi|y-z'|}\|H_{yz'}\|_{L^q(C^1)}\le C_q\sum m^{-2}$，换全核之差另有 $e^{-cS}$。$H_{yy}$ 可与本行桥相关。对有限读行的一阶路径分布按 §2.1 绝对连续，提升是同一折线子列的极限，亦等于独立桥加这些 $C^1$ 修正的分部提升。$\sigma\mu$ 由 $D$ 和有限或完整标量核线性构成，不含 $g^{-1}$。§1.2 的多线性插入界与 Hölder 使每次有限阶系数可逐来源绝对求和。只对平滑修正这样展开，独立桥粗积分保留整体。代入固定多项式后，联络、均值和标架在短盒中的至任意固定阶外导有 $C\operatorname{poly}(M,p)$ 的矩界，故其余五阶以上仍满足 §5.1 的余项界。更具体地，常场标架向外延伸 $l$ 步的 $k$ 次导数至多 $C_k(1+l)^k$，因为至多 $k$ 个位置插入而其余每步等距。短盒求余可在真实小场线段用同一实导数界。沿 $\tau$ 微分时每次外场或有效高斯腿给 $g$ 乘对数幂，正规化外导每消一条场腿自带 $t$。这也证明代入与截阶的估计在八阶范数成立。\par
+\subsection*{\color{ink}6.2　连接、系数和与全核差}
+对每个顶点指定出现的独立行来源，平滑修正、均值和平方核各携实际位移线。来源交图不连通时累积量为零。非零时取一棵连接树，固定一个原点后，每一共享来源由两条位移线及固定本地偏移确定下一原点的位置，包括两条线均长零的情形。无随机腿的确定顶点只能单独出现。顶点数 $\le4$，腿数有固定上界。可丢弃非树相等限制，按 (E.13)、§2.2 和均值的绝对行列和求和。平行标架基行取该条首个参与原点附近的行，各原点到它的路长由连接树总长加固定常数控制。各外导和坐标转换只多固定路径幂。记 $\mathcal L$ 为所有这些位移线长之和加顶点数，源腿位移的 $u=1+\sum|r_i|_1\le C(1+\mathcal L)$。于是每锚点在去掉显示的 $b$ 幂后\par
+\begin{equation*}\displayfit{.855}{%
+\sum_{\rm sources}|a|e^{c\mathcal L}(1+\mathcal L)^D\le C_D,
+\qquad \sum_{\rm slots}|a|e^{\sigma_*u}(1+u)^2\le C
+}\tag{E.14}\end{equation*}
+对某个固定 $\sigma_*>0$，可先于 $L$ 选定。二次补偿的额外位移乘积由第一式支付。估计时可以分来源，回到标量标签时先做完整张量缩并，保持整体正交不变。\par
+在共同盒上对同一原点集先求数值累积量。即便平方根实现有无限来源，数值协方差在分离窗间为零，所以分离项先按整系数置零。对相交短窗，经有限次逐线望远镜，将 $F_S$、均值核和第二行分别换成对应全核。各差按 (E.13) 或 §2.2 的相邻多项式差，给 $C_L e^{-c_L M}$ 乘固定多项式。切面核在直链上只需两端标架。远独立来源本身不读外场。完整式中越出盒的实场线及缺少数值对应的分离连接，长度至少 $c_L M$，按 (E.14) 另计。具体可只在 $\mathcal L\le c_LM$ 比较两种表达，其余整项以各自的尾支付，平方根来源若仅用于虚拟白化也按原边际相消。长项所需载荷 $\le C(1+\mathcal L/M)$，预留 $e^{c\mathcal L/3}$ 给位置和固定幂，$e^{c\mathcal L/3}$ 给任何预选支撑价格（$H$ 足大），最后一份给 $e^{-c_LM}$。完整系数放入规范图的同一项，在实际式上以负号补回，不在长场图上施行小场展开。$|y_x|,|w_x|\le Ctu$ 沿所选好路成立，导数只多固定位移幂。无论是否绕行都可支付。\par
+\subsection*{\color{ink}6.3　次数及逐槽清单}
+对一项记 $v$ 为顶点数，$d$ 为显式 $g^{-2}$ 的个数，$k$ 为高斯腿数，$n$ 为外场次数。$\sigma$ 乘的每条独立桥、稳定子、$h$ 或平滑随机插入给一条高斯腿，$\sigma\mu$ 只给外场腿。每个顶点至多一次 $g^{-2}$，正规阶 $j=n+k-2d\ge v$。先对有限折线和有限修正项用 Wick 公式。累积量中一幅配对图若有 $c$ 个连通分量，其权系数为 $\sum_{\pi\vdash[c]}(-1)^{|\pi|-1}(|\pi|-1)!$，由 $\log(\exp x)=x$ 等于 $1_{\{c=1\}}$。故 $k$ 偶，$k/2\ge v-1$。上述固定矩收敛和绝对来源和保留这些零值，不对裸桥模态作绝对 Wick 求和。置 $a=d-k/2\le1$，净幂为 $b^a$，$n=j+2a$。以下含全部 $0\le n\le j+2$ 的可能性，$T_{j,n}$ 表示负对数中相应的项，含净幂。\par
+{\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.25}\begin{tabular}{@{}p{0.07\linewidth}p{0.18\linewidth}p{0.235\linewidth}p{0.22\linewidth}p{0.17\linewidth}@{}}\toprule
+$j$ & $a=1$ & $a=0$ & $a=-1$ & $a=-2$\\\midrule
+1 & $bP_3$ & 实提升一次 & 无 & 无\\
+2 & $bP_4$ & 二次，提动能后 $I_2$ & $b^{-1}$ 常数 & 无\\
+3 & $bP_5$ & $I_3$ & $b^{-1}$ 实提升一次 & 无\\
+4 & $bP_6$ & $I_4$ & 二次，提动能后 $b^{-1}J_2$ & $b^{-2}$ 常数\\
+\bottomrule\end{tabular}\par}
+球面切腿按锚的 $O(2)$ 不变张量缩并，奇数为零。以同一锚为心取空间反射、时间反射配实取负、实取负共轭的整平均，路径、所有原窗和掩码一并变换。若原点不在格点（如条中点），把原点向相邻候选格锚均分再平均，反射时一同反射候选。实一次按平移不变写为实差路径和，按锚求和仅剩纯虚时间差。常数和四个对角仿射二次系数为实数，混合切实项被 $O(2)$ 消去，两轴交叉项被空间反射消去。以上在取系数范数和退回规范掩码之前做。全图外不延用取消，按 (E.12) 保留原公式。\par
+\section*{\color{ink}7　形状和末次重置}
+写 $a=(a_1,\ldots,a_4)$，$B(a)=\sqrt{a_1a_2},\ l_q=\sqrt{a_2/a_1},\ l_z=\sqrt{a_4/a_3},\ \chi=\sqrt{a_3a_4}/B(a)$。初始 $\bar a=b(r^{-1},r,R^{-2}r^{-1},R^{-2}r)$。$E_{a,n}$ 为完整动能含 $B$ 的好场 $n$ 次项，各色作用于环境弦和 $\sqrt\chi\,u$。参数 $k$ 导数的系数距矩为 $O(b^{1-k})$，由 §2.2 和一次齐次性得出。弦内积在同一锚切坐标下只含偶次。记 $\mathfrak h$ 为每锚四个对角仿射 Hessian，单位坡半平方给一。零动量校正给 $\mathfrak h E_{a,2}=a$，数值能量同值。置\par
+\begin{equation*}\displayfit{.994}{%
+\alpha=\mathfrak h T_{2,2},\qquad
+\kappa=b\mathfrak h\big(T_{4,2}-\tfrac12D_a^2E_{\bar a,2}[\alpha,\alpha]\big)
+= b\mathfrak h T_{4,2},\qquad
+a_-=\bar a+\alpha+\kappa/b .
+}\end{equation*}
+因 $\mathfrak h E_{a,2}$ 线性才有第二个等号。$\alpha,\kappa$ 有界。令 $dB=D_a B(\bar a)[\alpha]$，以下给出实际八槽的系数操作，其中 $P_n=b^{-1}T_{n-2,n}$。\par
+\begin{equation*}\displayfit{.855}{%
+\begin{array}{ll}
+P_3=b^{-1}T_{1,3},& P_4=b^{-1}T_{2,4},\\
+P_5=b^{-1}T_{3,5},& P_6=b^{-1}T_{4,6},\\
+I_2=T_{2,2}-D_a E_{\bar a,2}[\alpha],&
+J_2=bT_{4,2}-D_a E_{\bar a,2}[\kappa]
+-\tfrac b2D_a^2E_{\bar a,2}[\alpha,\alpha],\\
+I_3=T_{3,3}-dB\,P_3,&
+I_4=T_{4,4}-D_a E_{\bar a,4}[\alpha]-dB\,P_4 .
+\end{array}
+}\tag{E.15}\end{equation*}
+确实 $B(a_-)=b+dB+O(b^{-1})$。以此代替 $b$ 乘 $P_5,P_6$ 或其逆乘 $J_2$ 的差分别从五、六、六阶起。$P_3,P_4$ 再余的 $O(b^{-1})$ 亦从五阶起。参数余下项的场次数与净幂逐项给至少五阶。动能换形状仅在保留行上进行，$l_q,l_z$ 不强置相等。数值行与全核的差按 §6.2 处理。标志域的实际变化仅 $O_L(t^2)$ 每启用行，停用时零。直尾差 $O_L(t r_e)$ 交给唯一所有者，由 (E.11) 的 $b r_e^2$ 支付。\par
+对 $I_2,J_2$ 的每个反射轨道，将其四个仿射 Hessian 乘对称最近邻半平方扣除。球面取锚切向投影，实取提升差，均将正负方向平均。每项的系数是原系数乘有向位移积（按半平方归一）。短补偿总和为零，因为 (E.15) 的两二次槽分别满足 $\mathfrak h=0$。为使这一取消合法，先以处处有界、在全好延拓上不变的短平方对每个锚无掩码相加，再退到每个原项和其所有反射及补偿共用的掩码，差按 (E.12) 归覆盖。规范图统一用从锚至各位移的指定坐标最短路径及其反射，含所有补偿边。定价为原路权 $W(u)=(1+u)^2 e^{\sigma_*u}$ 和短补偿各自的 $W(3)$，(E.14) 支付位移积。故初始槽帽包括 (E.15) 全部调整。\par
+\subsection*{\color{ink}7.1　正则余项和低阶}
+将平台、五阶以上、例外、全核差、参数重写以及长项补偿在共同好图内的余项合称 $f_X$。在预定支撑价下有 $R_f=\sup_o\sum_{X:o_X=o}e^{A_*s_X}[f_X]_8\le C_Lg^{4.6}$，这里及下文可按有限次变更逐次减小预留指数直至 $64$。沿记录的 $O(Ms_X)$ 连通行走每隔 $M$ 取中心，包含始末端，各读点归入邻近中心的 $O(M)$ 盒。对非回绕项用附录 A §§2–3 的 (A4)–(A10)，取 $t'=t,\ M'=M$，按同一锚心和共同掩码合组反射轨道，扣常数和整个一次微分。增加路径和掩码的差按 (E.12) 处理。捷径仅需在对齐点重现一次微分，不要求绕孔路径给相同值。裁剪一次式求和只留纯虚时间系数，恢复真实相位的模一因子交给真标志所有者。\par
+扣除一次后逐轨道记四个仿射 Hessian 为 $\Delta_X$，体相每锚和 $\Delta$。由 (A8) 有 $\sum e^{A_*s_X}|\Delta_X|\le Ct^{-2} R_f$。用 (A6) 的有界短平方 $Q$ 逐项扣 $\Delta_X\cdot Q$，再用实际动能精确等式\par
+\begin{equation*}\displayfit{.994}{%
+E_{a_-}^{\rm num}+\Delta\cdot Q
+=E_{a_-+\Delta}^{\rm num}+
+\left[\Delta\cdot Q-(E_{a_-+\Delta}^{\rm num}-E_{a_-}^{\rm num})\right].
+}\end{equation*}
+每锚把全部方向和反射行放进同一数值球，括号内全好支的仿射 Hessian 为零，两种核在常坡上均精确归一。由固定距矩其八阶范数 $\le Ct^2|\Delta|$。图外只用真实行差预算及 (E.11)。共同旋转和平移不变再对常量方向微分，因一次微分已为零，含常量项的任意仿射方向对也为零。最终显示预因子换成 $B(a_-+\Delta)$，剩差保留在原包掩码上，其仿射 Hessian 仍零，价格\par
+$C_L|\Delta|(t^3+J^{-2}t^2)\le C_L(t+J^{-2})R_f$。不需再作一次提取。\par
+\subsection*{\color{ink}7.2　有限矩形}
+本附录的支撑登记满足有限环对应引理。每个有限模板、核路径、反查和掩码增厚可用 $CMs$ 长的行走与 $CM$ 半径邻域覆盖，支撑载荷 $s$ 包括全部原路径。短记录提升、转片和反向投影逐项保重数。特别换片时横桥整段按起片变化，$h,Y$ 同变号，实路径平移，(E.3) 的两种对齐抵消整数差。切面矩阵逐行正交共轭。缝在可提升窗以整行符号消去。数值支撑分离的有限程边际无额外识别，长闭路始终保留。发生折叠额外接触或缺项时 $s\ge c n_{\min}/M$，按 §5 的树余价，或长路径按 §6.2 的指数余价收费。实际长项和相反号插入的全部体相长项的低阶部分均按原长记录带回绕标识，不再取低阶。常数及一次、二次反项仍用有界裁剪的反插规则。后两种实际尾差由真标志恢复。于是改变周期或缝不改变任何体相和，尤其不改变 $\alpha,\kappa,\Delta$。\par
+\section*{\color{ink}8　初值结论}
+前述恒等式均在 $\prod d\omega_2\,dz$ 和整边计数测度下实施。设 $D_{\rm bad}$ 为真标志集，则所得密度为\par
+\begin{equation*}\displayfit{.994}{%
+\exp\!\left(V|\Lambda|+i\theta\sum_{e_t}u_e-E_a^{\rm num}
+-\sum_\gamma1_{X_\gamma} V_\gamma-\sum_X1_X f_X\right)
+\sum_{\Gamma:\,\bigsqcup_{\lambda\in\Gamma}J_\lambda=D_{\rm bad}}
+\prod_{\lambda\in\Gamma}k_\lambda .
+}\end{equation*}
+$V_\gamma$ 为含新预因子的 (E.15)，$\Gamma$ 限完整支持两两不交。$a_B=\bar a+\alpha+\kappa/b+\Delta$，\par
+\begin{equation*}\displayfit{.994}{%
+|\Delta|\le C_LJ^{-1.3}/p^2,\qquad
+\|f_B\|_{8,64}\le C_LJ^{-2.3}.
+}\end{equation*}
+$B$ 端相位为 $br/R$ 加纯虚一次项对应的实系数，初层无 $T^2$ 换算。常数由 (E.3)、(E.4) 和三色无限直链的对数行列式给出，(E.15) 前的阶数表说明纯常数校正从 $g^2$ 起，故\par
+\begin{equation*}\displayfit{.994}{%
+\begin{aligned}
+V_B&=br-3\log g+V_{\rm init}(r,R)+O_L(b^{-1}),\\
+V_{\rm init}(r,R)&=\log(4\pi/R)-\tfrac32\log(2\pi r)
+-\tfrac32\sum_{m\ge1}\int_{-\pi}^{\pi}
+\log(1+4r^2\sin^2(k/2)/(\pi m)^2)\frac{dk}{2\pi}.
+\end{aligned}
+}\end{equation*}
+因 $\partial_r$ 被 $C m^{-2}$ 支配且 $R$ 在正紧带，$V_{\rm init}$ 一致 Lipschitz。$g$ 换为 $B(a_B)^{-1/2}$ 的对数差 $O_L(b^{-1})$。$Y,h$ 归一标准律不贡献 $g$ 幂。\par
+参考端 $a_F=(\beta,\beta,R^{-2}c_x,R^{-2}c_t)$，相位 $\varphi/R$。最近邻第二行为 $\sqrt{\operatorname{diag}(l^{-1},l)-c_0 I}$，与热条矩形行以并集补零。原正半能按直项与第二行分，真标志边扣直尾后将其余真实能留给所有者，每边至少 $c\beta r_e^2$。被标志关闭的好边第二行同样以原正半能入覆盖。每行只扣一次。按真标志反查窗和相邻格窗相交分组，所有相邻格验 $dk=0$，否则权零。非平坦格必有一边 $|u_e|\ge P/4>t$，故此规则精确。分组唯一，支持半径 $CM$，树价同 §5，$f_F=0$ 且参考八槽为零。\par
+由 (E.11) 的独立真标志储备和覆盖重组，$\|k_B\|_{64}+\|k_F\|_{64}\le e^{-c_Lp^2}$。初层受限帽 $e^{-F_0}=1$，参考曲率零权，不预支后续价格。两套初行在各自形状上满足自由核附录的矩形及最近邻输入。任取后续固定的三角权，用调整后 (E.15) 的系数界、正则八阶控制七阶差，得\par
+\begin{equation*}\displayfit{.994}{%
+U_N\le C_L\left(1+
+\frac{J^{-2.3}}{\sqrt J\,J^{-2.05}}+
+\frac{e^{-c_Lp^2}}{\sqrt J\,e^{-p^{1/4}}}\right)=O_L(1),
+\qquad |\lambda_N-x|\le C_L .
+}\end{equation*}
+$x=\bar a-a_F$。这里只界初值与裸差的距离，不要求射击已成功。两种初行的历史差在首步由 $L^{-h}=1$ 的单端界吸收。\par

@@ -1,0 +1,382 @@
+\partstart{zh}{Main text (Chinese original)}{二维正方格最近邻 $O(3)$ 模型的低温指数质量}
+\textbf{摘要}　对无外场、每边计一次的正方格经典 Heisenberg 模型，取无钉正周期热力学极限。我们证明充分大实 $\beta$ 下轴向自旋相关的对数衰减率 $m(\beta)$ 存在，且 $m(\beta)\sim (8/e)\sqrt{32}\,e^{\pi/2}(2\pi\beta)e^{-2\pi\beta}$。证明先将球面和实提升的四个动能同时匹配，再用两种时长的奇偶配分函数把格点指数质量同极性热环的谱差联系起来。热环侧以三色接触算子的配对谱计算奇偶代价。低频试验确定指数中保留下来的有限耦合位移。普通球面轨道和自旋谱的证明引用了文末所列 OpenAI 预印本中的定理。\par
+\section*{\color{ink}1　模型、结论与归一化}
+在 $\Lambda_D=(\mathbb Z/D\mathbb Z)^2$ 上取 $q_x\in S^2\subset\mathbb R^3$，以球面概率测度 $d\mu$ 的乘积为底，密度正比于\par
+\begin{equation*}\displayfit{.994}{%
+\exp\left(\beta\sum_{\{x,y\}\in E(\Lambda_D)}q_x\cdot q_y\right).
+}\end{equation*}
+$E$ 只含最近邻无向边，每边一次。对每个固定局部连续函数取 $D$ 沿二幂趋于无穷的正周期期望极限，记 $\langle\,\cdot\,\rangle_\beta$。没有钉点。这里取正周期热力学极限态，等价地可用自由边界方盒。下文只需二幂方环耗尽，不主张全体 DLR 态的唯一性。\par
+\textbf{定理 1}　对充分大的实 $\beta$，上述极限存在，轴向指数质量存在且严格为正，并有\par
+\begin{equation*}\displayfit{.855}{%
+m(\beta)=-\lim_{r\to\infty}\frac1r\log \langle q_0\cdot q_{r e_1}\rangle_\beta,\qquad
+\lim_{\beta\to\infty}\frac{m(\beta)}{2\pi\beta e^{-2\pi\beta}}
+=\frac8e\sqrt{32}\,e^{\pi/2}.
+}\tag{I}\end{equation*}
+距离 $r$ 取正整数，在固定温度下令 $r\to\infty$。格点时间步为一。\par
+指数长度的常数来自 [HMN] 的质量预测及 [CEPS] 式 (1)、(3) 的格点归一化。将后者的 $N$ 取为 3 并对指数长度取倒数即得 (I) 右端。本文采用 [Sharp]、[O3]、[Pole]、[O4] 的阻塞、谱比较和热环方法。这四份文献均按\textbf{未经同行评审的预印本}引用，具体版本见 §7。[O4] 的精确质量结论适用于四分量球面模型。本文对三分量情形给出带实提升的局部估计、有限环的谱计算及格点动能校准。自旋一气体的物理来源见 [CJW]、[EST]。这些归属说明不涉及优先权判断。 证明以 [O3] 的平面极限、普通轨道及方环比较结果、[Sharp] 的一般维数公式和 [Pole] 的偶观测协方差界为外部前提。这些结果在本文中未重证。对 [O4] 只借用方法，不用其质量定理。\par
+\subsection*{\color{ink}1.1　证明路线}
+先让普通球面模型确定长度单位 $a^{-1}$，在这个单位下只要求质量上下有界。另在热环与带实变量的平坦参考之间配准四个动能。把同一组参数用于两种缝、两种时长，得\par
+\begin{equation*}\displayfit{.994}{%
+m(\beta)=\log\tau_0-\log\tau_1+o(a).
+}\end{equation*}
+这里 $\tau_\ell$ 是热环在粒子数奇偶性 $\ell$ 下的最大本征值。独立计算右端的谱差得到 $128\pi b e^{-2\pi b}(1+o(1))$。热环参数 $b$ 与 $\beta$ 相差有界，这一差出现在指数中，故须再由短尺度观测确定它的常数项。最后一步才把三种精度合并。\par
+本文有两条独立的计算。§§2–4 从格点模型得到上述谱差公式及匹配参数，§5 在给定热环参数下求谱差。§6 只用前一条计算的匹配结论确定 $b-\beta$，再合并两条计算。§7 列出各附录和文献。\par
+局部变换的证明较长。核对 §2 时，可先读附录 D 的自由二次型与 K 的单步积分。随后附录 C 处理精确重组，A 控制每次重组的系数和余项，B 证明有限环提取相同的体相系数。附录 E 只用其中的有限阶计算及重组规则来建立热条初值。其余各节的详细推导依次见附录 G、T、P 与 S、H。\par
+\subsection*{\color{ink}1.2　共同尺度}
+记 $L$ 为充分大的固定二幂，$H$ 为更晚选取的充分大常数。置\par
+\begin{equation*}\displayfit{.994}{%
+\gamma=\frac{\log L}{2\pi},\quad H_j=H+\gamma j,\quad
+\beta=H_N+\frac{1}{2\pi}\log(H_N/H)+s,\quad |s|\le R,\qquad a=L^{-N}.
+}\end{equation*}
+$R$ 固定且足够大，故所有充分大的实 $\beta$ 都能取到。允许相邻表示重叠，取任一个。特别\par
+\begin{equation*}\displayfit{.994}{%
+a=e^{2\pi(H+s)}\frac{H_N}{H}e^{-2\pi\beta}\asymp_{H,L}\beta e^{-2\pi\beta}.
+}\end{equation*}
+$N$ 为变换次数，$j$ 为剩余步数，$h=N-j$ 为已走步数。\par
+令 $t,w$ 分别为下列两个尺度向上舍入得到的二幂，设微观时长与宽度为 $n,X$，\par
+\begin{equation*}\displayfit{.994}{%
+t\asymp\sqrt\beta\,(\log\beta)^4,\quad w\asymp\beta(\log\beta)^2,\quad
+n=t/a,\quad X=w/a .
+}\end{equation*}
+另用时长 $2n$，空间长度保持 $X$。写 $Z_\eta(t)$ 时省略 $X$，换 $t$ 为 $2t$ 时 $n$ 同时加倍。时间接缝取 $\eta=\pm1$，定义\par
+\begin{equation*}\displayfit{.994}{%
+Z_\ell=\tfrac12\{Z_++(-1)^\ell Z_-\},\qquad \ell=0,1 .
+}\end{equation*}
+下标 $+$、$-$ 表示缝，下标 $0,1$ 表示投影。坐标方向记作空间 $x$、时间 $t$，正时间边从行 $j+1$ 指向行 $j$。方向可由格点正方形对称性互换。以下的 $r$ 表示热环参数。\par
+\subsection*{\color{ink}1.3　三种配分函数}
+\textbf{球面模型 $Q$。} 取定理 1 的局部权重。跨指定时间切口的点积乘 $\eta$，记相应边因子为 $\eta_e$，其余为 1。\par
+\textbf{平坦参考 $F$。} 格点空间是 $(S^2\times\mathbb R)/((q,v)\sim(-q,v+\pi))$。各点取一个基本区间，以 $d\mu(q)\,dz$ 积分，$z=R_N v,\ R_j=\sqrt{\beta/H_j}$。每条正边取整数 $k_e$，反边取负数，要求每个面 $dk=0$。令 $u_e^v=d_ev+\pi k_e$，$d_e$ 为终点减始点。取所有合格整数的和，被积函数为\par
+\begin{equation*}\displayfit{.994}{%
+\exp\left\{\beta\sum_e(-1)^{k_e}\eta_e\,q_{e^-}\cdot q_{e^+}
+-\frac12\sum_{i=x,t}c_i\sum_{e\parallel i}(u_e^v)^2
++i\varphi\sum_{e\parallel t}u_e^v\right\}.
+}\end{equation*}
+更换代表元时整数相应平移。称 $k$ 沿空间、时间两个周期的有向和为绕数。无绕数时可整环取片，球面与实高斯分离。球面常数每点 $2\beta$ 在局部表示中计入面积项。\par
+\textbf{极性热环 $B$。} 在同一商空间上取周长 $W=Xr/b$。每行取生成元 $(\Delta_{S^2}+\partial_v^2)/2$ 的热迹测度，质量为热半群的迹，保留这一归一化。令 $G=e^{iv}q$，相邻行乘以\par
+\begin{equation*}\displayfit{.994}{%
+\exp\left\{b^2\eta_e\int_0^W G_j(y)\cdot\overline{G_{j+1}(y)}\,dy\right\}.
+}\end{equation*}
+按步长 $r/b$ 分为 $X$ 条，每条垂直作用强度为 $br$。展开指数后每粒子的权为 $b^2$。行间相位守恒使所有行具有同一粒子数，故插入负缝恰好检出奇偶性。\par
+以下均在 $b=\beta+O(1)$，$r=1+O(\beta^{-1})$，$c_i=\beta+O(1)$ 的任一固定有界参数范围内工作。实相位系数 $\varphi$ 可任意，在平坦扇区中它仅依赖绕数。\par
+\section*{\color{ink}2　带实提升的局部变换}
+\subsection*{\color{ink}2.1　保留的密度}
+本节定出两种微观起点共用的表示，并证明所需单步比较。分行、光滑截断和局部支撑的定义沿用 [O4] §7 的方法。球面分量在 $S^2$ 的切面计算。以下写 $B$ 表局部球面刚度，配分函数上标 $B$ 仍表示热环。置\par
+\begin{equation*}\displayfit{.994}{%
+J=H_j,\quad M=M_j=\lceil(\log J)^2\rceil,\quad
+p=p_j=(\log J)^{P_0},\quad t_j=p/\sqrt J,\quad g=B^{-1/2}.
+}\end{equation*}
+附录 A–E、K 在单步计算中也写 $t=t_j$、$w=z=R_jv$。$\mathcal P_j=\pi R_j$，$u_e=d_e z+\mathcal P_j k_e$，$\sigma_e=(-1)^{k_e}\eta_e$，\par
+\begin{equation*}\displayfit{.994}{%
+\nabla_e q=q_{e^+}-\sigma_e q_{e^-},\qquad r_e^2=|\nabla_e q|^2+u_e^2,\qquad
+D_{\rm bad}=\{e:r_e>t_j\}.
+}\end{equation*}
+$D_{\rm bad}$ 中的边称为标志边。撇号表示输出层 $j-1$。$T=R_j/R_{j-1}$，$T^2=J'/J$，输入单位下粗实差为 $Tu'_E$，标志判定则始终用各层物理实差。局部动能向量记为\par
+\begin{equation*}\displayfit{.994}{%
+{\bf a}=(B/l_q,B l_q,B\chi/l_z,B\chi l_z).
+}\end{equation*}
+$B/J,\chi\in[1/2,2]$，形状 $l_q,l_z$ 在含 1 的固定窄正区间。运算在略宽的紧区间定义。短周期需 $\ge C_{\rm adm}M_j$，做下一步时按整块分割，并要求输出也满足最短周期限制。\par
+每色以其当前形状，从相应的裸标量核迭代 $h$ 次自由映射\par
+\begin{equation*}\displayfit{.994}{%
+K^+=I-Q(K+Q^*Q)^{-1}Q^* .
+}\end{equation*}
+此处 $Q$ 表示\hyperlink{D}{附录 D} §1 的居中非负块平均，同 [O3] (3.2)。改变形状时以新形状重算整个自由递推。把每色二次型分成直接差 $\sqrt{c_0}\,d$ 和其余平方行 $X_{2,e}$。后者可有多个分量，按有限模板截断并校正常坡响应。球面输入用有号输送，实输入为 $\sqrt\chi\,u$。取 $0<d_0<c_0/16$，令\par
+\begin{equation*}\displayfit{.994}{%
+h_e=|\nabla_e q|^2+\chi u_e^2,\qquad
+S_j(e)=
+\begin{cases}
+c_0h_e/2 & r_e\le t_j,\\
+d_0 t_j h_e/r_e & r_e>t_j .
+\end{cases}
+}\end{equation*}
+若第二行有限模板及其输送路径上所有 $f$ 都满足 $r_f\le t_j e^{d(e,f)/R_*}$，且距中心固定 $D_0$ 内无标志边，则令 $m_e=1$，否则为零。$1/R_*$ 取小于平方行共同指数的一小部分。只查询上述有限集合，包括零系数位置。记\par
+\begin{equation*}\displayfit{.994}{%
+E^{\rm num}_{\bf a}=B\sum_e\{S_j(e)+m_e|X_{2,e}|^2/2\}.
+}\end{equation*}
+在热条的双端行按条中心应用同一启用条件。具体分行、路径和截断半径见附录 D §§3–6、\hyperlink{E}{附录 E} §§2、6 及\hyperlink{K}{附录 K} §1。\par
+以下每个局部项有一个锚点、一份完整支撑及正整数 $s_X$。支撑以半径 $O(M)$ 的球和连接路径记录，含所有实际读数、整边、输送路、标志的正反查询、协方差窗和掩码。$s_X$ 称载荷，记录的点数至多 $CM^2s_X$，中心连接总长至多 $CMs_X$。记 $n_*$ 为短周期，载荷 $\ge c_{\rm w}n_*/M$ 的项统称绕行项，按折回前的记录计算。其余项可单值抬到覆盖格。每个图的指示 $1_X$ 要求该图的指定边均无标志，局部函数在固定片 $r_e<4t_j$ 内光滑延拓，图外整个乘积作零。实坐标在片内延续。\par
+相对 $\prod d\mu(q)\,dz$ 及整边计数测度，密度写为\par
+\begin{equation*}\displayfit{.855}{%
+\begin{aligned}
+{\cal D}={}&\exp\!\left\{V|\Lambda|+i\theta\sum_{e\parallel t}u_e
+-E^{\rm num}_{\bf a}-\sum_\alpha1_{X_\alpha}P_\alpha-\sum_X1_X f_X\right\}\Xi,\\
+\Xi={}&\sum_{\Gamma:\,\bigsqcup_{\ell\in\Gamma}J_\ell=D_{\rm bad}}
+\prod_{\ell\in\Gamma}k_\ell .                            
+\end{aligned}
+}\tag{2.1}\end{equation*}
+$\theta$ 实且不受上界限制。$\Gamma$ 中各项的完整支撑 $P_\ell$ 在当前格上两两不交。由上一层生成时按附录 C §C.1 的投影支撑相交分组。$J_\ell$ 是该项固定的非空边集，称清单，$k_\ell$ 是有界可测权，清单中有非标志边就置零。每条标志必须恰有一个所有者。无标志时 $\Xi=1$。$P_\alpha$ 表示下述已经含预因子的规范多项式，$P_\ell$ 只表示覆盖支撑。以下按负对数提取多项式和余项，故从局部对数取出的常数、相位与留在负对数中的各项符号相反。\par
+在锚点 $o$ 用沿指定路送回的球面值在 $q_o^\perp$ 上的正交投影及沿路实增量和作为相对场。以 $O(2)$ 不变张量的固定基写成有序单项式。按 $B^a$ 乘 $n$ 次场的阶数 $n-2a$，依次保留\par
+\begin{equation*}\displayfit{.855}{%
+BP_3,\quad BP_4,\ I_2,\quad BP_5,\ I_3,\quad BP_6,\ I_4,\ B^{-1}J_2 .
+}\tag{2.2}\end{equation*}
+每个下标表示场次数。这八类称为八个槽。移除显示的 $B$ 幂后，每个系数的绝对值乘 $(1+u)^2e^{\sigma u}$，$u$ 是一加各腿路长之和，含重数。以每锚点的和取上确界为范数。$\sigma>0$ 固定且充分小。每个二次项先合并同锚反射像再减方向近邻补偿，使其在任意两仿射场上的 Hessian 为零。补偿与原项共用完整掩码，系数按自己的短路计范数。命中计数、支撑和载荷仍按含原长路的整包计算。\par
+$f_X$ 是八阶连续可微的余项。以独立旋转生成元和实平移作方向，各点方向长度不超过 $t_j(1+d(x,o))^8$。记 $[f_X]_{m,o}$ 为从零到 $m$ 阶各导数上确界之和。非绕行余项在常场零值，整个一次微分为零，任意两仿射方向的二阶微分也为零。对余项和强制覆盖分别要求\par
+\begin{equation*}\displayfit{.855}{%
+\begin{aligned}
+\sup_o\sum_{X:\,o(X)=o} e^{64s_X}[f_X]_{8,o}
+&\le \delta_j=J^{-2.05},\\
+\sup_x\sum_{\ell:\,x\in P_\ell}e^{64s_\ell}\|k_\ell\|_\infty
+&\le\omega_j=e^{-p^{1/4}}.                                         
+\end{aligned}
+}\tag{2.3}\end{equation*}
+$F$ 端若清单中有边邻接 $dk\ne0$ 的小格，其权为零。$B$ 端在这一限制下，第二式的右端还可乘 $e^{-F_h}$，其中 $F_0=0$，\par
+\begin{equation*}\displayfit{.994}{%
+F_{h+1}=F_h+c_{\rm cur}\sqrt\beta\,p_j,\quad c_{\rm cur}>0 .
+}\end{equation*}
+体相指在无限覆盖格上提取的平移不变系数。有限环、时间缝和折叠的影响保留在有支撑的项内。\par
+\subsection*{\color{ink}2.2　比较命题}
+在两端相同的记录上取差，缺项以零补齐。$\lambda_j={\bf a}^B_j-{\bf a}^F_j$。令 $u_i$ 是 (2.2) 各类去掉预因子后的系数差范数，$f,k$ 分别是 (2.3) 的七阶差和覆盖差。写\par
+\begin{equation*}\displayfit{.994}{%
+U_j=\sum_{i=1}^8\nu_i u_i+\frac f{\sqrt J\,\delta_j}
++\frac k{\sqrt J\,\omega_j}.
+}\end{equation*}
+正权 $\nu_i$ 和各类上界只定一次。体相和每个容许周期上的范数分别计算再取上确界。\par
+\textbf{命题 2}　两种起点均有 (2.1) 的表示。初始动能及比较量满足\par
+\begin{equation*}\displayfit{.994}{%
+\begin{aligned}
+{\bf a}^B_N&=b(r^{-1},r,R_N^{-2}r^{-1},R_N^{-2}r)+O_L(1),\\
+{\bf a}^F_N&=(\beta,\beta,R_N^{-2}c_x,R_N^{-2}c_t),\qquad U_N\le C_L .
+\end{aligned}
+}\end{equation*}
+热环初始相位系数为 $\theta=br/R_N+O_L(1)$。附录 E §6.3 表中两项实提升一次项均归入相位，在八槽之外。\par
+在每个输入属于 §2.1 区间的步骤，插入下文的归一观测并对细场积分，所得密度仍为 (2.1)。在输入实单位下四个动能每次改动均为 $O_L(1)$。包括首次试算的输出，均有\par
+\begin{equation*}\displayfit{.855}{%
+\begin{aligned}
+U_{j-1}&\le \tfrac12U_j+C_L(L^{-h}+H_j^{-1/2}|\lambda_j|),\\
+|\lambda_{j-1}-\lambda_j|&\le C_L(U_j+L^{-h}+H_j^{-1/2}|\lambda_j|).
+\end{aligned}
+}\tag{II}\end{equation*}
+四个动能、规范系数、新的相位系数和每点体积常数与周期和缝无关。初始热环每点常数是 $br-3\log(b^{-1/2})+V_{\rm init}+O_L(1/b)$，以后每输出点除传播的原常数外另有 $3(L^2-1)\log g+V_{L,h}+O_L(J^{-1})$。两个零阶函数对形状、实单位换算和归一化比有一致的 Lipschitz 界。\par
+\textbf{观测。} 采用\hyperlink{G}{附录 G} (G1) 的权 $Q$。平坦块用共同片的实均值和归一球面均值，后者在均值模小于 $1/2$ 时按 $Q$ 选择组成点。非平坦块从组成点中选择到各点商距离的 $Q$ 加权和最小者，平局等分。对所选目标，在提升上加球面弦核 (G1) 及方差 $(B\chi)^{-1}$ 的独立实高斯，再按 $T$ 换单位并规约。两块并平坦时由共同提升拟合粗边整数，否则取输出最短商距离，平局等分。详细的树坐标双射、缝及输出 Jacobian 见附录 K §1。因各步只是插入概率核，积分保持配分函数。\par
+\subsection*{\color{ink}2.3　命题 2 的证明}
+\textbf{起点与自由核。} 附录 D (D1)–(D12) 同时处理最近邻和热条两个标量起点。用 $(X,Y)$ 表示细梯度行和观测行，$X'$ 为粗梯度行，$\mathcal P$ 为条件预测。在全核上线性化以后有\par
+\begin{equation*}\displayfit{.994}{%
+\begin{aligned}
+M^*M+N^*N&=I,& M^*(Xu,V-Qu)&=X'V,\\
+MX'&=(X\mathcal P,I-Q\mathcal P),& NX'&=0 .
+\end{aligned}
+}\end{equation*}
+这两行中的 $M,N$ 是附录 D §5 给出的矩阵，分别将粗格的平方行映到细格与观测行、辅助剩余行，与窗口长度和变换总数分开记。第一式中的剩余平方来自离散旋度方向的正下界。对 $h\ge1$ 在两组动能间按分量作对数直线插值，同一形状下线性插值两种历史的 $K_h$，再精确做一次自由递推及正完成。这四式沿整条路径成立。由 (D3)、(D17) 及各式的参数估计，核的导数多因子 $C_L E$，$E=L^{-h}+|\lambda_j|/J$。实际行的截断差及相应导数还多 $e^{-c_L M}$。$h=0$ 时两种行空间可不同，首步用两次单端界，$E\ge1$。\par
+附录 E §§1–4 在热条按端点先选保留和删除的行，用三维旋转驱动与一个实驱动对真实端点换元。保留稳定子方向的积分，球面只付二维端点面积。阵列转置在分行以前完成。桥的垂直二次型、删行以及两端的真实尾分别在 (E.4)–(E.11) 估计，初始四阶提取和重置见 §§5–8。$F$ 的最近邻行也切成 $\sqrt{c_0}$ 直接差和第二行。每条标志边经反查窗与相邻格试验分组，遗漏的直接尾差与停用平方在覆盖中各补一次。每个标志至少留下 $c\beta r_e^2$，任意非平坦面必有 $r_e\ge\mathcal P_N/4$，故平坦限制精确。两端由附录 E §8 得所列初值。该步骤只使用下述固定阶提取和代数重置，不使用迭代收缩。\par
+\textbf{一步积分。} 对给定粗整数和场，附录 K (K1) 先把时间项提出为 $iLT\theta\sum u'_E$。余相位只在固定的细曲率分支上出现。固定平滑剖面选取的补集、真输出标志和旧清单，分出其附近的冻结区域。附录 K (K4) 是整阵列逐行平方恒等式，(K7) 给归组后的真实能量下界。只有在短的无曲率矩形上才以共同片套用全核式，全域有号与无号的行列式分别计算。球面切向量加无号法向高斯作三维环境坐标，实变量用未乘 $\sqrt\chi$ 的物理相对量。以有限列窗给参照协方差，精度比值和行列式余链另行展开。远区预测 (K13)、(K18)–(K22) 只依赖自由核和局部片，给出了默认条件失效时高斯坐标的大偏差下界。\par
+冻结积分由树差和每块一个观测位移控制，残边整数用 (K8) 求和。对同一分量内所有硬判定的实读点一起固定物理值，硬权本身不求导。一次换元的密度导数为 (K10)。法向平方残差、比值链与原始失败集合同时作一次高斯倾斜，得到 (K11)。对邻接输出曲率的清单，至少有一个实际细曲率见证与对应旧所有者。保留该所有者的受限上界及 (K9) 的新增因子便得 (K12)。另估比较差时，可将该分支的参考值置零，用 $e^{-F_h}\le L^{-h}$，无需再乘另一个旧差。这样任意大的旧相位从不进入差估计。\par
+\textbf{连通分解和低阶提取。} \hyperlink{C}{附录 C} §§C.1–C.4 先证有限体积选择和可与积分交换。只有完整支撑分离才分解边际。仅对空清单背景作连通对数，遇强制分量禁止的背景项用负号打开。§§C.5–C.7 处理加强掩码、补偿与裁剪恢复。每次重新合组均保留全部原清单，避免除以有符号的 $\Xi$。\par
+\hyperlink{A}{附录 A} §§1–3 证明反射作用重排带概率的原始表。合组使用当前格的同一整数锚点。先把各像移到共同好图，差项在所遇标志处由附录 C 接回，再取导数范数。对称性及四个动能补偿使每个新余项满足 (A7)。对下一步的孤立旧余项，在其自己的细锚用条件预测近似到常量加仿射。零阶、一次和仿射二次均消失，二阶的非仿射交叉至少给 $L^{-3}$，二阶以下中心噪声的奇矩消失。由 (A11)–(A16)，连同大载荷的指数尾，每粗锚只付 $L^2$ 个细锚，留下 $C_{\rm iso}/L+o_H(1)$。此处的 $C_{\rm iso}$ 在 $L$ 前固定。\par
+其余图按附录 A §§5–6 处理。$v$ 个正阶顶点的连通 Wick 图有至少 $v-1$ 个跨顶点配对，故剩余预因子的 $B$ 次数至多一，至四阶恰给 (2.2) 和较低阶提取。每腿的线性响应给 $C/L$，二次包由同锚仿射抵消再得一阶。有限阶与树余量合并为 (A24)–(A27)。\hyperlink{B}{附录 B} §B.2 证明局部式和体相式在短记录上逐项相同。式 (9) 控制长记录的总价。按式 (12)，对全部载荷 $s\ge w$ 的体相项（含有有限环对应者，$w$ 为附录 B 的载荷阈值），先把其低阶部分加入公共系数，再沿原路径折回一个带负号的有界项。这个反项和实际长项均保留来源与载荷下界。数值窗换成全核的系数误差另由式 (16)–(18) 控制。因此两个时长和两个缝的低阶提取完全相同。\par
+\textbf{闭合估计。} 写 $D_T=\operatorname{diag}(1,1,T^2,T^2)$。初步动能和最后动能为\par
+\begin{equation*}\displayfit{.994}{%
+{\bf a}_-=D_T({\bf a}+\alpha+\kappa/B),\qquad
+{\bf a}'={\bf a}_-+\Delta.
+}\end{equation*}
+前二笔修正用输入单位，$\Delta$ 用输出单位。等式中 $\alpha,\kappa$ 是本步的形式提取，和普通球面轨道的系数分开记。以 $\mathcal L$ 表示固定对数多项式，令 $\tau=\sum_i u_i+f/\delta_j+k/\omega_j+E$。提取低阶前，单端与一次差的余项满足\par
+\begin{equation*}\displayfit{.994}{%
+R_{\rm reg}\le q_1\delta_j+C_LJ^{-2.30},\quad
+R_\Delta\le q_1 f+C_L\mathcal L\delta_j E+C_LJ^{-2.25}\tau,\qquad
+q_1=C_{\rm iso}/L+o_H(1).
+}\end{equation*}
+(A28)–(A29) 在完整数值球上重置四动能，代价至多固定倍的上述主项，差另花 $C_L\delta_j(E+\sum u_i)$。于是 $|\Delta|\le C_LJ^{-1.05}$，$\Delta$ 的两端差至多 $C(t')^{-2}R_\Delta$。非空清单在恢复真实直尾和纯相位后还留 $e^{-p^{3/10}}$，一次差另乘 $C_L\tau$，这里将 (C.13) 中的 $e^{-2p^{3/10}}$ 放宽。\par
+由 $\tau\le C_L\sqrt J\,U_j+E$，除新余项权后，最后一个 $J^{-2.25}$ 项对 $U_j$ 的系数为 $O_L(J^{-.20})$。同槽主系数与放大后的孤立主系数先取到 $\le1/16$，再按 (A24) 逐项定八个上界。若第 $k$ 个差传入第 $i$ 个的系数为 $K_{ik,L}$，$k<i$，取 $\nu_1=1$ 及 $\nu_i=\min(1,\min_{k<i}\nu_k/[128(1+K_{ik,L})])$。每列至多多付 $7/128$。最后增大 $H$ 吸收交叉小量，得 (II) 第一式。动能用 (A25)、$|T^2-1|=\gamma/J$ 和上述 $\Delta$ 差得第二式，详见附录 A §8。取 $J^{-1/2}$ 是将 $J^{-1}$ 的界放宽。输入在紧带时，首次输出仅偏移有界量，可在略宽带计算。\par
+\textbf{标量。} 对每个输出点的空选取高斯积分，令 $a_0=L^2$，$A_q,A_w$ 为未含动能尺度的两种块 Fourier 条件精度 $K+Q^*Q$，$\int_p$ 为粗动量归一积分。除去已传播体积标量，主因子是\par
+\begin{equation*}\displayfit{.994}{%
+(4\pi)^{-a_0}(2\pi g^2)^{a_0}
+(2\pi g^2/\chi)^{a_0/2}
+\frac{2}{g^2(1-e^{-2/g^2})}
+T\sqrt{\frac{\chi}{2\pi g^2}}\,
+e^{-\int_p(\log\det A_q+\tfrac12\log\det A_w)}.
+}\end{equation*}
+$S^2$ 观测归一由极轴内积在 $[-1,1]$ 上均匀得出，辅助法向行列式去一色。故对数的 $\log g$ 系数为 $3(L^2-1)$。实际列窗与全核的对角差按附录 D (D18) 和附录 K §4 的余链公式计算。$A_q,A_w$ 下界为 $c_L I$，对数行列式导数为逆矩阵与导数乘积的迹，故得一致 Lipschitz 界。第一阶的常数项是中心奇矩，余下从 $O_L(J^{-1})$ 起。热条常数与导数见附录 E §8。\par
+上述等式对固定输出整数、固定周期的推前密度成立，可逐层停在任意准入层。$M_j/M_{j-1}\le2<L$ 使末层最短周期足够时历层同时准入。所有选择与所走步数无关。命题 2 得证。\par
+\section*{\color{ink}3　普通球面轨道和真实自旋}
+\textbf{命题 3}　定理 1 中的两个定温极限存在，$0<c\le m(\beta)/a\le C$。对 §1.2 的宽度和时长，\par
+\begin{equation*}\displayfit{.855}{%
+\begin{aligned}
+\log\!\frac{Z^Q_1(u)}{Z^Q_0(u)}
+&=-u\,m(\beta)/a+O(tw^{-1/4}+t^{1/3}+1),\qquad u=t,2t,\\
+2\log Z^Q_0(t)-\log Z^Q_0(2t)&=o(1).
+\end{aligned}
+}\tag{III}\end{equation*}
+若 $b_j$ 表示从 $\beta$ 出发采用普通球面观测得到的动能，则\par
+\begin{equation*}\displayfit{.994}{%
+b_j=H_j+(2\pi)^{-1}\log(H_j/H)+O_L(1),\qquad
+{\bf a}^F_j=(b_j,b_j,c_x/R_j^2,c_t/R_j^2).
+}\end{equation*}
+\textbf{证明。} 细节见附录 G，以下说明各个极限的用途。[O3] Proposition 2.1(i)、Lemma 13.1 的无钉正周期热力学极限适用于 §1 的归一化。固定 $\beta$，该命题对两边均趋于无穷的矩形环给出同一周期极限。把边长 $D$ 的方盒置于边长至少 $3D$ 的环中，将出盒边强度同时从 $\beta$ 降至零。固定在盒中心附近的局部函数的期望对强度的导数为它与各出盒边点积的协方差之和。该命题的衰减界对 $[0,\beta]$ 内非齐次强度一致，故总变化为 $O_{\beta,f}(D e^{-c_\beta D})$。零强度时内盒恰为自由边界，这就给出 §1 所述等价性。\par
+该文 Theorem 5.1 以及 Proposition 12.1 给普通球面轨道的形式增量 $\alpha_h+\kappa_h/b_j$ 和 $O_L(H_j^{-1.05})$ 的真余项。两列系数以指数速度收敛，$\alpha_\infty=-\gamma$。为确定 $\kappa_\infty$，在固定方环插入固定次数 $s$ 的归一观测，取两阶 Laplace 系数再令 $s$ 增大。[Sharp] (6.18)–(6.19) 在一般切维数 $D$ 下成立，取 $D=2$。附录 G (G3)–(G4) 对同一方环倍增差的计算给 $\kappa_\infty=-\gamma/(2\pi)$。由此 [O3] (12.12) 的基准序列恰为上式的前两项。取 §1 中的 $R$ 如 [O3] (12.13)，Proposition 12.3 给全深度准入。平坦零片的树换元使观测严格分离。由无缝长波提取的唯一性，附录 G (G9) 给所列精确四动能。比例 $b_j/H_j$ 可由增大 $H$ 一致逼近 1。\par
+只在普通球面正周期方环上，使用 [O3] Proposition 2.1(ii) 的矩形检验、Lemmas 12.4、13.2、13.4、Propositions 7.1、13.3 和 Corollary 7.5。所用方环的砖宽整除、共同阈值、精确相同的终层动能以及反射正性在附录 G §G.2 核对。这样在一个固定二幂宽度得到小的倍增差，在所有充分大的二幂方环上得到终层相邻自旋的对齐估计。\par
+把时间转移除以最大本征值，次大本征值写成 $e^{-aE(w)}$。由附录 G (G10)–(G15)，方环倍增差传出迹尾，终层两个相隔一整块的奇观测给激发能上界，故 $E(w)$ 一致有正上下界，且沿二幂以 $O(w^{-1/4})$ 趋于 $E_\infty$。此步自行推到增长长宽比的矩形。\par
+最后要证明 $aE_\infty$ 就是单点自旋的指数质量。[Pole] Proposition 4.1 给任意有限无场铁磁图的偶单项式协方差二次界。由谱测度，这排除了次大本征空间中的偶向量。奇本征函数的符号经第三分量的 Ising 簇表示给两行之间至少一对单点的下界 (G16)。其常数可随 $\beta$ 变坏。固定 $\beta$，让宽度趋于无穷，时间跨度取 $\asymp\sqrt w$，则圆柱移至平面的 $O(e^{-cw})$ 误差小于这个下界。另一方面，同列平面自旋相关是正测度的矩，故对数率存在，由 Cauchy–Schwarz 控制任意横向差。两端合并给 $m(\beta)=a E_\infty$，一致误差由 (G15) 给出。无缝与负时间缝的半和、半差分别投影到整行反演的偶、奇扇区，由 (G18) 得 (III)。这里 $w\ge4t$ 且 $w\le t^K$ 对某个固定 $K$ 成立。\par
+\section*{\color{ink}4　四参数匹配和谱的传递}
+\subsection*{\color{ink}4.1　动能的连续性}
+附录 G (G9) 前的长波试验同样适用于热环端。固定层、深度和参数的一个小紧集，用无缝、零整边、边长 $n_0$ 趋于无穷的方环。对齐处的密度由 (2.1) 为非零指数，所有邻近边均好，$\Xi=1$。以两种最低频率波作变分。令 $k=2\pi/n_0$。共同转动或平移消去波在锚点处的值后，仿射近似在距离八次幂权中余量为 $O(k^2/t_j)$。非绕行余项的二阶贡献每锚至多 $Ck^3[f_X]_{2,o}/t_j^2$。二次规范包有相同抵消。绕行余项每锚至多 $C_j e^{-64c_{\rm w}n_0/M_j}$，长规范路径另有指数矩。故除以 $n_0^2|e^{ik}-1|^2$ 后，两波的二阶负对数响应之和一致趋向相应方向的动能。按 §2.1，四个试验的动能行具有单位坡归一化，三次以上的项在常场无二阶变化，故四个商的极限合起来恰为 $\mathbf a$，与密度的表示无关。\par
+固定有限环和层数，以基本域内的物理坐标及整边为共同构形空间。归纳命题为整个空间上每个固定构形的真实密度随参数连续，并在紧参数邻域内有统一可积的模上界。$B$ 端密度可为复数。初始热条按有序时刻展开，每条第 $m$ 项由无势热密度乘 $(nbr)^m/m!$ 支配，其中 $n$ 为条内行数。缩放时刻到单位区间后，对不同的内时刻用热核连续性，积分空间变量后的上界由半群律给出。端点实提升的高斯尾一致可和，纵整数按主值分配。$F$ 端直接用高斯界。\par
+设本层动能已连续。固定细场、整数、输出代表及观测的移片整数，离散选取（含回退、平局概率和拟合）与四参数无关。球面核一致有界，实高斯由常数倍的较大固定方差高斯控制。保留原来的离散条件概率，将这一上界对输出积分并求和只费有限的环依赖常数。固定输出时，移片高斯和对其中心一致有界。与输入的可积控制相乘，分别由 Tonelli 定理和控制收敛得到输出的可积控制及逐构形连续性。\par
+只在提取动能时限制到对齐邻域。零整边片上 $\sum_{e\parallel t}u_e=0$，全好表示给出非零密度，可用局部对数。真实推前在这里对输出场也连续，因为最短整数唯一，拟合由片号确定，观测核有上述支配。故密度的几乎处处等式在此逐点成立。固定环上的一致三阶界使对数二阶差商一致逼近二阶导数，再用长波商的一致收敛，得到下一层动能连续。初始层同理，从而完成归纳。标志硬判定和强制覆盖权仅用于表示，无须对它们求参数导数。\par
+\subsection*{\color{ink}4.2　一次匹配}
+以\par
+\begin{equation*}\displayfit{.994}{%
+x=(b/r-\beta,\ br-\beta,\ R_N^{-2}(b/r-c_x),\ R_N^{-2}(br-c_t))
+}\end{equation*}
+作起点。任一固定半径球上，前两坐标加 $\beta$ 后的几何平均和比值平方根给 $b,r$，后两坐标线性给 $c_x,c_t$，充分大 $\beta$ 时均在初值允许带内。取 $\max(1/2,L^{-1})<\rho<1$，令 $z_h=\rho^{-h}\lambda_{N-h}$。若 $\max_{i\le h}|z_i|\le D$，命题 3 给参考动能到带界的距离至少 $cH_j$。取 $D$ 固定、$H$ 足够大，热环轨道亦在带内，(II) 的几何求和给\par
+\begin{equation*}\displayfit{.994}{%
+U_{N-h}\le C_L(1+H^{-1/2}D)\rho^h,\qquad
+|z_{h+1}-\rho^{-1}z_h|\le C_L(1+H^{-1/2}D).
+}\end{equation*}
+后式用于 $h<N$，包括从 $|z_h|=D$ 出发的下一步。选 $D$ 后放大 $H$，使后一误差小于 $(\rho^{-1}-1)D/2$。初始 $|z_0-x|\le C_L$，此处常数只用固定形状紧带。在 $\max_{i\le h}|z_i|\le D$ 的每一点，因 $cH_j>2D$，前 $h+1$ 个输入都严格在带内。逐步用 §4.1 并取有限次邻域交，$z_{h+1}$ 在此集合的一个开邻域中连续可算。\par
+若没有全程留在球内且 $z_N=0$ 的起点，取 $|x|\le D+C_L+1$，连接逐次 $z_h$。初始已在球外用初始方向，否则用折线首次触半径 $D$ 的方向，从未触球用终点方向。这给闭球到单位球面的连续映射。确实，球内出发的线段首次出球处为横截。若首触在顶点而尚有下段，外向法向分量由上式严格为正，且由 §4.1 该步在一邻域内连续可算。若顶点已经是终点则两种定义相接。边界映射由 $|z_0-x|\le C_L$ 同伦于恒等，与度数为一的球面映射不可延至球内矛盾。故有同一组 $b=\beta+O_L(1)$、$r=1+O_L(\beta^{-1})$、$c_i=\beta+O_L(1)$ 满足\par
+\begin{equation*}\displayfit{.855}{%
+\lambda_0=0,\qquad |\lambda_j|+U_j\le C_L\rho^{N-j}.
+}\tag{IV}\end{equation*}
+此处 $C_L$ 已吸收固定的 $\rho$ 和 $D=D(L,\rho)$。无需对 $\beta$ 连续选解。\par
+\subsection*{\color{ink}4.3　两种缝和两种时长}
+(IV) 在终层使无界的直接尾完全一致，其余指数差和覆盖命中和差分别为 $O_H(wt e^{-c_H\beta})$ 与 $O_H(e^{-c_H\beta})$。这里用 $N\asymp\beta$ 以及启用行的指数矩。由\hyperlink{T}{附录 T} §§T.2–T.6，有下列积分比较。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}非平坦格必有一个受限的清单。前半程的受限因子之积小于 $e^{-c_L\beta^{3/2}(\log\beta)^{P_0}}$，足以吸收 $e^{C_Hwt}$，因为 $wt=O(\beta^{3/2}(\log\beta)^6)$。树积分留下的一个平移周期也出现在参考下界中。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}平坦区的参考律为正。在两缝下用界面移片平均及砖反射控制指定行集合的指数矩。以超阈区的连通分量作填充，球面延拓避开边界曲线的反足，实提升控制斜率。对接触这些分量的覆盖权先作乘积差和相容性容斥。未处理部分仍为完整非负的参考和，故可在此时用填充收益估计绝对值。树和只损失 $\exp(C_H wt e^{-c_H\beta})-1$，全程不除以 $\Xi$。\par
+平坦整边的时间绕数 $k_t$ 逐步保持。若热环终层相位系数为 $\theta$，相位就是 $\exp(i\theta\mathcal P_0 w k_t)$。取\par
+\begin{equation*}\displayfit{.994}{%
+\varphi=\frac{\theta\mathcal P_0 w}{\pi X}.
+}\end{equation*}
+它使原始参考的时间相位 $\exp(i\varphi\pi X k_t)$ 与之逐绕数相同。以下绕数估计只用 $\varphi$ 为实数。这里参考端先在 $\varphi=0$ 时取实表示，实反演对称消去新增的一次项。于是对一个共用实数 $\mathfrak s$，两种缝、两种时长有\par
+\begin{equation*}\displayfit{.855}{%
+Z^B_\eta=e^{\mathfrak s Xn}\big\{Z^F_\eta(\varphi)+O(e^{-c\beta})Z^F_+(0)\big\}.
+}\tag{V}\end{equation*}
+这里 $+$ 表无缝，$2t$ 时 $n$ 一并加倍。这个标量是两次各自提取的体积常数之差，按每初始点计，各步用 $L^{-2(h+1)}$ 乘输出点常数。\par
+对绕数 $(k_x,k_t)$，球面缝乘上相应的 $(-1)^{k_x},(-1)^{k_t}$。原球面幂级数取积分后每个无缝系数非负。时间半和或半差只保留相应奇偶穿越数，故任一绕数下该投影的模不超过零绕数同一投影。实变量仿射坡与周期涨落正交，故除零绕数高斯 $Z_G$ 及球面 $Z^Q_\ell$ 后的余量至多\par
+\begin{equation*}\displayfit{.994}{%
+\sum_{k\ne0}\exp[-\pi^2(c_x t k_x^2/w+c_t w k_t^2/t)/2]=o(1).
+}\end{equation*}
+(V) 的另一误差除该主项后至多 $O(e^{-c\beta+Ct})=o(1)$，用 (III)。由此\par
+$\log Z^B_\ell=\mathfrak s Xn+\log Z_G+\log Z^Q_\ell+o(1)$。\par
+由附录 T §T.8 的显式行列式，零模长度 $\pi\sqrt{nX}$，横动量零处时间排零积的平方根为 $n$。这两个因子合为 $\pi\sqrt{X/n}$，故\par
+\begin{equation*}\displayfit{.994}{%
+|2\log Z_G(t)-\log Z_G(2t)|\le C(1+\log\beta+w/t)=o(t).
+}\end{equation*}
+令 $\tau_\ell$ 为 \hyperlink{P}{附录 P} §P.1.1 中热环算子在奇偶粒子数直和上的范数。展开相邻行指数，按行的相位守恒使每一行有同一粒子数，有序位置积分恰消去阶乘，故 $Z_\ell^B$ 是该正迹类算子的 $n$ 次幂的迹。于是\par
+\begin{equation*}\displayfit{.994}{%
+0\le\log Z_\ell^B(t)-n\log\tau_\ell
+\le 2\log Z_\ell^B(t)-\log Z_\ell^B(2t)=o(t).
+}\end{equation*}
+第一不等式来自最大本征值，第二个用 $\sum\lambda^{2n}\le\tau_\ell^n\sum\lambda^n$。最后等式由两种时长的 (III)、(V) 和高斯倍增界，面积及质量的线性项各自消去。两奇偶相减后除以 $n=t/a$，\par
+\begin{equation*}\displayfit{.855}{%
+m(\beta)=\log\tau_0-\log\tau_1+o(a).
+}\tag{VI}\end{equation*}
+\section*{\color{ink}5　极性热环的有限圈谱}
+这一节可在不引用格点比较的情况下独立证明。令 $b\to\infty$，固定任意 $D_*>0$，取\par
+$W\asymp b^{-1}e^{2\pi b}(\log b)^{D_*}$。以下估计一致于任意固定的这两个比较常数。\par
+\subsection*{\color{ink}5.1　标量问题}
+置 $P_a(x)=a/[\pi(x^2+a^2)]$，$K=P_3+P_2-P_1$，$S(x)=1/(2\cosh\pi x)$，$D=I-K$，$\mathcal H=DS=P_{1/2}-P_{5/2}$。$i,o$ 分别为对称区间及其外部。用\par
+\begin{equation*}\displayfit{.994}{%
+p(x)=4\log b-\log((x^2+1)(x^2+4)),\qquad f(x)=\log(b^2/(x^2+9/4))=S*p
+}\end{equation*}
+定义 $\epsilon=p+K\epsilon_i,\ \epsilon(\pm B_*)=0$。记 $\rho_A=1/\pi+K(\rho_A)_i$，此式的端点为 $A$，$\mathcal N(A)=\int(\rho_A)_i$。\par
+附录 P §§P.2.1–P.2.6 给出所需结论。由于 $\widehat D=(1+e^{-|k|})(1-e^{-2|k|})$，先以 $I-S*P_{1/2}$ 消去第一因子，内外核都转为正核。于是 $\epsilon$ 内正外负，$\mathcal N'=2\pi\rho_A(A)^2\asymp 1+A$。对密度与 $-\epsilon'$ 作同一端点匹配，取 $\delta=4/B_*$，半线因子 $C(s)=C_4(s/2)^2/C_4(s/4)$，不能漏掉尺度变换给的 $\frac12\log 2$。误差由附录 P (9)–(10) 的物理坐标残差及频率零处的一次对数损失控制。得到\par
+\begin{equation*}\displayfit{.994}{%
+b=\frac{B_*}{2}+\frac{\frac34(\log(4\pi B_*)+1)+\frac12\log 2}{\pi}+o(1),
+\quad 2\mathcal N(B_*)=b^2+O(b),
+}\end{equation*}
+\begin{equation*}\displayfit{.855}{%
+m_*=(\mathcal H*\epsilon_i)(0)-f(0)=-(S*\epsilon_o)(0)
+\sim\frac{4 e^{-3/2}}{\sqrt{\pi B_*}}e^{-\pi B_*}
+\sim128\pi b e^{-2\pi b}.
+}\tag{VII}\end{equation*}
+并且 $\rho_A\ge c$，$\rho_A\le C(1+A)$，距任一端点 1 以内 $\rho_A\ge c\sqrt{1+A}$，对固定 $x$ 有 $\rho_A(x)/A\to1/(4\pi)$，$\|\epsilon'\|_\infty\le C$。特别 $Wm_*\to\infty$。\par
+\subsection*{\color{ink}5.2　从接触谱到热迹}
+用 $d=2M+\ell$ 表示粒子数，在\hyperlink{S}{附录 S} 中记作 $n$，该附录的目标周长 $W_*$ 对应这里的 $W$。附录 P §P.1 证明热环 Gram 核 $T_d$ 在 $c=1$ 时同下列接触算子型交换，\par
+\begin{equation*}\displayfit{.994}{%
+H_c=-\sum_{j=1}^d\partial_j^2+2c\sum_{i<j}\delta(X_i-X_j)(2I-3|s\rangle\langle s|)_{ij},
+\qquad s=3^{-1/2}\sum_{a=1}^3 e_a\otimes e_a .
+}\end{equation*}
+$T_d$ 在磁量 $\ell$ 的接触基态线上给出全范数。证明用到了正锥、基态简单性以及总自旋的升降。\par
+附录 S §S.1 从直线热方程的高轮廓积分得到等距分解。下降轮廓时相遇两单体可产生一组动量 $u\mp ic/2$，权为 $2c$。分别检验全波及固定低成员在首位的伴随，三体和四体在所经位置的额外留数消去。等距式把移位后的能量写成各中心动能及未配对代价，给固定粒子数下的大圆基态判据。\par
+先在粒子带\par
+\begin{equation*}\displayfit{.855}{%
+b^2/2\le d/W\le b^2+C b
+}\tag{VIII}\end{equation*}
+工作。沿周长 $W'\ge W$ 保持 $d$ 不变。取 $\Theta'=K,\Phi'=\mathcal H$，均在零点取零。中心 $u_a$ 解\par
+\begin{equation*}\displayfit{.994}{%
+Z(x)=x/\pi+(W')^{-1}\big[\textstyle\sum_a\Theta(x-u_a)-\ell\Phi(x)\big],
+\qquad Z(u_a)=(a-(M+1)/2)/W'.
+}\end{equation*}
+单体取零。附录 S §S.2 在质量坐标下用中点求积，并由区间压缩算子 $D_i$ 的谱隙估计雅可比矩阵的逆，得到实解。由 $Z(B_c)=M/(2W')$ 定义的端点 $B_c\le B_*+O(1)$，原周长及其右侧单位邻域另有 $B_c\ge c b$。\par
+单体 Schur 补及对内根距的指数余量均由\par
+\begin{equation*}\displayfit{.994}{%
+W'\sqrt{1+B_c}\,e^{-\pi B_c}/\log W'\longrightarrow\infty
+}\end{equation*}
+保证，因 (VII) 给 $e^{-\pi B_*}\asymp b^{3/2}e^{-2\pi b}$。靠近 $B_*$ 时分子至少是 $c(W'/W)b(\log b)^{D_*}$，较小端点只会更好。具体地，附录 S §S.2.2 将控制对内根偏移的指数写成\par
+\begin{equation*}\displayfit{.994}{%
+\kappa=R_0*(\rho_{B_c})_o,\qquad
+\widehat R_0(k)=\pi\tanh(|k|/2)/|k| .
+}\end{equation*}
+$R_0$ 为正，端点外侧的密度下界给出所需余量。消去同组奇异因子后用 §S.2.3 的方程解得真根，偏差在整条射线上一致小于 $W'$ 的任意固定负幂。\par
+附录 S §S.3 用辅助自旋递推构造周期本征支。先固定 $d$，将 $W'$ 缩回固定 $W_0$，于是 $c=W'/W_0$。由避缝分解及直线等距，移位能量有界的态在强耦合极限集中到相邻配对。逆序项指数小，正序的中心极限含有\par
+$\prod_{i<j}2\sin(\pi(q_j-q_i)/W_0)$，\par
+对有序不同中心严格正。与非负真基态的正重叠排除正交，再由简单性和解析延拓回到 $W$。大圆端的判定阈值可依赖 $d$。\par
+为求热环在这条线上的本征值，加入空间扭角 $\zeta$，所有动量共同平移 $\zeta/W$。附录 S §S.4 在非共振点分离输出平面波并取 Laurent 常数，得到热迹的端点矩阵乘积。在 $|\zeta|=W^{-C_4}$ 上用真根逼近形式对。对带零宽度因子的非真空热标签，§S.4.3 以一个非正对数核和正卷积抵消奇性，热衰减仍覆盖其余增长。最大模原理及一般周长逼近恢复零扭角。因此\par
+\begin{equation*}\displayfit{.994}{%
+\log\|T_d\|=\sum_a p(u_a)+\ell f(0)+O_J(W^{-J})
+}\end{equation*}
+对每个固定 $J$ 在 (VIII) 一致成立。\par
+\subsection*{\color{ink}5.3　两个扇区的极值}
+置 $\mathcal P(b)=\pi^{-1}\int_{-B_*}^{B_*}\epsilon$。在原周长，由中心式及 $D\epsilon_i=p-\epsilon_o$，上式主项减去 $W\mathcal P(b)-\ell m_*$ 得\par
+\begin{equation*}\displayfit{.994}{%
+\sum_a\epsilon(u_a)-W\int_{-B_*}^{B_*}\epsilon(x)Z'(x)\,dx .
+}\end{equation*}
+附录 S §S.5.0 取正部作上估，至多两个切口胞元需单独处理，余下复合中点误差的首项是质量坐标下左端导数减右端导数后除以 $24W$，故总上界 $C/W$。\par
+取 $M$ 为 $W\mathcal N(B_*)$ 的最近整数，则 $|B_c-B_*|\le C/[W(1+B_*)]$，同样有下界 $-C/W$。\par
+最后须排除 (VIII) 外的最大点。附录 S §S.5.1 通过路径空间上的等距压缩证明，写 $x=b^2$、$\tau=\max_\ell\tau_\ell$，则每个 $y>0$ 都有\par
+\begin{equation*}\displayfit{.994}{%
+(1+y/x)^d\|T_d(x)\|\le e^{yW}\tau .
+}\end{equation*}
+先令 $y\downarrow0$ 得全体最大点满足 $d/W\le x$。块迹与中央候选下界比较又排除任一扇区有 $d/W\le x/2$ 的最大点。因此已可对全体最大点用带内上界，得 $\log(\tau/\tau_\ell)\le m_*+O(1/W)=o(1)$。再取 $y=b$ 得全部奇偶最大点 $d/W\le b^2+b/2+O(1)$，即 (VIII)。两扇区上下界相减给出\par
+\begin{equation*}\displayfit{.855}{%
+\log\tau_0-\log\tau_1=m_*+O(W^{-1}).
+}\tag{IX}\end{equation*}
+\section*{\color{ink}6　格点动能的有限位移与主定理的证明}
+尚需求解 $b-\beta$ 的常数项。\hyperlink{H}{附录 H} 将相同的体相提取用于短的观测序列。固定步数 $s$，与 §1 的温度偏移分别使用。令 $d=L^s$，取 $m$ 为不小于 $(\log\beta)^6$ 的最小二幂。无缝方环微观边长 $md$，只做前 $s$ 步。每层窗口均容纳在相应周期内，故所得四动能就是 (IV) 的第 $s$ 步动能。末层实场、整数均为零，球面沿同一大圆以 $g\eta h$ 扰动，$g=\beta^{-1/2}$，$h=\sin(px_i),\cos(px_i)$，$p=2\pi/m$。把实际密度负对数的两个二阶导数相加，除以 $g^2m^2p^2$。\par
+对每个模型，在保留式和微观积分中都减该模型全动量的裸谐和响应。若径直用 $\beta$ 替代，误差可达 $\beta p^2$。附录 H (H2)–(H4) 使这一项精确相消，观测精度变化的仿射贡献为零。该附录 §§3–4 在对数幂体积上直接展开积分，控制好图外的尾和内部的三阶余量。各层共同旋转后，水平热积分按旋转漂移换元，一阶源的线性部分由分部求和为 $O_s(p^2)$。剩下的高斯项是微观单位坡的二次响应。\par
+令 $D_i=4\sin^2(k_i/2)$，$\lambda_F=D_x+D_t$，$\lambda_B=k_x^2+D_t$。$C_F,C_B$ 是受限微观单色协方差，$\operatorname{tr}$ 按微观面积归一。方格在方向 $i$ 给 $-\operatorname{tr}C_F-\operatorname{tr}(C_FD_i)/2$。热条横向给 $-\operatorname{tr}C_B$，纵向给\par
+$-\operatorname{tr}C_B-\operatorname{tr}(C_BD_t)+\operatorname{tr}(C_BD_tC_BD_t)$。末项正号来自虚非对角的一次系数平方。观测的差及减去共同红外发散后的秩一校正差按附录 H (H9)–(H14) 为 $O_L(d^{-2}+(1+\log d)\alpha^s)$，$\alpha<1$。记 $\int_F$ 和 $\int_B$ 分别在 $[-\pi,\pi)^2$ 及 $\mathbb R\times[-\pi,\pi)$ 上以 $dk_x\,dk_t/(2\pi)^2$ 积分。把水平连续动量折回后得到\par
+\begin{equation*}\displayfit{.994}{%
+J=\int_B\lambda_B^{-1}-\int_F\lambda_F^{-1}=\frac{\log2}{4\pi},\quad
+U=\int_B D_t/\lambda_B=2/\pi,\quad V=\int_B D_t^2/\lambda_B^2=1/\pi .
+}\end{equation*}
+$J$ 的两项须作共同截断。方格 $\int_F D_i/\lambda_F=1/2$。固定 $s$ 先让 $\beta\to\infty$，(IV) 将两方向动能差控制在 $C_L\rho^s$，再让 $s\to\infty$，由 (H15) 得\par
+\begin{equation*}\displayfit{.994}{%
+b/r-\beta+\tfrac14-J=o(1),\qquad
+br-\beta+\tfrac14-J-U+V=o(1).
+}\end{equation*}
+这一步的含义是各左端的绝对值极限上界对每个 $s$ 均受上述两个衰减界控制，不要求预知选解的极限。相减和平均给\par
+\begin{equation*}\displayfit{.855}{%
+\beta(r-1)=\frac1{2\pi}+o(1),\qquad
+\beta-b=\frac14-\frac{1+\frac12\log2}{2\pi}+o(1).
+}\tag{X}\end{equation*}
+现在 $W=Xr/b\asymp b^{-1}e^{2\pi b}\log^2 b$，正是第 5 节 $D_*=2$ 的范围。$1/W=o(a)$，且 (VII)、(X) 给 $m_*\asymp a$。于是 (VI)、(IX) 允许取相对误差，得到\par
+\begin{equation*}\displayfit{.994}{%
+\begin{aligned}
+m(\beta)&\sim128\pi b e^{-2\pi b}\\
+&\sim128\pi\,\frac{e^{\pi/2-1}}{\sqrt2}\,\beta e^{-2\pi\beta}
+=\frac8e\sqrt{32}\,e^{\pi/2}\,(2\pi\beta)e^{-2\pi\beta}.
+\end{aligned}
+}\end{equation*}
+这证明了 (I)。先固定温度取得自旋的对数率，随后两种矩形的比较只用于估计这个已经定义的量。$Wa=wr/b\asymp(\log\beta)^2$ 给有限周长误差所需的余量，(X) 则把指数内的有限位移完整保留到了前因子。\par
+\section*{\color{ink}7　选参、附录与文献}
+先依 [O3] (12.3)、(13.7) 固定收缩余量，再固定取样函数、支撑操作、路径指数、局部阈值常数（含附录 K 的观测倍数 $W$）和能量分行参数。取二幂 $L$ 同时满足附录 D 的正完成、附录 K 的余量、附录 A 的收缩和附录 G 的普通轨道要求。接着取 $\max(1/2,L^{-1})<\rho<1$，固定规范上界、比较权重，取 $P_0$ 大于所有所需固定窗口幂的两倍加 20，再定温度偏移范围与 §4 的球半径。最后放大 $H$，满足所有对数幂损失、准入和终层比较条件。固定方环检验的 $M_*,K_0$ 后令 $\beta$ 充分大。所有常数均按此顺序选取。\par
+\subsection*{\color{ink}7.1　附录索引}
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}\hyperlink{A}{附录 A　规范槽与收缩}\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}\hyperlink{B}{附录 B　有限环与体相}\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}\hyperlink{C}{附录 C　积分与重组}\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}\hyperlink{D}{附录 D　自由核}\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}\hyperlink{E}{附录 E　球面热条}\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}\hyperlink{G}{附录 G　普通轨道与自旋谱}\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}\hyperlink{H}{附录 H　有限位移}\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}\hyperlink{K}{附录 K　局部积分与预测}\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}\hyperlink{P}{附录 P　极性热环与标量方程}\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}\hyperlink{S}{附录 S　配对谱与热迹}\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}\hyperlink{T}{附录 T　终层与两种时长}\par
+\subsection*{\color{ink}7.2　参考文献与所用结果}
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}[HMN] P. Hasenfratz, M. Maggiore, F. Niedermayer, \href{https://doi.org/10.1016/0370-2693(90)90685-Y}{The exact mass gap of the O(3) and O(4) non-linear \(\sigma\)-models in d = 2}, \emph{Physics Letters B} \textbf{245} (1990), 522–528。连续模型的质量常数预测。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}[CEPS] S. Caracciolo, R. G. Edwards, A. Pelissetto, A. D. Sokal, \href{https://arxiv.org/pdf/hep-lat/9411009v2}{Asymptotic Scaling in the Two-Dimensional O(3) \(\sigma\)-Model at Correlation Length 10\(^{5}\)}，1994 年 11 月 19 日版，式 (1)、(3)。格点指数长度的预测和归一化。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}[CJW] J. Cao, Y. Jiang, Y. Wang, \href{https://doi.org/10.1209/0295-5075/79/30005}{Paired state in an integrable spin-1 boson model}, \emph{EPL} \textbf{79} (2007), 30005。自旋一玻色气体的单态配对。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}[EST] F. H. L. Essler, G. V. Shlyapnikov, A. M. Tsvelik, \href{https://arxiv.org/pdf/0811.0844v1}{On the spin-liquid phase of one dimensional spin-1 bosons}，2008 年 11 月 5 日版，§3。配对方程的物理来源，本文所需增长粒子数下的根偏差、热迹和取极值误差见附录 S。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}[Sharp] OpenAI, \href{https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Sharp-mass-bounds-for-the-two-dimensional-O4-model-September-23-2026/paper.pdf}{Sharp mass bounds for the two-dimensional O(4) model}，2026 年 9 月 23 日稿。用 §§6.1–6.2 一般维数的有限体积公式 (6.18)、(6.19)，§6.3 提供系数辨识的方法。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}[O3] OpenAI, \href{https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-canonical-massive-continuum-limit-of-the-two-dimensional-O3-model-October-4-2026/massive-continuum-o3.pdf}{The canonical massive continuum limit of the two-dimensional O(3) model}，2026 年 10 月 4 日稿。用 Proposition 2.1(i) 的周期极限与协方差界、(ii) 的矩形检验、§§3–6 的普通变换（包括 Proposition 4.3、Theorem 5.1 和 Lemma 6.1）、Proposition 7.1、Lemma 7.3 的砖宽、Corollary 7.5、Propositions 12.1、12.3、Lemma 12.4、Lemmas 13.1–13.2、Proposition 13.3 和 Lemma 13.4。所用周期与强度见附录 G。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}[Pole] OpenAI, \href{https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/An-Isolated-Particle-Pole-for-the-Two-Dimensional-O3-Spin-Field-October-4-2026/o3-particle-pole.pdf}{An Isolated Particle Pole for the Two-Dimensional O(3) Spin Field}，2026 年 10 月 4 日稿。用 Proposition 4.1 及 Proposition 4.3 的谱比较方法。\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}[O4] OpenAI, \href{https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026/exact-mass-o4.pdf}{Exact mass asymptotics for the two-dimensional O(4) lattice model}，2026 年 10 月 5 日稿。§3 提供矩形转移方法，§§4–6 提供热环转移、半线匹配、配对轮廓和热标签提取的方法，§§7–11 提供带提升的局部比较、终层积分、动能校准和由迹恢复质量的方法。本文在附录中给出三分量模型所用的推广。\par
