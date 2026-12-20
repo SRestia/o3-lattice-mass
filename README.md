@@ -1,52 +1,100 @@
 # Low-temperature asymptotics of the exponential mass in the square-lattice O(3) model
 
-[Manuscript (PDF)](paper/o3-lattice-mass.pdf) · [English main text](manuscript/main-en.md) · [Chinese main text and appendices](manuscript/) · [Verification record](verification/README.md)
+**Status:** complete proof with a verification record. Not peer reviewed. The proof depends on results from unrefereed OpenAI preprints (see below).
 
-Consider the classical nearest-neighbour Heisenberg model on the square lattice: spins in $S^2$, zero field, weight $\exp(\beta\sum_{\langle x,y\rangle}q_x\cdot q_y)$ with each bond counted once. Let $m(\beta)$ be the axial exponential mass of the spin two-point function in the periodic thermodynamic limit, in lattice units. The manuscript argues that
+Consider the nearest-neighbour classical Heisenberg model on the square lattice: spins $q_x\in S^2$, zero field, Gibbs weight $\exp(\beta\sum_{\langle x,y\rangle}q_x\cdot q_y)$ with each bond counted once. Let $\langle\cdot\rangle_\beta$ be the periodic thermodynamic limit state; the free-boundary limit in square boxes gives the same state. Write
+
+$$
+m(\beta)=-\lim_{r\to\infty}\frac1r\log\langle q_0\cdot q_{re_1}\rangle_\beta
+$$
+
+for the axial exponential mass of the spin two-point function, in lattice units. The paper proves (Theorem 1)
 
 $$
 \lim_{\beta\to\infty}\frac{m(\beta)}{(2\pi\beta)\,e^{-2\pi\beta}}=\frac{8}{e}\sqrt{32}\,e^{\pi/2}.
 $$
 
-The constant is the Hasenfratz–Maggiore–Niedermayer (1990) prediction $m/\Lambda_{\overline{\rm MS}}=8/e$, written in the lattice normalization of Caracciolo–Edwards–Pelissetto–Sokal ([hep-lat/9411009](https://arxiv.org/abs/hep-lat/9411009), Eqs. (1), (3)). Nothing in this repository is a physical discovery. What is new is a proof of the asymptotic for the lattice spin correlation, with relative error tending to zero.
+The constant is the Hasenfratz–Maggiore–Niedermayer prediction $m/\Lambda_{\overline{\rm MS}}=8/e$ ([Phys. Lett. B 245 (1990)](https://doi.org/10.1016/0370-2693(90)90685-Y)). It appears here in the lattice normalization recorded by Caracciolo, Edwards, Pelissetto and Sokal ([hep-lat/9411009](https://arxiv.org/abs/hep-lat/9411009), Eqs. (1), (3)), whose Monte Carlo study tested it up to correlation length $10^5$.
 
-**Dependencies.** The proof cites results from four OpenAI preprints, used in the versions listed in §7.2 of the paper. None of the four is peer reviewed.
+**Previously known:**
+- *O(4).* The corresponding exact asymptotic for the four-component model was proved in OpenAI's preprint [*Exact mass asymptotics for the two-dimensional O(4) lattice model*](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026) (5 October 2026).
+- *O(3).* The O(3) preprints of the same family give the continuum limit, the mass gap and an isolated particle pole, but no prefactor.
 
-| Preprint | What is used |
-| --- | --- |
-| [O3], 4 Oct 2026 | the periodic limit, the ordinary blocking trajectory and the square-torus checks |
-| [Pole], 4 Oct 2026 | Proposition 4.1 |
-| [Sharp], 23 Sep 2026 | the general-dimension formulas (6.18)–(6.19) |
-| [O4], 5 Oct 2026 | methods only |
+This paper proves the O(3) prefactor for the lattice spin correlation, with relative error tending to zero.
 
-Results cited from [O3], [Pole] and [Sharp] are not re-proved here. The three-component local comparison, the finite-ring spectral computation and the lattice stiffness calibration are proved in the appendices.
+[Zenodo (DOI 10.5281/zenodo.25465303)](https://doi.org/10.5281/zenodo.25465303) · [Paper (PDF)](paper/o3-lattice-mass.pdf) · [English main text (Markdown)](manuscript/main-en.md) · [Chinese sources and appendices](manuscript/) · [Verification record](verification/README.md)
 
-**State.** $\langle\cdot\rangle_\beta$ is the periodic thermodynamic limit state, equivalently the free-boundary limit in square boxes. The paper makes no claim of uniqueness among all DLR states.
+The main text is in English, and the PDF also includes its Chinese original. The eleven appendices are in Chinese.
 
-## Route
+## Dependence on the OpenAI preprints
 
-1. Match the four stiffnesses of the spherical field and a real lift between the lattice model and a polar heat loop. This step uses a local blocking comparison, proposition (II), and a shooting argument.
-2. Compare parity-projected partition functions at two time lengths. This relates $m(\beta)$ to $\log\tau_0-\log\tau_1$ of the heat loop up to $o(m)$.
-3. Compute that spectral gap from the paired spectrum of a three-colour contact operator, with particle number growing with the circumference. The result is $128\pi b\,e^{-2\pi b}(1+o(1))$.
-4. Fix the finite shift $b-\beta$ by a low-frequency test. Steps 3 and 4 together give the constant above.
+The proof uses the following results as inputs and does not re-prove them. Section 7.2 of the paper lists the exact versions.
 
-## Files
+| Preprint | Date | What is used |
+| --- | --- | --- |
+| [O3] [*The canonical massive continuum limit of the two-dimensional O(3) model*](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-canonical-massive-continuum-limit-of-the-two-dimensional-O3-model-October-4-2026) | 4 October 2026 | <ul><li>the periodic plane limit (Prop. 2.1)</li><li>the ordinary blocking trajectory (Thm 5.1, Prop. 12.1, 12.3)</li><li>the square-torus checks and terminal alignment (Prop. 7.1, Cor. 7.5, Lemmas 12.4, 13.2, 13.4, Prop. 13.3)</li></ul> |
+| [Pole] [*An Isolated Particle Pole for the Two-Dimensional O(3) Spin Field*](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/An-Isolated-Particle-Pole-for-the-Two-Dimensional-O3-Spin-Field-October-4-2026) | 4 October 2026 | the even-observable covariance bound (Prop. 4.1) |
+| [Sharp] [*Sharp mass bounds for the two-dimensional O(4) model*](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Sharp-mass-bounds-for-the-two-dimensional-O4-model-September-23-2026) | 23 September 2026 | the general-dimension finite-volume formulas (6.18)–(6.19), with tangent dimension 2 |
 
-| Path | Contents |
-| --- | --- |
-| `paper/o3-lattice-mass.pdf` | Typeset manuscript, 170 pages: English main text, Chinese original of the main text, eleven appendices in Chinese |
-| `paper/o3-lattice-mass.tex`, `paper/tex/` | LaTeX generated from the Markdown sources by `paper/build.py`; compile twice with XeLaTeX |
-| `manuscript/` | Markdown sources: `main-en.md`, `论文.md`, `附录*.md` |
-| `verification/` | Internal review and revision records |
+None of these preprints is peer reviewed. The methods of the O(4) exact-mass preprint (blocking with a real lift, heat-loop transfer, pairing contours, two-length trace comparison) are adapted to three components. The appendices prove that adaptation without using the O(4) theorems.
 
-## How it was made
+## What has and has not been checked
 
-This is AI-generated mathematical research.
+- **Review.** Claude (Anthropic, Opus 5.5) reviewed the manuscript in three rounds. Claude wrote no part of the manuscript.
+  - In the final round, a lead reviewer and ten independent sub-reviewers covered the main text and all eleven appendices. The lead reviewer checked each sub-report against the source as it came in.
+  - Verdict: *minor revision, then accept*. The review found no fatal error and no step that needs a new lemma, an added hypothesis or a weaker conclusion.
+  - The eight gaps listed in the second round were closed in the final manuscript.
+- **Statement.** The theorem was checked against the problem as stated in [hep-lat/9411009](https://arxiv.org/abs/hep-lat/9411009). It uses the same normalization (no factor 1/2, each bond once). It concerns the exponential mass of the original lattice spin, not a continuum mass, a second-moment correlation length or the gap of an auxiliary sector. The relative error tends to zero.
+- **Revision.** GPT incorporated the ten minor revisions, and Claude checked the revision.
+- **Citations.** The cited results of [O3], [Pole] and [Sharp] were compared with their sources, both statements and hypotheses. Their proofs were not re-checked.
+- **Prior art.** Three independent searches on the day of release (Claude, GPT-6.3 Astra and Gemini) looked for an earlier proof of the exact O(3) asymptotic. The Claude and Gemini searches found none. The GPT-6.3 Astra search had not returned when this version was released.
+- **Not done:** peer review; formal (Lean) verification. Some constant and counting estimates were checked only at the level of structure. The [verification record](verification/README.md) lists them.
 
-- **Writing.** OpenAI GPT models developed and wrote the argument.
-- **Review.** Anthropic Claude (Opus 5.5) reviewed the manuscript in three rounds, using separate sessions for each sub-review. The final round covered every appendix and concluded *minor revision, then accept*. The minor revisions are incorporated in this version.
-- **Prior-art check.** Before release, three independent web searches looked for prior work (Claude, GPT-6.3 Astra, Gemini).
+Until it has been independently refereed, please read this as a carefully checked preprint that depends on other unrefereed preprints, not as an established theorem. Corrections are welcome via GitHub issues.
 
-The internal checks are not external peer review or formal verification. Comments and corrections are welcome via issues.
+## Outline of the argument
 
-Author: Shuo Zhang ([ORCID 0009-0001-3612-7703](https://orcid.org/0009-0001-3612-7703)). Licence: CC BY 4.0.
+1. **Matching four stiffnesses (§§2, 4.1–4.2).** The spherical field and a real lift have four kinetic coefficients. A local blocking comparison with uniform contraction, Proposition (II), carries them along both the lattice model and a polar heat loop. A shooting argument then chooses the heat-loop parameters so that all four agree at the terminal scale.
+2. **Two seams, two time lengths (§4.3).** Parity-projected partition functions on rectangles of two time lengths cancel the area terms. This gives $m(\beta)=\log\tau_0-\log\tau_1+o(a)$, where $\tau_\ell$ is the largest eigenvalue of the heat loop in particle-number parity $\ell$.
+3. **Paired spectrum (§5).** The heat-loop transfer operator is of type exchange with a three-colour contact operator. Its pairing spectrum and heat trace are controlled for particle numbers growing with the circumference. This gives $\log\tau_0-\log\tau_1=128\pi b\,e^{-2\pi b}(1+o(1))$.
+4. **Finite shift (§6).** A low-frequency test fixes $\beta-b=\tfrac14-(1+\tfrac12\log2)/(2\pi)+o(1)$, which survives in the prefactor. Substituting it gives the constant above.
+
+## Difficulty in our project
+
+In our project this problem is rated **110/120, layer 6-medium**. The score rates the problem itself, the exact low-temperature mass of the lattice O(3) model predicted in 1990, as it stood before it was solved. By the rule below it is not lowered because OpenAI's recent O(3) and O(4) preprints supply inputs and methods.
+
+**How we score.** The score rates the difficulty of the problem itself, as it stood before it was solved; it is not lowered by later tools (including our own methods) or by how quickly we solved it. It is subjective, with an error of about ±10. One AI model proposes the score and a model from another vendor challenges and adjusts it. The scale runs from 1 to 120 in six layers of 20 points, each split into low, medium and high thirds, with Millennium Prize problems at 120. Effort grows roughly by an order of magnitude per layer. Calibration points: Elizalde's Conjecture 6.2 ≈ 52 and Chen–Lin's Problem 6.2 ≈ 58.
+
+| Layer | Score | Typical effort | Reference examples |
+| --- | --- | --- | --- |
+| 1 | 1–20 | Textbook exercises | — |
+| 2 | 21–40 | Hours to days for a strong competitor | Hard olympiad problems |
+| 3 (low / medium / high) | 41–47 / 48–53 / 54–60 | Weeks to months for a strong PhD student or an expert | Problems posed at the end of papers; problem-column and Kourovka-type problems |
+| 4 (low / medium / high) | 61–67 / 68–73 / 74–80 | Months to years for experts, or large computations | R(4,5) = 25; nonexistence of a projective plane of order 10 |
+| 5 (low / medium / high) | 81–87 / 88–93 / 94–100 | Open for decades; breakthroughs by top teams | Sensitivity conjecture; four colour theorem; bounded prime gaps |
+| 6 (low / medium / high) | 101–107 / 108–113 / 114–120 | Central problems open for 50–100+ years up to Millennium level | Mordell conjecture; Fermat's Last Theorem; Poincaré conjecture |
+
+## Contributors
+
+| | Contribution |
+|---|---|
+| **Shuo Zhang** (author, [ORCID 0009-0001-3612-7703](https://orcid.org/0009-0001-3612-7703)) | Selected the problem, designed the research process and its acceptance standards, and made the strategic decisions |
+| **GPT** (OpenAI) | Developed and wrote the argument, the appendices and the revisions |
+| **Claude** (Anthropic; Opus 5.5) | Three review rounds, including the final review of the main text and all appendices; the check of the revision; the pre-release prior-art search; the release |
+| **GPT-6.3 Astra** (OpenAI) | Independent pre-release prior-art search |
+| **Gemini** (Google) | Independent pre-release prior-art search |
+
+## How to cite
+
+Shuo Zhang, *Low-temperature asymptotics of the exponential mass in the square-lattice O(3) model*, preprint, version 1.0, Zenodo, 2026. [doi:10.5281/zenodo.25465303](https://doi.org/10.5281/zenodo.25465303) (all versions: [doi:10.5281/zenodo.25465302](https://doi.org/10.5281/zenodo.25465302)).
+
+## Building the PDF
+
+The Markdown sources in `manuscript/` are converted to LaTeX by `paper/build.py`. Compile the result twice with XeLaTeX. The xeCJK package and a CJK font such as SimSun are required.
+
+    cd paper
+    python build.py
+    xelatex o3-lattice-mass.tex
+    xelatex o3-lattice-mass.tex
+
+There are no numerical checks in this repository. Every step of the proof is analytic.
