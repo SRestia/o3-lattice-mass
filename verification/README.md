@@ -52,8 +52,8 @@ The paper uses the periodic thermodynamic limit state, equivalently the free-bou
 
 On 21 December 2026, three independent searches looked for an earlier proof or claim of the exact asymptotic (Claude, GPT-6.3 Astra, Gemini). Each covered arXiv, the `openai/math` repository and its commit history, AI-mathematics preprint platforms, GitHub, blogs and MathOverflow.
 
-- **Claude and Gemini:** both returned *no prior art found*.
-- **GPT-6.3 Astra:** had not returned when version 1.0 was released. Its result will be added here.
+- **All three:** *no prior art found* for a rigorous proof, or a public claim of one. Claude and Gemini reported before the release of version 1.0, GPT-6.3 Astra shortly after.
+- **The formula itself:** Astra points out that it has been public since 1994. It is the CEPS form of the HMN prediction, which this repository credits throughout.
 
 The nearest items were all different statements:
 - OpenAI's exact asymptotic for O(4);

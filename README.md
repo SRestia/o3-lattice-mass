@@ -47,7 +47,7 @@ None of these preprints is peer reviewed. The methods of the O(4) exact-mass pre
 - **Statement.** The theorem was checked against the problem as stated in [hep-lat/9411009](https://arxiv.org/abs/hep-lat/9411009). It uses the same normalization (no factor 1/2, each bond once). It concerns the exponential mass of the original lattice spin, not a continuum mass, a second-moment correlation length or the gap of an auxiliary sector. The relative error tends to zero.
 - **Revision.** GPT incorporated the ten minor revisions, and Claude checked the revision.
 - **Citations.** The cited results of [O3], [Pole] and [Sharp] were compared with their sources, both statements and hypotheses. Their proofs were not re-checked.
-- **Prior art.** Three independent searches on the day of release (Claude, GPT-6.3 Astra and Gemini) looked for an earlier proof of the exact O(3) asymptotic. The Claude and Gemini searches found none. The GPT-6.3 Astra search had not returned when this version was released.
+- **Prior art.** Three independent searches on the day of release (Claude, GPT-6.3 Astra and Gemini) looked for an earlier proof of the exact O(3) asymptotic. None of the three found one. The formula itself has been public since 1994, as the physical prediction credited above.
 - **Not done:** peer review; formal (Lean) verification. Some constant and counting estimates were checked only at the level of structure. The [verification record](verification/README.md) lists them.
 
 Until it has been independently refereed, please read this as a carefully checked preprint that depends on other unrefereed preprints, not as an established theorem. Corrections are welcome via GitHub issues.
