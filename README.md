@@ -38,10 +38,14 @@ The proof uses the following results as inputs and does not re-prove them. Secti
 
 None of these preprints is peer reviewed. The methods of the O(4) exact-mass preprint (blocking with a real lift, heat-loop transfer, pairing contours, two-length trace comparison) are adapted to three components. The appendices prove that adaptation without using the O(4) theorems.
 
+## How it was made
+
+GPT (OpenAI) found the route and wrote the whole proof, then rewrote it into the present paper and made the final revisions. Claude (Anthropic) reviewed each version independently and wrote no part of the manuscript. The work took place on 20–21 December 2026.
+
 ## What has and has not been checked
 
 - **Review.** Claude (Anthropic, Opus 5.5) reviewed the manuscript in three rounds. Claude wrote no part of the manuscript.
-  - In the final round, a lead reviewer and ten independent sub-reviewers covered the main text and all eleven appendices. The lead reviewer checked each sub-report against the source as it came in.
+  - The final round covered the main text and all eleven appendices.
   - Verdict: *minor revision, then accept*. The review found no fatal error and no step that needs a new lemma, an added hypothesis or a weaker conclusion.
   - The eight gaps listed in the second round were closed in the final manuscript.
 - **Statement.** The theorem was checked against the problem as stated in [hep-lat/9411009](https://arxiv.org/abs/hep-lat/9411009). It uses the same normalization (no factor 1/2, each bond once). It concerns the exponential mass of the original lattice spin, not a continuum mass, a second-moment correlation length or the gap of an auxiliary sector. The relative error tends to zero.
@@ -79,10 +83,10 @@ In our project this problem is rated **110/120, layer 6-medium**. The score rate
 | | Contribution |
 |---|---|
 | **Shuo Zhang** (author, [ORCID 0009-0001-3612-7703](https://orcid.org/0009-0001-3612-7703)) | Selected the problem, designed the research process and its acceptance standards, and made the strategic decisions |
-| **GPT** (OpenAI) | Developed and wrote the argument, the appendices and the revisions |
-| **Claude** (Anthropic; Opus 5.5) | Three review rounds, including the final review of the main text and all appendices; the check of the revision; the pre-release prior-art search; the release |
+| **GPT** (OpenAI; GPT-6.3 Astra) | Found the route and wrote the proof, the paper, the revisions and the English translation |
+| **Claude** (Anthropic; Opus 5.5) | Independent review of each version, including the final review; prior-art search; release |
 | **GPT-6.3 Astra** (OpenAI) | Independent pre-release prior-art search |
-| **Gemini** (Google) | Independent pre-release prior-art search |
+| **Gemini** (Google) | Problem screening; independent pre-release prior-art search |
 
 ## How to cite
 
