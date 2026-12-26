@@ -1,181 +1,181 @@
-\partstart{P}{Appendix P (Chinese)}{附录 P　极性热环、三色接触算子与变号积分方程}
-本附录给出配对谱计算的两个输入。第一部分将时间方向的奇偶分配函数写成正迹类算子幂的迹，确定其各粒子数扇区的最大本征线可由自旋一玻色接触算子的简单基态给出。第二部分解配对中心的标量问题，确定其有效奇偶代价 $m_*\sim128\pi b e^{-2\pi b}$。两者之间的有限周长推导见附录 S。以下 $n$ 表示粒子数，$h$ 表示离散行数，第二部分的 $B$ 表示根区间的半长。\par
-构造和半线匹配借鉴文献 [O4] §§4.2、5。以下直接计算 $S^2$ 的转移算子、接触条件及变号核的压缩逆与端点常数，所需结论不依赖预设的复根排列。\par
-\section*{\color{ink}P.1　热环与接触算子}
-\subsection*{\color{ink}P.1.1 Hilbert 空间、展开与范数}
-给定空间周长 $W>0$、逸度参数 $b>0$。取\par
+\partstart{P}{Appendix P}{Appendix P. The polar heat loop, the three-color contact operator and an integral equation with a sign-changing kernel}
+This appendix gives two inputs for the computation of the paired spectrum. The first part writes the parity partition functions in the time direction as traces of powers of positive trace-class operators, and shows that the line of the largest eigenvalue in each particle-number sector can be given by a simple ground state of a spin-one Bose contact operator. The second part solves the scalar problem for the pair centers and determines its effective parity cost $m_*\sim128\pi b e^{-2\pi b}$. For the finite-circumference derivation between the two see Appendix S. Below $n$ denotes the particle number and $h$ the number of discrete rows, and in the second part $B$ denotes the half-length of the root interval.\par
+The construction and the half-line matching draw on [O4] §§4.2 and 5. Below we compute directly the transfer operator on $S^2$, the contact condition, the inverse of the compression of the sign-changing kernel and the endpoint constants. The conclusions needed do not rely on any presupposed arrangement of complex roots.\par
+\section*{\color{ink}P.1 The heat loop and the contact operator}
+\subsection*{\color{ink}P.1.1 Hilbert space, expansion and norm}
+Let the spatial circumference $W>0$ and the fugacity parameter $b>0$ be given. Take\par
 \begin{equation*}\displayfit{.994}{%
 {\cal M}=(\mathbb R/(2\pi\mathbb Z)\times S^2)/((v,\sigma)\sim(v+\pi,-\sigma)),
 \quad E=-\tfrac12(\partial_v^2+\Delta_{S^2}),\quad G=e^{iv}\sigma .
 }\end{equation*}
-体积取概率归一化。在热半群中把较大空间坐标的乘子放在左边，定义未归一化热环积分\par
+The volume is normalized to a probability. In the heat semigroup the multiplier with the larger spatial coordinate is placed on the left, and the unnormalized heat-loop integral is defined by\par
 \begin{equation*}\displayfit{.994}{%
 {\cal I}_W\!\left[\prod_{\nu=1}^r u_\nu(x_\nu)\right]
 =\operatorname{Tr}\!\left[e^{-(W-x_r)E}M_{u_r}
 e^{-(x_r-x_{r-1})E}\dotsm M_{u_1}e^{-x_1 E}\right],
 \quad 0\le x_1\le\cdots\le x_r\le W .
 }\end{equation*}
-$M$ 表示乘法。等价地在相邻点间用正热核接成环，其总质量为 $Z_{\rm row}=\operatorname{Tr}(e^{-WE})<\infty$。由右式或连续 Brownian 桥可取行路径积分。改用相对球面概率乘 $dz$ 的热密度时，每个分割点新测度的常数与该点作为前段终点时的密度常数相消，故此处的迹与热条分割完全一致。\par
-$n$ 个位置标号在 $(\mathbb R/W\mathbb Z)^n$，颜色在 $(\mathbb C^3)^{\otimes n}$。Hilbert 空间取位置、颜色同时置换的不变部分，测度为 $d^n X/n!$，即有序室的 Lebesgue 测度。令\par
+$M$ denotes multiplication. Equivalently, positive heat kernels between adjacent points are joined into a loop, whose total mass is $Z_{\rm row}=\operatorname{Tr}(e^{-WE})<\infty$. The row path integral can be obtained from the right-hand side or from continuous Brownian bridges. If one uses instead the heat density relative to the spherical probability times $dz$, the constant from the new measure at each division point cancels the constant in the density of the segment that ends at that point. Hence the trace here agrees exactly with the division into heat strips.\par
+The $n$ position labels lie in $(\mathbb R/W\mathbb Z)^n$ and the colors in $(\mathbb C^3)^{\otimes n}$. The Hilbert space is the part invariant under simultaneous permutations of positions and colors, with measure $d^n X/n!$, that is, Lebesgue measure on the ordered chamber. Let\par
 \begin{equation*}\displayfit{.994}{%
 T_n(Y,B;X,A)=b^{2n}{\cal I}_W\!\left[\prod_{\nu=1}^n
 G_{B_\nu}(Y_\nu)\overline{G_{A_\nu}(X_\nu)}\right].
 }\end{equation*}
-$T_0=Z_{\rm row}$。作为正秩一算子的积分，$T_n\ge0$，迹为 $Z_{\rm row}(b^2 W)^n/n!$，因为每个位置 $\sum_a |G_a|^2=1$。因此全直和是迹类。任一奇偶子列均有正范数的最大点。\par
-对 $h$ 行环，每条边放\par
-$\exp(b^2\int_0^W G_j(x)\cdot\overline{G_{j+1}(x)}\,dx)$。\par
-展开后绝对值积分和至多 $e^{h b^2 W} Z_{\rm row}^h$。每行平移相位，只有前后边粒子数相等才有贡献。每边排序后恰好抵消一个 $n!$，故配分函数为 $\sum_{n\ge0}\operatorname{Tr}T_n^h$。若一条时间缝取 $G\mapsto-G$，各项多出 $(-1)^n$。由两配分函数取半和、半差可分别提取偶、奇直和的正算子迹。这里的 $h$ 指离散时间，和 $n$ 个粒子无关。\par
-\subsection*{\color{ink}P.1.2 两个算子共用的正锥}
-实 Cartesian 基上设\par
+$T_0=Z_{\rm row}$. As an integral of positive rank-one operators, $T_n\ge0$. Its trace is $Z_{\rm row}(b^2 W)^n/n!$, since $\sum_a |G_a|^2=1$ at each position. Hence the full direct sum is trace class. Every parity subsequence has a maximizer with positive norm.\par
+For a loop of $h$ rows, put on each edge\par
+$\exp(b^2\int_0^W G_j(x)\cdot\overline{G_{j+1}(x)}\,dx)$.\par
+After expansion the sum of the integrals of absolute values is at most $e^{h b^2 W} Z_{\rm row}^h$. Translating the phase on each row shows that a term contributes only if the particle numbers of the preceding and following edges are equal. Sorting on each edge cancels exactly one $n!$, so the partition function is $\sum_{n\ge0}\operatorname{Tr}T_n^h$. If $G\mapsto-G$ is applied at one time seam, each term gains $(-1)^n$. Taking the half-sum and half-difference of the two partition functions extracts the traces of the positive operators on the even and odd direct sums, respectively. Here $h$ is the discrete time and is unrelated to the $n$ particles.\par
+\subsection*{\color{ink}P.1.2 A positive cone common to the two operators}
+In the real Cartesian basis put\par
 \begin{equation*}\displayfit{.994}{%
 s=3^{-1/2}\sum_a e_a\otimes e_a,\qquad K_0=3|s\rangle\langle s|,\qquad
 H_c=-\sum_{\nu=1}^n\partial_\nu^2+
 2c\sum_{\nu<\mu}\delta(X_\nu-X_\mu)(2I-K_0)_{\nu\mu},\quad c>0 .
 }\end{equation*}
-每个接触迹的测度按 $\int dX_\nu dX_\mu\,\delta(X_\nu-X_\mu)$ 解释。型域为对称 $H^1$。沿差坐标的一维迹界给出任意相对小的型界，因而型闭、下有界，紧嵌入给出紧预解式。$n=0$ 取 $H_c=0$。\par
-以 $e_\pm=(e_1\pm i e_2)/\sqrt 2, e_0=e_3$ 为正交归一基。列向量分量 $G_\pm=e^{iv}(\sigma_1\mp i\sigma_2)/\sqrt2$。互换正负记号不影响以下结论。$s=(|+-\rangle+|-+\rangle+|00\rangle)/\sqrt3$。每个总磁量 $m=\#(+)-\#(-)$ 扇区的锥就是各颜色分量几乎处处实非负。\par
-\textbf{热环严格正。} 令 $z=\sigma_3$，方位为 $\theta$。对 $v,\theta$ 作傅里叶分解，标签 $q,k\in\mathbb Z$。把 $z\leftrightarrow-z$ 按奇偶 $r=0,1$ 分为正半区，商条件为 $q+k+r\equiv0\bmod 2$。各区间上的热半群生成元为\par
+The measure for each contact trace is interpreted as $\int dX_\nu dX_\mu\,\delta(X_\nu-X_\mu)$. The form domain is the symmetric $H^1$. The one-dimensional trace bound along the difference coordinate gives a form bound with arbitrarily small relative constant, so the form is closed and bounded below, and the compact embedding gives a compact resolvent. For $n=0$ take $H_c=0$.\par
+Take $e_\pm=(e_1\pm i e_2)/\sqrt 2, e_0=e_3$ as an orthonormal basis. The column vector components are $G_\pm=e^{iv}(\sigma_1\mp i\sigma_2)/\sqrt2$. Interchanging the plus and minus labels does not affect the conclusions below. $s=(|+-\rangle+|-+\rangle+|00\rangle)/\sqrt3$. The cone in the sector of each total magnetization $m=\#(+)-\#(-)$ consists of the vectors all of whose color components are real and nonnegative almost everywhere.\par
+\textbf{Strict positivity of the heat loop.} Let $z=\sigma_3$ and let $\theta$ be the azimuth. Decompose in Fourier modes in $v,\theta$, with labels $q,k\in\mathbb Z$. Split by the parity $r=0,1$ under $z\leftrightarrow-z$ and reduce to the positive half-interval. The quotient condition is $q+k+r\equiv0\bmod 2$. The generator of the heat semigroup on each interval is\par
 \begin{equation*}\displayfit{.994}{%
 \tfrac12\{\partial_z(1-z^2)\partial_z-k^2/(1-z^2)-q^2\}
 }\end{equation*}
-（此处 $\partial_z(1-z^2)\partial_z$ 表示散度型算子）。0 处偶部取 Neumann，奇部取 Dirichlet，1 处取球面形式延拓。各缩减型取绝对值不增，故热核非负。对任意两个内部点，在含这两点的内紧区间杀死边界的热核是严格正的下界，可由型域限制和正部比较或扩散杀死得到。每次插入按照固定步长移 $q,k$，0 色还切换 $r$，径向因子为 $z$ 或 $\sqrt{(1-z^2)/2}$，都严格正。输入与输出颜色串的总磁量相同，故总 $q,k$ 位移为零，而 0 色数的奇偶由 $n,m$ 确定。于是从任一合法标签出发都能闭合，每项非负，取初始 $q=k=r=0$ 的项已严格正。这个表述用不同插入点即可，碰撞集为零测。热迹展开的收敛也可由下节的热谱壳估计保证。\par
-\textbf{接触基态严格正且简单。} 在全标号环面先写出同一个型，再限制到对称部分。全型与对称投影可交换，因此一个对称本征向量的弱等式可对任意标号测试函数使用，包含仅在单个颜色串非零的测试函数。这避免了把 $|+-\rangle$ 与 $|-+\rangle$ 重复当作独立物种的计数问题。各非对角接触矩阵元非正，故分量取模不增型值，给定磁量的基态可取非负实向量 $u$。\par
-令 $A_\alpha$ 是一个颜色串 $\alpha$ 的标量对角算子，保留系数 $2c(2-\mathbf 1_{\alpha_\nu+\alpha_\mu=0})$ 的接触项，颜色按 $+1,0,-1$ 计。基态能量为 $E_0$，取 $a>0$ 使 $a+E_0>0$，则\par
+(here $\partial_z(1-z^2)\partial_z$ denotes the operator in divergence form). At 0 the even part has the Neumann condition and the odd part the Dirichlet condition, and at 1 we take the extension given by the spherical form. Each reduced form does not increase under taking absolute values, so the heat kernels are nonnegative. For any two interior points, the heat kernel killed at the boundary of a compact interior interval containing both points is a strictly positive lower bound. This can be obtained from restriction of the form domain and comparison of positive parts, or from killing the diffusion. Each insertion shifts $q,k$ by fixed steps, and color 0 also switches $r$. The radial factor is $z$ or $\sqrt{(1-z^2)/2}$, and both are strictly positive. The input and output color strings have the same total magnetization, so the total displacement of $q,k$ is zero, and the parity of the number of colors 0 is determined by $n,m$. Hence starting from any admissible label the loop closes, every term is nonnegative, and the term with initial $q=k=r=0$ is already strictly positive. For this statement it suffices to take distinct insertion points, since the collision set has measure zero. The convergence of the heat-trace expansion is also ensured by the heat spectral shell estimate of the next subsection.\par
+\textbf{Strict positivity and simplicity of the contact ground state.} First write the same form on the torus of all labels, and then restrict to the symmetric part. The full form commutes with the symmetric projection, so the weak equation for a symmetric eigenvector may be used against test functions with arbitrary labels, including test functions that are nonzero only on a single color string. This avoids the counting problem of treating $|+-\rangle$ and $|-+\rangle$ redundantly as independent species. All off-diagonal contact matrix elements are nonpositive, so taking the modulus of the components does not increase the form value, and the ground state of given magnetization may be taken to be a nonnegative real vector $u$.\par
+Let $A_\alpha$ be the scalar diagonal operator for a color string $\alpha$, retaining the contact terms with coefficients $2c(2-\mathbf 1_{\alpha_\nu+\alpha_\mu=0})$, where the colors are counted as $+1,0,-1$. Let the ground-state energy be $E_0$ and take $a>0$ with $a+E_0>0$. Then\par
 \begin{equation*}\displayfit{.994}{%
 (A_\alpha+a)u_\alpha=(a+E_0)u_\alpha+
 2c\sum_{\nu<\mu}\ \sum_{\alpha'\ne\alpha}
 (K_{0,\nu\mu})_{\alpha\alpha'}\,\delta(X_\nu-X_\mu)u_{\alpha'} .
 }\end{equation*}
-右边是非负体源与迹源。标量预解式保持这种锥，测试解的负部即证。对非零非负体源 $g$，还具有 $(A_\alpha+a)^{-1}g\ge C_{n,c,W,a}\int g>0$ 的体及迹下界。证明如下。\par
-将各差坐标的周期 delta 换成质量 1 的非负磨光，在时长 $s\in[1,2]$ 的自由 Brownian 桥上积分。完整自由核的分母有正常数下界。在 $0<t\le s/2$ 另一段核有常数上界，而差坐标密度至多 $C(1+t^{-1/2})$。另一半反向相同。磨光后势能时间积分的桥期望一致有界，Jensen 不等式给出热核的统一严格正下界。在 $[1,2]$ 上积分 $e^{-as}$ 即得所需预解式下界。平移距离 $\epsilon$ 的迹满足\par
-$\|\gamma_\epsilon v-\gamma_0 v\|_2\le C\sqrt{|\epsilon|}\|v\|_{H^1}$，由沿法向积分和 Cauchy 不等式得到。磨光型因而以 $O(\sqrt\epsilon)$ 在 $H^1\to H^{-1}$ 收敛。统一强制性及预解式差公式给出解在 $H^1$ 中收敛，也给出各迹的 $L^2$ 收敛。体和迹的非负下界因此都保留。\par
-若一个分量非零，它对所有接触迹有严格正下界。上式再迫使所有经 $(+,-)\leftrightarrow(0,0)$ 可达的分量非零。固定 $n,m$，负色数在 $[\max(0,-m),\lfloor(n-m)/2\rfloor]$ 的连续整数间取值，边正好连接相邻计数，位置置换补齐同计数颜色串。故所有分量严格正。若实基态有异号部分，取模也是基态，正负部分便是支撑不交的非零非负基态，与严格正矛盾。第二个实正交基态不可能存在。算子为实，故复基态空间也是一维。\par
-\subsection*{\color{ink}P.1.3 型交换、旋转和缝}
-球谐分解有 $q\in\mathbb Z,\ j\ge0,\ q\equiv j\bmod2$ 及 $E_{qj}=(q^2+j(j+1))/2$。取\par
+The right-hand side consists of nonnegative volume sources and trace sources. The scalar resolvent preserves this cone, as one proves by testing with the negative part of the solution. For a nonzero nonnegative volume source $g$ we also have the volume and trace lower bounds $(A_\alpha+a)^{-1}g\ge C_{n,c,W,a}\int g>0$. The proof is as follows.\par
+Replace the periodic delta in each difference coordinate by a nonnegative mollifier of mass 1, and integrate over free Brownian bridges of duration $s\in[1,2]$. The denominator given by the full free kernel has a positive constant lower bound. For $0<t\le s/2$ the kernel of the other segment has a constant upper bound, while the density of the difference coordinate is at most $C(1+t^{-1/2})$. The other half is the same in reverse. After mollification the bridge expectation of the time integral of the potential is uniformly bounded, and Jensen's inequality gives a uniform strictly positive lower bound for the heat kernel. Integrating $e^{-as}$ over $[1,2]$ gives the required lower bound for the resolvent. The traces at translation distance $\epsilon$ satisfy\par
+$\|\gamma_\epsilon v-\gamma_0 v\|_2\le C\sqrt{|\epsilon|}\|v\|_{H^1}$, by integration along the normal direction and Cauchy's inequality. The mollified forms therefore converge in $H^1\to H^{-1}$ at rate $O(\sqrt\epsilon)$. Uniform coercivity and the formula for differences of resolvents give convergence of the solutions in $H^1$, and also the $L^2$ convergence of all traces. The nonnegative lower bounds for the volume values and the traces are therefore both preserved.\par
+If one component is nonzero, it has a strictly positive lower bound on all contact traces. The displayed equation then forces every component reachable through $(+,-)\leftrightarrow(0,0)$ to be nonzero. For fixed $n,m$ the number of minus colors ranges over the consecutive integers in $[\max(0,-m),\lfloor(n-m)/2\rfloor]$. The edges connect exactly the adjacent counts, and permutations of the positions fill in the color strings with the same count. Hence all components are strictly positive. If a real ground state had parts of opposite sign, its modulus would also be a ground state, and the positive and negative parts would be nonzero nonnegative ground states with disjoint supports, contradicting strict positivity. A second, orthogonal real ground state cannot exist. The operator is real, so the complex ground-state space is also one-dimensional.\par
+\subsection*{\color{ink}P.1.3 Commutation of the forms, rotations and the seam}
+The spherical harmonic decomposition has $q\in\mathbb Z,\ j\ge0,\ q\equiv j\bmod2$ and $E_{qj}=(q^2+j(j+1))/2$. Take\par
 \begin{equation*}\displayfit{.994}{%
 x=(q+j+1/2)/2,\quad y=(q-j-1/2)/2,\quad
 E=x^2+y^2-\tfrac18,\quad J=P(x)+P(y),\quad P(z)=(4z^3-z)/3.
 }\end{equation*}
-球面坐标乘以 $j$ 次调和多项式只能得到 $j\pm1$ 次球谐，这是调和分解或取迹的一次计算。因此 $G_a$ 使 $x,y$ 之一加 1，另一不变。$P(z+1)-P(z)=(2z+1)^2$ 给出\par
+Multiplying a harmonic polynomial of degree $j$ by a spherical coordinate gives only spherical harmonics of degree $j\pm1$. This is a single computation, by the harmonic decomposition or by taking traces. Hence $G_a$ increases one of $x,y$ by 1 and leaves the other unchanged. $P(z+1)-P(z)=(2z+1)^2$ gives\par
 \begin{equation*}\displayfit{.994}{%
 [E,[E,G_a]]=[J,G_a],\qquad
 [E,[E,\overline G_a]]=-[J,\overline G_a].
 }\end{equation*}
-先说明以下对易子计算和循环换位的收敛性。实轴上每个插入使 $q$ 变动一，$j$ 变动一，起始给定 $(q,j)$ 后，按磁量逐步枚举，路径数至多 $C_n(1+j)^{2n+1}$，每个乘法矩阵元模至多一。令 $R=\max(1,|q|,j)$。途中各能量满足 $|E_{q'j'}-E_{qj}|\le C_nR$。有序室的全部热间隔和为 $W$，故在给定复紧邻域内，含下文扭角 $|\zeta|\le D$、$a$ 次单侧空间导数及 $d$ 次扭角导数后，壳 $R$ 的绝对和至多\par
+We first explain the convergence in the commutator computation and the cyclic permutation below. On the real axis each insertion changes $q$ by one and $j$ by one. Given the starting $(q,j)$ and enumerating step by step by magnetization, the number of paths is at most $C_n(1+j)^{2n+1}$, and each matrix element of the multiplication has modulus at most one. Let $R=\max(1,|q|,j)$. The energies along the way satisfy $|E_{q'j'}-E_{qj}|\le C_nR$. In the ordered chamber all heat intervals add up to $W$. Hence in a given compact complex neighborhood, including the twist $|\zeta|\le D$ below, $a$ one-sided spatial derivatives and $d$ twist derivatives, the absolute sum of the shell $R$ is at most\par
 \begin{equation*}\displayfit{.994}{%
 C R^{2n+2+2a+d}\exp(-W R^2/2+C'R).
 }\end{equation*}
-固定 $n$，对 $W$ 在正紧区间一致。插入有限个 $J$ 或能量还只增加固定多项式，故循环换位可逐条闭合标签路完成再求和。上节径向热核也可先按 $j\ge|k|,\ j-|k|\equiv r\bmod2$ 的球谐分解，径向乘子仍只连 $j\pm1$，同样适用此尾界。\par
-对一个插入点求导插入 $[E,M_u]$。于所有点分离时，对输出和输入分别求二阶导数并相减，所得是热迹中全部 $J$ 对易子之和，由循环性为零。对输出点 $x$ 从左到右越过输出点 $y$，一阶导数跳跃为\par
+For fixed $n$ this is uniform for $W$ in positive compact intervals. Inserting finitely many further factors of $J$ or of the energy adds only a fixed polynomial. Hence the cyclic permutation may be carried out for each closed label path separately and the sum taken afterwards. The radial heat kernels of the preceding subsection may also first be decomposed in the spherical harmonics with $j\ge|k|,\ j-|k|\equiv r\bmod2$. The radial multipliers still connect only $j\pm1$, so the same tail bound applies.\par
+Differentiating at an insertion point inserts $[E,M_u]$. When all points are separated, take the second derivatives in the outputs and in the inputs and subtract. The result is the sum of all the commutators with $J$ in the heat trace, which is zero by cyclicity. When an output point $x$ passes an output point $y$ from left to right, the jump of the first derivative is\par
 \begin{equation*}\displayfit{.994}{%
 [[E,G_a],G_b]=-\nabla G_a\cdot\nabla G_b
 =2G_aG_b-\delta_{ab}\sum_d G_d^2 .
 }\end{equation*}
-两点各给同一跳跃，故负 Laplacian 的奇异项为 $-2\delta(2I-K_0)$，恰由 $H_1$ 的接触项抵消。输入取共轭，混合碰撞由 $[[E,G_a],\overline G_b]=[[E,\overline G_b],G_a]$ 在输入输出相减时抵消。接触系数由此固定为 $c=1$。\par
-上述热谱壳估计给各有序室直到闭边界的单侧导数界，乘法算子互相交换给出公共连续迹。分片求分布一阶导数，内界面的函数跳跃为零，故核在全标号环面属于 $H^1$。再求一次时，分室分部积分只产生各个面上的一阶跳跃。多重碰撞的余维至少二，面测度为零。例如从每室剔除到这些交集距离 $\le\varepsilon$ 的管，新增面的面积 $O_{n,W}(\varepsilon)$，函数及室内一阶导数有界，故极限无额外项。每个面按差变量的 $\delta$ 计，已含两坐标各一次的贡献。于是 $T_n:L^2\to H^1$ 有界，对称光滑测试函数上的分布等式由稠密性给出\par
+Each of the two points gives the same jump, so the singular term of the negative Laplacian is $-2\delta(2I-K_0)$, which is exactly canceled by the contact term of $H_1$. For the inputs take complex conjugates. Mixed collisions cancel in the subtraction of input from output because $[[E,G_a],\overline G_b]=[[E,\overline G_b],G_a]$. The contact coefficient is thereby fixed as $c=1$.\par
+The heat spectral shell estimate above bounds the one-sided derivatives of every ordered chamber up to the closed boundary, and the mutual commutation of the multiplication operators gives common continuous traces. Computing the first distributional derivatives piecewise, the jump of the function across interior interfaces is zero, so the kernel belongs to $H^1$ on the torus of all labels. In the second differentiation, integration by parts in each chamber produces only the first-derivative jumps on the individual faces. Multiple collisions have codimension at least two and face measure zero. For example, remove from each chamber the tube at distance $\le\varepsilon$ from these intersections. The area of the added faces is $O_{n,W}(\varepsilon)$, and the function and its first derivatives inside the chamber are bounded, so the limit has no additional term. Each face is counted with the $\delta$ in the difference variable, which already contains one contribution from each of the two coordinates. Hence $T_n:L^2\to H^1$ is bounded, and by density the distributional identity on symmetric smooth test functions gives\par
 \begin{equation*}\displayfit{.994}{%
 h_1(T_n u,v)=h_1(u,T_n v)\quad(u,v\in H^1),
 }\end{equation*}
-其中 $h_1$ 为 $H_1$ 的闭型。自伴性给 $T_n D(H_1)\subset D(H_1)$ 且 $H_1 T_n u=T_n H_1 u$，从而预解式对易。\par
-在固定磁量内，简单基态现在是 $T_n$ 的本征向量。紧、非负、非零的 $T_n$ 在该扇区的最高本征向量可取非负，因为其核非负。它与严格正的基态重叠，故两本征值相等。每个 SO(3) 不可约成分有整数自旋并含磁量 0，最高本征空间对旋转不变，所以磁量 0 取得全空间范数。对 $n=2M+\ell,\ \ell=0,1$，常位置函数乘 $s^{\otimes M}\otimes e_0^{\otimes\ell}$ 的完全对称化是非零非负的纯自旋 $\ell$ 向量，必与磁量 0 的基态重叠。该基态因简单性是总自旋平方本征向量，故自旋为 $\ell$。当 $\ell=1$ 时升算子把它送到磁量 1 且不消灭它，任何更低磁量 1 态都能从其某个不可约分量降到磁量 0，矛盾。于是磁量 $\ell$ 的基态取得 $\|T_n\|$。其中的简单性指给定磁量扇区，不要求自旋一的整个多重态一维。\par
-最后在热迹最左端插入 $R_\zeta f(v,\sigma)=f(v+\zeta,\sigma)$。$R_\zeta G_a=e^{i\zeta}G_aR_\zeta$，故输出绕正向一周乘 $e^{i\zeta}$，输入为共轭逆协变，缝荷因子为 $e^{i\zeta q}$。确切地，若 $P$ 为未合缝的热乘积，$h_\zeta(v,\sigma)=(v+\zeta,\sigma)$，则 $\operatorname{Tr}(R_\zeta P)=\int P(h_\zeta u,u)\,du$。实 $\zeta$ 下为起点 $u$ 到终点 $h_\zeta u$ 的正桥权，Gram 证明仍适用。对易子证明中 $E,J$ 与 $R_\zeta$ 交换，分部积分边界按同一扭角抵消，故型交换也成立。只用共同相位时，以 $U_\zeta=\exp(i\zeta\sum X_\nu/W)$ 回到周期规，\par
+where $h_1$ is the closed form of $H_1$. Self-adjointness gives $T_n D(H_1)\subset D(H_1)$ and $H_1 T_n u=T_n H_1 u$, and hence commutation with the resolvent.\par
+At fixed magnetization the simple ground state is now an eigenvector of $T_n$. The compact, nonnegative, nonzero $T_n$ has in this sector a top eigenvector that may be taken nonnegative, because its kernel is nonnegative. It overlaps with the strictly positive ground state, so the two eigenvalues are equal. Every irreducible SO(3) component has integer spin and contains magnetization 0, and the top eigenspace is invariant under rotations, so the norm on the whole space is attained at magnetization 0. For $n=2M+\ell,\ \ell=0,1$, the full symmetrization of a function constant in position times $s^{\otimes M}\otimes e_0^{\otimes\ell}$ is a nonzero nonnegative vector of pure spin $\ell$, which necessarily overlaps with the ground state at magnetization 0. By simplicity this ground state is an eigenvector of the square of the total spin, so its spin is $\ell$. When $\ell=1$ the raising operator sends it to magnetization 1 and does not annihilate it. Any lower state of magnetization 1 could be lowered to magnetization 0 from one of its irreducible components, a contradiction. Hence the ground state at magnetization $\ell$ attains $\|T_n\|$. The simplicity here refers to the sector of given magnetization, and does not require the whole multiplet of spin one to be one-dimensional.\par
+Finally, insert $R_\zeta f(v,\sigma)=f(v+\zeta,\sigma)$ at the far left of the heat trace. $R_\zeta G_a=e^{i\zeta}G_aR_\zeta$, so taking an output once around in the positive direction multiplies by $e^{i\zeta}$, the inputs have the conjugate, inverse covariance, and the seam charge factor is $e^{i\zeta q}$. Precisely, if $P$ is the heat product before the seam is closed and $h_\zeta(v,\sigma)=(v+\zeta,\sigma)$, then $\operatorname{Tr}(R_\zeta P)=\int P(h_\zeta u,u)\,du$. For real $\zeta$ this is a positive bridge weight from the starting point $u$ to the end point $h_\zeta u$, and the Gram argument still applies. In the commutator argument $E,J$ commute with $R_\zeta$, and the boundary terms of the integration by parts cancel under the same twist, so the commutation of forms also holds. When only a common phase is used, return to the periodic gauge by $U_\zeta=\exp(i\zeta\sum X_\nu/W)$,\par
 \begin{equation*}\displayfit{.994}{%
 U_\zeta^{-1}H_1(\zeta)U_\zeta=H_1+2\zeta P_{\rm tot}/W+n\zeta^2/W^2 .
 }\end{equation*}
-$P_{\rm tot}=-i\sum_\nu \partial_\nu$。零扭角简单基态因平移保持正性而具有总动量 0。实小扭角时它在固定规下仍为本征向量，简单谱隙由固定 $n,W$ 的型连续性保留。固定周期规下的热核乘子与 $e^{i\zeta q}$ 均解析，上述热谱壳的高斯衰减给出复紧集上的一致收敛。因此用固定基态 $\psi$ 的矩阵元\par
+$P_{\rm tot}=-i\sum_\nu \partial_\nu$. At zero twist the simple ground state has total momentum 0, because translations preserve positivity. At small real twist it remains an eigenvector in the fixed gauge, and the simple spectral gap is preserved by continuity of the form at fixed $n,W$. In the fixed periodic gauge the heat-kernel multipliers and $e^{i\zeta q}$ are all analytic, and the Gaussian decay of the heat spectral shells above gives uniform convergence on compact complex sets. Hence the matrix element with the fixed ground state $\psi$\par
 \begin{equation*}\displayfit{.994}{%
 \langle\psi,U_\zeta^{-1}T_n(\zeta)U_\zeta\psi\rangle
 }\end{equation*}
-可解析延拓，实小扭角上的本征公式若已求出，即可沿正则点解析延拓。这里不要求简单谱隙对 $n,W$ 一致，也没有在复扭角使用正性。\par
-\section*{\color{ink}P.2　标量方程及端点代价}
-以下 $H$ 为标量卷积核，与接触算子 $H_c$ 分开。$\eta$ 为实奇函数，与时间缝符号分开。§P.2.2 的 $U(X),V(Y)$ 是半线函数，正文 §6 与附录 H 的 $U,V$ 是积分常数。§P.2.3 的 $r(z),L(z)$ 为复函数，$h$ 为区间问题的辅助函数，均限于本节，与热环参数 $r$、块边 $L$ 和其他章节的测试函数区分。\par
-\subsection*{\color{ink}P.2.1 区间问题和正性}
-记 $P_a(x)=a/[\pi(x^2+a^2)]$，在全线上卷积。下标 $i,o$ 表示分别乘 $1_{(-B,B)}$ 和 $1_{\mathbb R\setminus(-B,B)}$，$D_i$ 为先延零再压缩到区间。置\par
+can be continued analytically. If the eigenvalue formula has been found at small real twist, it can then be continued analytically along regular points. No uniformity of the simple spectral gap in $n,W$ is required here, and positivity is not used at complex twist.\par
+\section*{\color{ink}P.2 The scalar equation and the endpoint cost}
+Below $H$ is a scalar convolution kernel, separate from the contact operator $H_c$. $\eta$ is a real odd function, separate from the sign of the time seam. The $U(X),V(Y)$ of §P.2.2 are half-line functions, whereas the $U,V$ of §6 of the main text and Appendix H are integration constants. The $r(z),L(z)$ of §P.2.3 are complex functions, and $h$ is an auxiliary function of the interval problem. All of these are confined to this section and are distinct from the heat-loop parameter $r$, the block side $L$ and the test functions of other sections.\par
+\subsection*{\color{ink}P.2.1 The interval problem and positivity}
+Write $P_a(x)=a/[\pi(x^2+a^2)]$, acting by convolution on the whole line. The subscripts $i,o$ denote multiplication by $1_{(-B,B)}$ and $1_{\mathbb R\setminus(-B,B)}$, respectively, and $D_i$ denotes extension by zero followed by compression to the interval. Set\par
 \begin{equation*}\displayfit{.994}{%
 K=P_3+P_2-P_1,\quad D=I-K,\quad S(x)=1/(2\cosh\pi x),\quad H=P_{1/2}-P_{5/2},
 }\end{equation*}
 \begin{equation*}\displayfit{.994}{%
 p(x)=4\log b-\log((x^2+1)(x^2+4)),\qquad f(x)=\log(b^2/(x^2+9/4)).
 }\end{equation*}
-傅里叶变换取 $e^{-ikx}$，置 $t=e^{-|k|}$。有\par
+Take the Fourier transform with $e^{-ikx}$ and set $t=e^{-|k|}$. We have\par
 \begin{equation*}\displayfit{.994}{%
 \widehat P_a=t^a,\quad \widehat D=(1+t)(1-t^2),\quad \widehat S=\sqrt t/(1+t).
 }\end{equation*}
-故 $H=DS$，且 $f=S*p$。后式从 $\widehat {p'}=2\pi i\,\mathrm{sgn}(k)(t+t^2)$ 和无穷远常数得出。\par
-给定 $B>0$ 解\par
+Hence $H=DS$ and $f=S*p$. The latter follows from $\widehat {p'}=2\pi i\,\mathrm{sgn}(k)(t+t^2)$ and the constants at infinity.\par
+Given $B>0$, solve\par
 \begin{equation*}\displayfit{.994}{%
 \rho=1/\pi+K\rho_i,\quad \eta=-p'+K\eta_i,\quad
 \epsilon=p+K\epsilon_i,\qquad \epsilon(\pm B)=0.
 }\end{equation*}
-先解头两个，第三式同时确定 $b=b(B)$。由 $\widehat D\ge1-t^2$，$D_i\ge c(1+B)^{-1}I$，因为 $P_2$ 区间行和最大为 $2\arctan(B/2)/\pi$。故头两个方程各有唯一的区间 $L^2$ 解，向外用卷积式延拓后两解都光滑有界，$\rho$ 偶、$\eta$ 奇。对 $B$ 的光滑和实解析性可先换到固定区间，由有界逆的局部 Neumann 级数得到。\par
-$K(0)<0$，不能用该核直接迭代正性。置 $R=S*P_{1/2}$，则 $\widehat R=t/(1+t)$，质量 $1/2$。$R$ 偶且正半轴严格递减，可将 $S$ 展成区间指标之正叠加，逐个卷积求导看出。对 $D u_i=g-u_o$ 作用 $I-R=(I+P_1)^{-1}$，得\par
+Solve the first two equations first. The third then determines $b=b(B)$ simultaneously. By $\widehat D\ge1-t^2$ we have $D_i\ge c(1+B)^{-1}I$, because the maximal row sum of $P_2$ on the interval is $2\arctan(B/2)/\pi$. Hence each of the first two equations has a unique $L^2$ solution on the interval. After extension outside by the convolution formula both solutions are smooth and bounded, with $\rho$ even and $\eta$ odd. Smoothness and real analyticity in $B$ follow by first changing to a fixed interval and then using the local Neumann series of the bounded inverse.\par
+$K(0)<0$, so positivity cannot be obtained by iterating this kernel directly. Set $R=S*P_{1/2}$. Then $\widehat R=t/(1+t)$, with mass $1/2$. $R$ is even and strictly decreasing on the positive half-axis. This is seen by expanding $S$ as a positive superposition of interval indicators and differentiating the convolutions one by one. Applying $I-R=(I+P_1)^{-1}$ to $D u_i=g-u_o$ gives\par
 \begin{equation*}\displayfit{.994}{%
 u=(I-R)g+Lu,\qquad Lu=P_2u_i+Ru_o .
 }\end{equation*}
-有界函数上也有 $(I+P_1)(I-R)=I$，因为 $R+P_1*R=P_1$ 是 $L^1$ 核之间的恒等式。首项在两方程分别为 $1/(2\pi)$ 和 $2x/(1+x^2)$。$L$ 的列和至多 1。若起点在区间，则经第一步至少 $c/(1+B)$ 的质量到外侧，第二步损失其一半。若起点在外侧，第一步即损失一半。因此 $\|L^2\|_{1\to1}\le1-c'/(1+B)=:\gamma_B<1$。对有界函数令 $Q=R1_o,\ P=P_21_i$，则\par
+On bounded functions we also have $(I+P_1)(I-R)=I$, because $R+P_1*R=P_1$ is an identity between $L^1$ kernels. The leading terms in the two equations are $1/(2\pi)$ and $2x/(1+x^2)$, respectively. The column sums of $L$ are at most 1. If the starting point lies in the interval, then after the first step a mass of at least $c/(1+B)$ reaches the outside, and the second step loses half of it. If the starting point lies outside, half is lost already in the first step. Hence $\|L^2\|_{1\to1}\le1-c'/(1+B)=:\gamma_B<1$. On bounded functions let $Q=R1_o,\ P=P_21_i$. Then\par
 \begin{equation*}\displayfit{.994}{%
 L^n=Q^n+\sum_{j=0}^{n-1} L^{n-j-1}P Q^j.
 }\end{equation*}
-$Q$ 的无穷范数至多 $1/2$。和式最后一项至多 $2^{1-n}$，前面诸项的无穷范数之和至多\par
-$CB\sum_{j=0}^{n-2}2^{-j}\gamma_B^{\lfloor(n-j-2)/2\rfloor}$，这里用 $P$ 从 $L^\infty$ 到 $L^1$，最后一步用 $L$ 从 $L^1$ 到 $L^\infty$。固定 $B$ 时这些界对 $n$ 可和，因为双和由 $\sum_{j\ge0}2^{-j}\sum_{m\ge0}\gamma_B^{\lfloor m/2\rfloor}$ 控制。因而 $I-L$ 在有界函数空间可逆，逆为算子范数收敛的 $\sum_{n\ge0}L^n$。原压缩方程的唯一 $L^2$ 解由卷积延拓后有界，而且经 $I-R$ 变换满足新方程，故它正是新方程的唯一有界解，等于此级数作用于相应的首项。这里不要求 $\|L\|_{\infty\to\infty}<1$。限制奇函数至正半轴，两个差核 $P_2(x-y)-P_2(x+y)$ 和 $R(x-y)-R(x+y)$ 对 $x,y>0$ 均为正。因此\par
+The supremum norm of $Q$ is at most $1/2$. The last term of the sum is at most $2^{1-n}$, and the sum of the supremum norms of the preceding terms is at most\par
+$CB\sum_{j=0}^{n-2}2^{-j}\gamma_B^{\lfloor(n-j-2)/2\rfloor}$, where $P$ is used from $L^\infty$ to $L^1$ and in the last step $L$ is used from $L^1$ to $L^\infty$. For fixed $B$ these bounds are summable in $n$, because the double sum is controlled by $\sum_{j\ge0}2^{-j}\sum_{m\ge0}\gamma_B^{\lfloor m/2\rfloor}$. Hence $I-L$ is invertible on the space of bounded functions, with inverse the series $\sum_{n\ge0}L^n$, convergent in operator norm. The unique $L^2$ solution of the original compressed equation is bounded after extension by convolution, and after transformation by $I-R$ it satisfies the new equation. It is therefore exactly the unique bounded solution of the new equation and equals this series applied to the corresponding leading term. We do not require $\|L\|_{\infty\to\infty}<1$ here. When odd functions are restricted to the positive half-axis, the two difference kernels $P_2(x-y)-P_2(x+y)$ and $R(x-y)-R(x+y)$ are both positive for $x,y>0$. Hence\par
 \begin{equation*}\displayfit{.994}{%
 \rho\ge1/(2\pi),\qquad \eta(x)\ge 2x/(1+x^2)>0\quad(x>0).
 }\end{equation*}
-取 $\epsilon(x)=\int_x^B\eta(y)\,dy$。无边界项的微分说明 $\epsilon-K\epsilon_i-p$ 为常数。于 0 换序积分令它为零，得\par
+Take $\epsilon(x)=\int_x^B\eta(y)\,dy$. Differentiation without boundary terms shows that $\epsilon-K\epsilon_i-p$ is constant. Exchanging the order of integration at 0 and setting this constant to zero gives\par
 \begin{equation*}\displayfit{.855}{%
 4\log b=\log4+\int_0^B a(y)\eta(y)\,dy,\qquad
 a(y)=1-2\int_0^y K(z)\,dz
 =\frac2\pi\{\arctan(3/y)+\arctan(2/y)-\arctan(1/y)\}.
 }\tag{1}\end{equation*}
-故 $\epsilon$ 内正外负。对边界微分得 $\partial_B\epsilon=4\pi(\log b)'\rho$，所以\par
+Hence $\epsilon$ is positive inside and negative outside. Differentiating with respect to the endpoint gives $\partial_B\epsilon=4\pi(\log b)'\rho$, so\par
 \begin{equation*}\displayfit{.994}{%
 4(\log b)'=\frac{\eta(B)}{\pi\rho(B)}>0,\qquad
 N(B)=\int_{-B}^B\rho,\qquad N'(B)=2\pi\rho(B)^2 .
 }\end{equation*}
-最后一式来自 $\partial_B\rho_i$ 的区间内部方程，右边为 $\rho(B)(K(x-B)+K(x+B))$。把逆作用到常数 $1$ 得 $\pi\rho_i$，再加边界导数 $2\rho(B)$ 即得。由 $D\epsilon_i=p-\epsilon_o$，\par
+The last formula comes from the interior equation for $\partial_B\rho_i$ on the interval, whose right-hand side is $\rho(B)(K(x-B)+K(x+B))$. The inverse applied to the constant $1$ gives $\pi\rho_i$. Adding the boundary derivative $2\rho(B)$ gives the result. By $D\epsilon_i=p-\epsilon_o$,\par
 \begin{equation*}\displayfit{.855}{%
 m_*=-f(0)+(H*\epsilon_i)(0)=-(S*\epsilon_o)(0)>0 .
 }\tag{2}\end{equation*}
-\subsection*{\color{ink}P.2.2 归一化与半线方程}
-全线奇函数 $\eta_\infty(x)=(\pi/2)\tanh(\pi x/2)$ 满足 $D\eta_\infty=-p'$。可先对两边求导，用 $\widehat{\eta_\infty'}=\pi k/\sinh k$，再由奇性确定积分常数，从而不用在频率零处相乘一般分布。置\par
+\subsection*{\color{ink}P.2.2 Normalization and the half-line equation}
+The odd function $\eta_\infty(x)=(\pi/2)\tanh(\pi x/2)$ on the whole line satisfies $D\eta_\infty=-p'$. One may first differentiate both sides, use $\widehat{\eta_\infty'}=\pi k/\sinh k$ and then determine the constant of integration by oddness, which avoids multiplying general distributions at frequency zero. Set\par
 \begin{equation*}\displayfit{.994}{%
 \delta=4/B,\quad \alpha=3/4,\quad K^\delta=P_{3\delta/4}+P_{\delta/2}-P_{\delta/4},
 \quad w(x)=\pi\delta\,\rho_i(Bx),\quad h(x)=\eta_\infty(Bx)-\eta_i(Bx).
 }\end{equation*}
-在 $|x|<1$，$(I-K^\delta)(h,w)=(0,\delta)$。在外部 $(h,w)$ 与 $((\pi/2)\operatorname{sgn}x,0)$ 仅差 $O(e^{-\pi B})$。核的宽度对 $\delta$ 的比为 $3/4,1/2,1/4$，相应符号为 $+,+,-$。带符号的零、一、二次矩依次是 $1,1,\alpha$。\par
-在 $\mathbb C\setminus(-\infty,0]$ 取主支，令\par
+For $|x|<1$, $(I-K^\delta)(h,w)=(0,\delta)$. Outside, $(h,w)$ differs from $((\pi/2)\operatorname{sgn}x,0)$ by only $O(e^{-\pi B})$. The ratios of the kernel widths to $\delta$ are $3/4,1/2,1/4$, with corresponding signs $+,+,-$. The signed zeroth, first and second moments are, in order, $1,1,\alpha$.\par
+On $\mathbb C\setminus(-\infty,0]$ take the principal branch and let\par
 \begin{equation*}\displayfit{.994}{%
 C_4(s)=\frac{\sqrt{s}\exp[\frac{s}{2\pi}(\log(s/(2\pi))-1)]}{\Gamma(1+s/(2\pi))},
 \qquad C(s)=\frac{C_4(s/2)^2}{C_4(s/4)} .
 }\end{equation*}
-用 $|\Gamma(1+iu)|^2=\pi u/\sinh(\pi u)$ 得\par
+Using $|\Gamma(1+iu)|^2=\pi u/\sinh(\pi u)$ we get\par
 \begin{equation*}\displayfit{.994}{%
 C(ik)C(-ik)=\frac{(1-e^{-|k|/2})^2}{1-e^{-|k|/4}}=1-\widehat K^1(k).
 }\end{equation*}
-Stirling 展开给 $C(s)=1+O(1/|s|)$ 在 $|\arg s|\le3\pi/4$ 的大参数上一致，而在零附近\par
+Stirling's expansion gives $C(s)=1+O(1/|s|)$ uniformly for large arguments in $|\arg s|\le3\pi/4$, while near zero\par
 \begin{equation*}\displayfit{.855}{%
 C(s)=\sqrt s\,\left[1+\frac{s}{2\pi}
 \left(\alpha(\log s-\log(2\pi)-1+\gamma_E)-\tfrac12\log2\right)
 +O(|s|^2(1+|\log s|^2))\right].
 }\tag{3}\end{equation*}
-特别 $-\tfrac12\log2$ 源自对缩放 $s/2,s/4$ 的不同取值。\par
-定义支撑于正半线的 $U,V$ 为下式的 Laplace 逆变换，\par
+In particular $-\tfrac12\log2$ comes from the different values at the scalings $s/2,s/4$.\par
+Define $U,V$, supported on the positive half-line, as the inverse Laplace transforms of\par
 \begin{equation*}\displayfit{.994}{%
 {\cal L}U=\frac{\sqrt\pi}{2s C(s)},\qquad {\cal L}V=\frac{\sqrt\pi C(s)}{2s}.
 }\end{equation*}
-各自减去 $\sqrt\pi/(2(s+1))$ 后，竖线上的余项为 $O(|s|^{-2})$。逆变换连续，向右闭合知负半轴及零处该余项为零。故 $U(0+)=V(0+)=\sqrt\pi/2$。求大 $X$ 渐近时把 Bromwich 路径移到 $\arg s=\pm3\pi/4$ 的射线和半径 $1/X$ 的连弧，原函数和倒数在其间解析，Stirling 界及 $e^{sX}$ 保证远端移线成立。用 (3) 展开，余项在变元 $sX$ 下积分为 $O(X^{-3/2}(1+\log^2 X))$。由 $\mathcal L^{-1}(s^{-u})=X^{u-1}/\Gamma(u)$ 在 $u=1/2$ 的导数和 $\psi(1/2)=-\gamma_E-2\log2$，得到\par
+After subtraction of $\sqrt\pi/(2(s+1))$ from each, the remainder on vertical lines is $O(|s|^{-2})$. The inverse transform is continuous, and closing to the right shows that this remainder is zero on the negative half-axis and at zero. Hence $U(0+)=V(0+)=\sqrt\pi/2$. To find the asymptotics for large $X$, move the Bromwich path to the rays $\arg s=\pm3\pi/4$ and the connecting arc of radius $1/X$. The original function and its reciprocal are analytic in between, and the Stirling bound and $e^{sX}$ justify moving the contour at the far ends. Expand by (3). In the variable $sX$ the remainder integrates to $O(X^{-3/2}(1+\log^2 X))$. From the derivative of $\mathcal L^{-1}(s^{-u})=X^{u-1}/\Gamma(u)$ at $u=1/2$ and $\psi(1/2)=-\gamma_E-2\log2$ we obtain\par
 \begin{equation*}\displayfit{.855}{%
 U(X)=\sqrt X+\frac{\alpha\log X+C'}{4\pi\sqrt X}
 +O(X^{-3/2}(1+\log^2X)),\quad C'=\alpha(\log(8\pi)+1)+\tfrac12\log2,\qquad
 V(Y)=O((1+Y)^{-1/2}).
 }\tag{4}\end{equation*}
-全线上有\par
+On the whole line we have\par
 \begin{equation*}\displayfit{.855}{%
-U-K^1*U=-V(-\cdot)\quad\text{几乎处处}.
+U-K^1*U=-V(-\cdot)\quad\text{almost everywhere}.
 }\tag{5}\end{equation*}
-确实对远离零频率的光滑紧支撑测试函数，Laplace 变换取边界值得傅里叶变换，卷积可由 $U(X)=O(\sqrt{1+|X|})$ 和核的二次衰减换序。在 $k\ne0$，因子分解给 $(1-\widehat K^1)\widehat U=\sqrt\pi C(-ik)/(2ik)=-\widehat V(-k)$。故两边之差为多项式。$U-\sqrt{X_+}$ 有界且趋零，每个宽度 $a$ 都有 $P_a*\sqrt{X_+}=\Re\sqrt{X+ia}$，由次线性增长的 Poisson 延拓唯一性得出。于是差多项式在两端趋零，只能恒为零。连续性还给出 $(K^1*U)(-Y)=V(Y)$ 对 $Y=0$ 成立。这里没有假定这个变号核保持半线上的正性。\par
-\subsection*{\color{ink}P.2.3 端点一致误差}
-取 $r(z)=\sqrt{1-z^2}, L(z)=\log(1+z)-\log(1-z)$ 从区间内部向上半平面延续。定义\par
+Indeed, for smooth compactly supported test functions away from zero frequency, the boundary values of the Laplace transform give the Fourier transform, and the convolution may be interchanged by $U(X)=O(\sqrt{1+|X|})$ and the quadratic decay of the kernel. For $k\ne0$ the factorization gives $(1-\widehat K^1)\widehat U=\sqrt\pi C(-ik)/(2ik)=-\widehat V(-k)$. Hence the difference of the two sides is a polynomial. $U-\sqrt{X_+}$ is bounded and tends to zero, and for every width $a$ we have $P_a*\sqrt{X_+}=\Re\sqrt{X+ia}$, by uniqueness of the Poisson extension of sublinear growth. Hence the difference polynomial tends to zero at both ends and must vanish identically. Continuity also gives $(K^1*U)(-Y)=V(Y)$ at $Y=0$. We have not assumed that this sign-changing kernel preserves positivity on the half-line.\par
+\subsection*{\color{ink}P.2.3 Error uniform up to the endpoints}
+Take $r(z)=\sqrt{1-z^2}, L(z)=\log(1+z)-\log(1-z)$, continued from the interior of the interval to the upper half-plane. Define\par
 \begin{equation*}\displayfit{.994}{%
 F_{0,h}=\arcsin z,\quad F_{0,w}=r+iz,\quad
 F_{1,h}=\frac{\alpha(L-i\pi)/(2\pi)+C_0z}{r},\quad
@@ -185,121 +185,121 @@ F_{1,w}=\frac{-\alpha z(L-i\pi)/(2\pi)-C_0}{r},
 C_0=\frac{\alpha\log(\delta/2)-C'}{2\pi}
 =-\frac{\alpha(\log(4\pi B)+1)+\tfrac12\log2}{2\pi}.
 }\tag{6}\end{equation*}
-外部 $L$ 的虚部为 $\pi$，两 $F_1$ 的实部为零。内部有\par
+Outside, the imaginary part of $L$ is $\pi$, and the real parts of both $F_1$ are zero. Inside we have\par
 \begin{equation*}\displayfit{.855}{%
 \Im F_0'=q,\quad \Im F_1'=-(\alpha/2)\Re F_0'',\qquad q_h=0,\ q_w=1 .
 }\tag{7}\end{equation*}
-令 $X_\pm=(1\mp x)/\delta$，\par
+Let $X_\pm=(1\mp x)/\delta$ and\par
 \begin{equation*}\displayfit{.994}{%
 D_0(X)=\mathbf1_{X>0}\left[U(X)-\sqrt X-(\alpha\log X+C')/(4\pi\sqrt X)\right].
 }\end{equation*}
-$D_0\in L^1$，负半轴取零。以 $(\sigma_+,\sigma_-)=(-1,+1)$ 对应 $h$，$(+1,+1)$ 对应 $w$。两种近似统一写成\par
+$D_0\in L^1$, and it is taken to be zero on the negative half-axis. Let $(\sigma_+,\sigma_-)=(-1,+1)$ correspond to $h$ and $(+1,+1)$ to $w$. The two approximations are written uniformly as\par
 \begin{equation*}\displayfit{.994}{%
 u_a(x)=\Re(F_0(x)+\delta F_1(x))+
 \sqrt{2\delta}\sum_{\nu=\pm}\sigma_\nu D_0(X_\nu).
 }\end{equation*}
-下面证明\par
+We now prove\par
 \begin{equation*}\displayfit{.855}{%
 \|u-u_a\|_{L^\infty(-1,1)}
 \le C\delta^{3/2}(1+\log^2 B),\qquad u=h,w .
 }\tag{8}\end{equation*}
-右端 $d_+=1-z$，左端 $d_-=1+z$。令\par
+At the right endpoint $d_+=1-z$, and at the left endpoint $d_-=1+z$. Let\par
 \begin{equation*}\displayfit{.994}{%
 A_{0,\nu}=\sqrt{2d_\nu},\qquad
 A_{1,\pm}=\frac{\alpha(\log(d_\pm/\delta)\pm i\pi)+C'}{2\pi\sqrt{2d_\pm}},
 \qquad G_j=F_j-\sum_{\nu=\pm}\sigma_\nu A_{j,\nu}.
 }\end{equation*}
-在实轴上 $A_{0,\nu}+\delta A_{1,\nu}$ 的实部正好是从 $\sqrt{2\delta}\,U(X_\nu)$ 扣去 $\sqrt{2\delta}\,D_0(X_\nu)$ 后的值。特别对 $X_\nu<0$，对数虚部被 $\pm i\pi$ 抵消，其实部为零。直接微分 $A$ 可见 $G$ 仍满足 (7)。在右端\par
+On the real axis the real part of $A_{0,\nu}+\delta A_{1,\nu}$ is exactly the value obtained from $\sqrt{2\delta}\,U(X_\nu)$ by subtracting $\sqrt{2\delta}\,D_0(X_\nu)$. In particular, for $X_\nu<0$ the imaginary part of the logarithm is canceled by $\pm i\pi$, and the real part is zero. Direct differentiation of $A$ shows that $G$ still satisfies (7). At the right endpoint\par
 \begin{equation*}\displayfit{.994}{%
 \arcsin z=\pi/2-\sqrt{2d_+}+O(d_+^{3/2}),
 \quad F_{1,h}=-A_{1,+}+O(|d_+|^{1/2}(1+\log B+|\log |d_+||)).
 }\end{equation*}
-$w$ 行相应两项取正号，另含解析项 $iz$。左端反射共轭所得符号与 $\sigma_-$ 相同。故各 $G_0,G_1$ 除解析项外的端点阶数分别为 $d^{3/2}$ 和 $d^{1/2}(1+\log B+|\log d|)$，每次导数至多损失一个 $d^{-1}$，解析项固定阶导数为 $O(1+\log B)$，其中 $G_0$ 独立于 $B$。两者端点有界、无穷远次线性增长。为验证 Poisson 延拓就是解析函数实部，注意 $r(z)=-iz+O(|z|^{-1})$ 于上半平面无穷远，$L(z)-i\pi=O(|z|^{-1})$，故两实部增长至多 $C_B(1+|z|^{3/4})$，其 Poisson 积分也由同一指数控制。端点已去奇性，差函数连续取零边界值，可在全部实轴奇反射。由次线性增长的整调和函数为常数，差函数恒为零。\par
-由 (5) 和反射缩放，各 $U(X_\nu)$ 在区间内的 $I-K^\delta$ 作用为零。因此残差只剩\par
-$(I-K^\delta)\Re(G_0+\delta G_1)-q\delta$。\par
-设 $d=1-|x|$。当 $d\ge 2\delta$，用三个高度的 Poisson 延拓，对 $G_0,G_1$ 分别 Taylor 展开到三、一次。由 (7) 及宽度矩，二阶项消去，三阶的 $\Im G_0'''=0$。残差的绝对值至多\par
+In the $w$ row the corresponding two terms have a positive sign, and there is in addition the analytic term $iz$. At the left endpoint reflection and conjugation give the same signs as $\sigma_-$. Hence, apart from analytic terms, the endpoint orders of $G_0,G_1$ are $d^{3/2}$ and $d^{1/2}(1+\log B+|\log d|)$, respectively. Each derivative loses at most one factor $d^{-1}$. The derivatives of fixed order of the analytic terms are $O(1+\log B)$, and $G_0$ is independent of $B$. Both are bounded at the endpoints and grow sublinearly at infinity. To verify that the Poisson extension is the real part of the analytic function, note that $r(z)=-iz+O(|z|^{-1})$ at infinity in the upper half-plane and $L(z)-i\pi=O(|z|^{-1})$. Hence the two real parts grow at most like $C_B(1+|z|^{3/4})$, and their Poisson integrals are controlled by the same exponent. The singularities at the endpoints have been removed, so the difference function takes the boundary value zero continuously and can be reflected oddly across the whole real axis. An entire harmonic function of sublinear growth is constant, so the difference function vanishes identically.\par
+By (5), reflection and scaling, $I-K^\delta$ applied to each $U(X_\nu)$ is zero inside the interval. Hence the residual consists only of\par
+$(I-K^\delta)\Re(G_0+\delta G_1)-q\delta$.\par
+Let $d=1-|x|$. When $d\ge 2\delta$, use the Poisson extension at the three heights and Taylor expand $G_0,G_1$ to third and first order, respectively. By (7) and the width moments the second-order terms cancel, and at third order $\Im G_0'''=0$. The absolute value of the residual is at most\par
 \begin{equation*}\displayfit{.855}{%
 C\{\delta^4d^{-5/2}+\delta^3(1+\log B)d^{-3/2}\}.
 }\tag{9}\end{equation*}
-当 $d<2\delta$，直接用刚才的端点阶数。$G_0$ 非解析部分的导数趋零，解析线性项的导数虚部即 $q$，其余解析部分贡献 $O(\delta^2(1+\log B))$。因此残差至多 $C\delta^{3/2}(1+\log B)$。外侧的 $F_0$ 实部恰为所需的常数边界值（$h$ 行另有 $O(e^{-\pi B})$ 热尾），$F_1$ 实部为零。外侧 $u-u_a$ 的最近端 $D_0$ 为零，对侧 $X_\nu\ge 2/\delta$，由 (4) 外侧差为 $O(\delta^2(1+\log^2 B))$。外侧卷入内部还乘至多 $C\delta/(d+\delta)$。\par
-把误差限制在内部并回到 $y=Bx$，记 $e(y)=(u-u_a)(y/B)\mathbf1_{|y|<B}$。于是 $D_i e=g$，以上各估计给\par
+When $d<2\delta$, use directly the endpoint orders just obtained. The derivative of the nonanalytic part of $G_0$ tends to zero, the imaginary part of the derivative of the analytic linear term is exactly $q$, and the remaining analytic part contributes $O(\delta^2(1+\log B))$. Hence the residual is at most $C\delta^{3/2}(1+\log B)$. Outside, the real part of $F_0$ is exactly the required constant boundary value (in the $h$ row there is in addition an $O(e^{-\pi B})$ thermal tail), and the real part of $F_1$ is zero. In the outer $u-u_a$ the $D_0$ of the nearest endpoint is zero, and on the opposite side $X_\nu\ge 2/\delta$, so by (4) the outer difference is $O(\delta^2(1+\log^2 B))$. When convolved from outside into the interior it is further multiplied by at most $C\delta/(d+\delta)$.\par
+Restrict the error to the interior and return to $y=Bx$, writing $e(y)=(u-u_a)(y/B)\mathbf1_{|y|<B}$. Then $D_i e=g$, and the estimates above give\par
 \begin{equation*}\displayfit{.855}{%
 \|g\|_\infty+\|g\|_1\le C\delta^{3/2}(1+\log B).
 }\tag{10}\end{equation*}
-在物理 $L^1(dy)$ 下，(9) 产生的积分至多为\par
-$CB(\delta^4\delta^{-3/2}+\delta^3(1+\log B)\delta^{-1/2})$，近端区长 $O(1)$，外侧卷入贡献至多 $C\delta^2(1+\log^3 B)$。这些均在 (10) 内。\par
-此处须避开以 $K$ 作正核比较。由 Plancherel 与 Cauchy 不等式，\par
+In the physical $L^1(dy)$ the integral arising from (9) is at most\par
+$CB(\delta^4\delta^{-3/2}+\delta^3(1+\log B)\delta^{-1/2})$. The near-endpoint region has length $O(1)$, and the contribution convolved in from outside is at most $C\delta^2(1+\log^3 B)$. All of these are within (10).\par
+Here one must avoid a comparison that uses $K$ as a positive kernel. By Plancherel and Cauchy's inequality,\par
 \begin{equation*}\displayfit{.994}{%
 \|K*e\|_\infty^2\le C
 \int_{\mathbb R}\frac{|\widehat K(k)|^2}{\widehat D(k)+(1+B)^{-1}}\,dk
 \left(\langle e,De\rangle+(1+B)^{-1}\|e\|_2^2\right)
 \le C(1+\log B)\langle e,De\rangle.
 }\end{equation*}
-频率零附近 $\widehat D(k)\asymp |k|$，高频 $\widehat K$ 指数衰减，末步另用 §P.2.1 的谱界。再以\par
+Near frequency zero $\widehat D(k)\asymp |k|$, at high frequency $\widehat K$ decays exponentially, and the last step also uses the spectral bound of §P.2.1. Next,\par
 $\langle e,De\rangle\le\|e\|_\infty\|g\|_1,\ e=g+Ke$\par
-得 $\|e\|_\infty\le2\|g\|_\infty+C(1+\log B)\|g\|_1$。这就证明 (8)。在开区间用连续代表。由\par
+give $\|e\|_\infty\le2\|g\|_\infty+C(1+\log B)\|g\|_1$. This proves (8). On the open interval use the continuous representatives. From\par
 $u_a=\Re(G_0+\delta G_1)+\sqrt{2\delta}\sum_\nu\sigma_\nu U(X_\nu)$\par
-可知 $u_a$ 有内侧连续极限，故 (8) 也适用于内侧极限。特别 $w(1-)=\pi\delta\rho(B)$，$h(1-)=\eta_\infty(B)-\eta(B)$。\par
-\subsection*{\color{ink}P.2.4 密度及端点推论}
-合成近似对两行均为 $O(1)$，在 $d\ge\delta$ 可直接使用 (4) 及 $\delta(1+\log B)/\sqrt d$，在 $d<\delta$ 使用上述消去。于是全线 $\rho\le C(1+B)$，$|\eta|\le C$，外段用卷积式即可。固定 $x$ 时 $\rho(x)/B\to1/(4\pi)$。在右端 $x=1-\delta X$ 对 $X$ 遍历任意固定有界正区间（含 $0+$），有\par
+we see that $u_a$ has continuous limits from the inside, so (8) also applies to the inner limits. In particular $w(1-)=\pi\delta\rho(B)$ and $h(1-)=\eta_\infty(B)-\eta(B)$.\par
+\subsection*{\color{ink}P.2.4 Consequences for the density and the endpoints}
+The composite approximation is $O(1)$ in both rows. For $d\ge\delta$ one can use (4) and $\delta(1+\log B)/\sqrt d$ directly, and for $d<\delta$ one uses the cancellation above. Hence on the whole line $\rho\le C(1+B)$ and $|\eta|\le C$, where the convolution formula suffices for the outer part. For fixed $x$, $\rho(x)/B\to1/(4\pi)$. At the right endpoint $x=1-\delta X$, for $X$ ranging over any fixed bounded positive interval (including $0+$), we have\par
 \begin{equation*}\displayfit{.994}{%
 w(x)=\sqrt{2\delta}\,U(X)+O(\delta^{3/2}(1+\log^2 B)),\qquad
 \pi/2-h(x)=\sqrt{2\delta}\,U(X)+O(\delta^{3/2}(1+\log^2 B)).
 }\end{equation*}
-这是右端局部展开加对侧 $D_0$ 的尾界。于是\par
+This is the local expansion at the right endpoint plus the tail bound for the $D_0$ of the opposite side. Hence\par
 \begin{equation*}\displayfit{.855}{%
 \rho(B)=\sqrt{B/(8\pi)}(1+O(B^{-1}(1+\log^2 B))),\qquad
 \eta(B)=\sqrt{2\pi/B}(1+O(B^{-1}(1+\log^2 B))).
 }\tag{11}\end{equation*}
-由 $U(0+)>0$ 及连续性，端内一小段固定物理长度有 $\rho\ge c\sqrt B$。正核式中的 $P_2\rho_i$ 给两端内外距离至多 1 的同阶下界。小 $B$ 可用 $\rho\ge1/(2\pi)$ 统一成 $c\sqrt{1+B}$。\par
-对密度积分，除 $\int_{-1}^1r=\pi/2,\ \int_{-1}^1r^{-1}=\pi$ 外还有\par
-$\int_{-1}^1xL/r=2\pi$，由 $r'=-x/r,\ L'=2/r^2$ 分部积分。两补偿项总积分 $O(\delta^{3/2})$。由 (8) 得到更精确的\par
+By $U(0+)>0$ and continuity, $\rho\ge c\sqrt B$ on a small segment of fixed physical length inside the endpoint. The term $P_2\rho_i$ in the positive-kernel formula gives a lower bound of the same order at distance at most 1 inside and outside both endpoints. For small $B$ one can use $\rho\ge1/(2\pi)$ to unify this as $c\sqrt{1+B}$.\par
+For the integral of the density, besides $\int_{-1}^1r=\pi/2,\ \int_{-1}^1r^{-1}=\pi$ we also have\par
+$\int_{-1}^1xL/r=2\pi$, by integration by parts using $r'=-x/r,\ L'=2/r^2$. The total integral of the two compensating terms is $O(\delta^{3/2})$. From (8) we obtain the more precise\par
 \begin{equation*}\displayfit{.855}{%
 2N(B)=B^2/4-2BC_0-2\alpha B/\pi+O(\sqrt B(1+\log^2 B)).
 }\tag{12}\end{equation*}
-\subsection*{\color{ink}P.2.5 恢复 $b$ 和质量}
-在 (1) 中先取 $\eta_\infty$。对 $y>0$ 有 $a(y)=(D\operatorname{sgn})(y)$。在对称区间上把 $D$ 从符号函数转移到 $\eta_\infty$ 时，仅有内外相交项。令 $r_\infty=\eta_\infty-(\pi/2)\operatorname{sgn}$，则常数倍符号函数在交叉差中完全抵消。外部的 $r_\infty$ 指数小，内部与外部符号相乘的项在 $0<y\le B/2,\ z\ge B$ 用 $|K(z-y)-K(z+y)|\le Cy z^{-3}$，在 $B/2<y<B$ 用指数衰减。于是\par
+\subsection*{\color{ink}P.2.5 Recovering $b$ and the mass}
+In (1) first take $\eta_\infty$. For $y>0$ we have $a(y)=(D\operatorname{sgn})(y)$. When $D$ is transferred on the symmetric interval from the sign function to $\eta_\infty$, only the cross terms between inside and outside remain. Let $r_\infty=\eta_\infty-(\pi/2)\operatorname{sgn}$. Then the constant multiple of the sign function cancels completely in the cross difference. The outer $r_\infty$ is exponentially small. For the terms in which the inner part multiplies the outer sign, use $|K(z-y)-K(z+y)|\le Cy z^{-3}$ for $0<y\le B/2,\ z\ge B$, and exponential decay for $B/2<y<B$. Hence\par
 \begin{equation*}\displayfit{.994}{%
 \int_0^B a(y)\eta_\infty(y)dy=
 \int_0^B(-p'(y))\,dy+O(B^{-2})=4\log B-\log4+O(B^{-2}).
 }\end{equation*}
-再减去 $h(y/B)$ 的积分。令 $A(y)=a(y)-8/(\pi y)$，则\par
-$A(y)=O(1/y)$ 于小 $y$，$O(y^{-3})$ 于大 $y$。有\par
+Next subtract the integral of $h(y/B)$. Let $A(y)=a(y)-8/(\pi y)$. Then\par
+$A(y)=O(1/y)$ for small $y$ and $O(y^{-3})$ for large $y$. We have\par
 \begin{equation*}\displayfit{.994}{%
 \int_0^\infty yA(y)\,dy=-(9+4-1)/2=-6 .
 }\end{equation*}
-对单个宽度 $a>0$，将 $(2/\pi)\int_0^\infty [y\arctan(a/y)-a]dy$ 对 $a$ 求导先得 $-a$，再由零值积分。又\par
-$\int_0^1 (\arcsin x)/x\,dx=(\pi/2)\log 2$，由 $x=\sin\theta$ 分部积分。用 $|\arcsin x-x|\le Cx^3$ 在 $[0,1]$ 上成立，及 $\int_B^\infty |yA(y)|=O(B^{-1})$，可得\par
+For a single width $a>0$, differentiate $(2/\pi)\int_0^\infty [y\arctan(a/y)-a]dy$ with respect to $a$ to get first $-a$, and then integrate from the value at zero. Moreover\par
+$\int_0^1 (\arcsin x)/x\,dx=(\pi/2)\log 2$, by integration by parts with $x=\sin\theta$. Using $|\arcsin x-x|\le Cx^3$, which holds on $[0,1]$, and $\int_B^\infty |yA(y)|=O(B^{-1})$, we get\par
 \begin{equation*}\displayfit{.994}{%
 \int_0^B a(y)\arcsin(y/B)dy=4\log2-6/B+O(B^{-2}).
 }\end{equation*}
-下一项中使用\par
+In the next term we use\par
 \begin{equation*}\displayfit{.994}{%
 \int_0^1 \frac{L(x)}{xr(x)}dx=\pi^2/2 .
 }\end{equation*}
-把 $L$ 的变元换成 $s x$ 后对 $s$ 求导，导数积分为\par
-$2\int_0^{\pi/2}(1-s^2\sin^2\theta)^{-1}d\theta=\pi/\sqrt{1-s^2}$，再从 0 积至 1 即得。因此\par
+Replace the argument of $L$ by $s x$ and differentiate with respect to $s$. The integral of the derivative is\par
+$2\int_0^{\pi/2}(1-s^2\sin^2\theta)^{-1}d\theta=\pi/\sqrt{1-s^2}$, and integrating from 0 to 1 gives the claim. Hence\par
 \begin{equation*}\displayfit{.994}{%
 \int_0^B a(y)\delta\Re F_{1,h}(y/B)dy
 =\frac{8\alpha+16C_0}{B}+O(B^{-2}(1+\log B)).
 }\end{equation*}
-这里将 $a(y)$ 替为 $8/(\pi y)$ 的误差，在前半区用 $|\Re F_{1,h}|\le C(1+\log B)y/B$ 及 $\int_0^\infty y|A(y)|dy<\infty$，后半区用 $A=O(B^{-3})$ 和端点可积性。右端补偿项在后半区由 $D_0\in L^1$ 及 $a=O(B^{-1})$ 得 $O(B^{-3/2})$，在前半区及左端补偿项用远端衰减得 $O(B^{-2}(1+\log^3 B))$。最后 (8) 的误差积分为 $O(B^{-3/2}(1+\log^3 B))$。\par
-正好 $8\alpha=6$。合并后\par
+Here the error in replacing $a(y)$ by $8/(\pi y)$ is controlled in the first half of the range by $|\Re F_{1,h}|\le C(1+\log B)y/B$ and $\int_0^\infty y|A(y)|dy<\infty$, and in the second half by $A=O(B^{-3})$ and integrability at the endpoint. In the second half the right-endpoint compensating term gives $O(B^{-3/2})$, by $D_0\in L^1$ and $a=O(B^{-1})$. In the first half, and for the left-endpoint compensating term, decay at the far end gives $O(B^{-2}(1+\log^3 B))$. Finally, the integral of the error in (8) is $O(B^{-3/2}(1+\log^3 B))$.\par
+Exactly $8\alpha=6$. Combining the terms gives\par
 \begin{equation*}\displayfit{.855}{%
 4\log b=4\log(B/2)-16C_0/B+O(B^{-3/2}(1+\log^3 B)),\qquad
 b=B/2-2C_0+O(B^{-1/2}(1+\log^3 B)).
 }\tag{13}\end{equation*}
-结合 (12)，得到\par
+Together with (12) this gives\par
 \begin{equation*}\displayfit{.994}{%
 2N(B)=b^2-3b/\pi+O(\sqrt b(1+\log^3 b)).
 }\end{equation*}
-特别，所有充分大 $b$ 唯一选出 $B=B_*(b)$，且 $N'(B)\asymp1+B$ 在 $B\ge0$ 成立。\par
-由 $\eta=\eta_\infty-K^\delta*h$（卷积项在 $y/B$ 取值），\par
+In particular, every sufficiently large $b$ selects a unique $B=B_*(b)$, and $N'(B)\asymp1+B$ holds for $B\ge0$.\par
+By $\eta=\eta_\infty-K^\delta*h$ (with the convolution evaluated at $y/B$),\par
 \begin{equation*}\displayfit{.855}{%
 \frac{\eta(B+4Y)}{\sqrt{2\delta}}\longrightarrow V(Y)\quad(Y\ge0)
 }\tag{14}\end{equation*}
-并有独立于 $B,Y$ 的上界。具体令 $A_B(X)=(\pi/2-h(1-\delta X))/\sqrt{2\delta}$。在 $X<0$ 一致指数小，固定 $X>0$ 趋于 $U(X)$。当 $0<X\le1$ 用 §P.2.4 的近端展开。当 $1<X\le1/(2\delta)$ 用 $\pi/2-\arcsin(1-\delta X)=O(\sqrt{\delta X})$。在 $A_B$ 中，$F_{1,h}$ 的右端主项贡献 $O((1+\log X)/\sqrt X)$，扣去此项后的 $F_{1,h}$ 贡献至多 $C\delta\sqrt X(1+\log B)$。两端的 $D_0$ 自变量均大于一，故由 (4) 贡献有界，(8) 的误差贡献 $O(\delta(1+\log^2 B))$。更大的 $X$ 用 $h=O(1)$。故 $X>0$ 时 $|A_B(X)|\le C\sqrt{1+X}$。由 $\int K^1=1$，(14) 左边等于 $\int K^1(X+Y)A_B(X)dX$ 加上一致指数小项。负 $X$ 用核的绝对质量，正 $X$ 用 $C\sqrt{1+X}/(1+X^2)$ 支配。于是由 (5) 得 (14)。\par
-在 (2) 内换序，$S(y)=e^{-\pi y}(1+O(e^{-2\pi B}))$ 于 $y>B$ 一致成立，$\eta>0$。代 $z=B+4Y$，由 (14) 的支配与 Laplace 公式得\par
+with an upper bound independent of $B,Y$. Specifically, let $A_B(X)=(\pi/2-h(1-\delta X))/\sqrt{2\delta}$. For $X<0$ it is uniformly exponentially small, and for fixed $X>0$ it tends to $U(X)$. For $0<X\le1$ use the near-endpoint expansion of §P.2.4. For $1<X\le1/(2\delta)$ use $\pi/2-\arcsin(1-\delta X)=O(\sqrt{\delta X})$. In $A_B$ the leading right-endpoint term of $F_{1,h}$ contributes $O((1+\log X)/\sqrt X)$, and $F_{1,h}$ after subtraction of this term contributes at most $C\delta\sqrt X(1+\log B)$. The arguments of $D_0$ at both endpoints are greater than one, so their contributions are bounded by (4), and the error in (8) contributes $O(\delta(1+\log^2 B))$. For larger $X$ use $h=O(1)$. Hence $|A_B(X)|\le C\sqrt{1+X}$ for $X>0$. By $\int K^1=1$, the left-hand side of (14) equals $\int K^1(X+Y)A_B(X)dX$ plus a uniformly exponentially small term. For negative $X$ use the absolute mass of the kernel, and for positive $X$ dominate by $C\sqrt{1+X}/(1+X^2)$. Then (5) gives (14).\par
+Exchange the order of integration in (2). $S(y)=e^{-\pi y}(1+O(e^{-2\pi B}))$ holds uniformly for $y>B$, and $\eta>0$. Substituting $z=B+4Y$, the domination for (14) and the Laplace formula give\par
 \begin{equation*}\displayfit{.994}{%
 \begin{aligned}
 m_*&=2\int_B^\infty S(y)\int_B^y\eta(z)\,dz\,dy\\
@@ -308,15 +308,15 @@ m_*&=2\int_B^\infty S(y)\int_B^y\eta(z)\,dz\,dy\\
 =\frac8\pi e^{-\pi B}\sqrt{8/B}\,\frac{\sqrt\pi C(4\pi)}{8\pi}.
 \end{aligned}
 }\end{equation*}
-这里 $C_4(2\pi)=\sqrt{2\pi}/e$，$C_4(\pi)=\sqrt{2/e}$，故 $C(4\pi)=\pi\sqrt2 e^{-3/2}$。因 (6)、(13)，\par
-$e^{-\pi B}\sim2(4\pi B e)^{3/2}e^{-2\pi b}$。最后\par
+Here $C_4(2\pi)=\sqrt{2\pi}/e$ and $C_4(\pi)=\sqrt{2/e}$, so $C(4\pi)=\pi\sqrt2 e^{-3/2}$. By (6) and (13),\par
+$e^{-\pi B}\sim2(4\pi B e)^{3/2}e^{-2\pi b}$. Finally,\par
 \begin{equation*}\displayfit{.994}{%
 \boxed{m_*\sim\frac{4e^{-3/2}}{\sqrt{\pi B}}e^{-\pi B}
 \sim128\pi b e^{-2\pi b}.}
 }\end{equation*}
-\subsection*{\color{ink}P.2.6　积分量的导数}
-记 $\mathcal P(b)=\pi^{-1}\int_{-B_*(b)}^{B_*(b)}\epsilon(x)\,dx$。移动端点上 $\epsilon=0$，由 §P.2.1 的端点导数和 $b'(B)>0$ 得 $\partial_b\epsilon=4\pi\rho/b$。故\par
+\subsection*{\color{ink}P.2.6 The derivative of the integrated quantity}
+Write $\mathcal P(b)=\pi^{-1}\int_{-B_*(b)}^{B_*(b)}\epsilon(x)\,dx$. At the moving endpoints $\epsilon=0$. The endpoint derivative of §P.2.1 and $b'(B)>0$ give $\partial_b\epsilon=4\pi\rho/b$. Hence\par
 \begin{equation*}\displayfit{.994}{%
 \mathcal P'(b)=4N(B_*(b))/b=2b+O(1),\qquad \mathcal P(b)=b^2+O(b).
 }\end{equation*}
-这里微分的是积分方程的解。用于配对谱的根密度界还包括 §P.2.1 的压缩逆下界、§P.2.4 的端点内外单位邻域下界与固定 $x$ 时 $\rho_B(x)/B\to1/(4\pi)$、以及 $\|\epsilon'\|_\infty=\|\eta\|_\infty\le C$。参数 $B=0$ 处按空区间延拓有 $\rho_0=1/\pi$、$N(0)=0$、$N'(0+)=2/\pi$。\par
+What is differentiated here is the solution of the integral equation. The root density bounds used for the paired spectrum also include the lower bound of §P.2.1 for inverting the compression, the lower bound of §P.2.4 in the unit neighborhoods inside and outside the endpoints, the limit $\rho_B(x)/B\to1/(4\pi)$ for fixed $x$, and $\|\epsilon'\|_\infty=\|\eta\|_\infty\le C$. At the parameter value $B=0$, extension by the empty interval gives $\rho_0=1/\pi$, $N(0)=0$ and $N'(0+)=2/\pi$.\par

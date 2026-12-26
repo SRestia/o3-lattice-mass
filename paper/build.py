@@ -6,18 +6,14 @@ out.mkdir(exist_ok=True)
 tex=out/'tex'
 tex.mkdir(exist_ok=True)
 sha='25d68c071b4859f800ddbe07a3d51f37830104d2'
-files=sorted(f for f in d.glob('*.md') if f.name!='main-en.md')
-assert len(files)==12
-labels={f.name:('zh' if f.name=='论文.md' else f.name[2]) for f in files}
-labels['论文.md']='zh'
+files=sorted(d.glob('appendix-*.md'))
+assert len(files)==11
+labels={f.name:f.stem[-1] for f in files}
+labels['main.md']='main'
 head=r"""\documentclass[11pt,a4paper]{article}
-\usepackage{xeCJK,amsmath,amssymb,graphicx,booktabs,geometry,fancyhdr,xcolor}
+\usepackage{fontspec,amsmath,amssymb,graphicx,booktabs,geometry,fancyhdr,xcolor}
 \usepackage[unicode,bookmarksopen=true,bookmarksopenlevel=0]{hyperref}
 \geometry{left=23mm,right=23mm,top=25mm,bottom=24mm,headheight=16pt}
-\IfFontExistsTF{SimSun}{\setCJKmainfont[BoldFont=SimHei]{SimSun}}{\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}}
-
-
-\xeCJKsetup{CJKmath=true}
 \providecommand{\mathscr}{\mathcal}
 \definecolor{ink}{HTML}{142F43}
 \definecolor{sea}{HTML}{006862}
@@ -38,7 +34,7 @@ head=r"""\documentclass[11pt,a4paper]{article}
 \newcommand{\partstart}[3]{\clearpage\phantomsection\hypertarget{#1}{}\pdfbookmark[0]{#2}{part#1}\markboth{#2}{}\noindent{\color{sea}\sffamily\bfseries #2}\par\medskip{\LARGE\bfseries\color{ink}#3\par}\medskip}
 \begin{document}
 \thispagestyle{empty}
-{\color{sea}\sffamily\bfseries MATHEMATICAL PHYSICS\hfill PREPRINT \quad 21 DECEMBER 2026}\par
+{\color{sea}\sffamily\bfseries MATHEMATICAL PHYSICS\hfill PREPRINT \quad 27 DECEMBER 2026 (V1.1)}\par
 \vspace{2mm}{\color{sea}\hrule height .9pt}\vspace{8mm}
 {\fontsize{21}{26}\selectfont\raggedright\bfseries\color{ink}Low-temperature asymptotics of the\\exponential mass in the\\square-lattice \(O(3)\) model\par}
 \vspace{4mm}
@@ -53,9 +49,9 @@ The coefficient is the physical prediction of Hasenfratz, Maggiore and Niedermay
 \medskip
 \textbf{Dependencies.} The argument uses specified results from the OpenAI preprints [O3], [Pole] and [Sharp], and develops the comparison method of [O4] for three components. The cited results have not been independently re-proved here. See Section 7.2 for the versions and scope of use.\par
 \medskip
-\textbf{AI assistance.} Shuo Zhang directed the project and made the research and publication decisions. OpenAI GPT models developed and wrote the argument. Anthropic Claude models reviewed the manuscript in separate sessions. This is an AI-assisted preprint. Internal checks do not constitute external peer review or formal verification.\par
+\textbf{AI assistance.} Shuo Zhang directed the project and made the research and publication decisions. OpenAI GPT models developed and wrote the argument. Anthropic Claude models reviewed the manuscript in separate sessions and translated the appendices from Chinese into English. This is an AI-assisted preprint. Internal checks do not constitute external peer review or formal verification.\par
 \vfill
-{\small\color{ink}Version 1.0\quad\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}\hfill\href{https://github.com/SRestia/o3-lattice-mass}{github.com/SRestia/o3-lattice-mass}}
+{\small\color{ink}Version 1.1\quad\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}\hfill\href{https://github.com/SRestia/o3-lattice-mass}{github.com/SRestia/o3-lattice-mass}}
 """
 def plain(x):
  x=x.replace('σ',r'\(\sigma\)').replace('⁵',r'\(^{5}\)')
@@ -97,7 +93,7 @@ def convert(s,key):
  lines=[l.strip() for l in s.splitlines()]; a=[]; i=0
  while i<len(lines):
   x=lines[i].strip();i+=1
-  if not x or x.startswith('[返回正文]'):continue
+  if not x or x.startswith('[Back to the main text]'):continue
   if x=='$$':
    end=lines.index('$$',i)
    a.append(display('\n'.join(lines[i:end])));i=end+1;continue
@@ -108,7 +104,7 @@ def convert(s,key):
   if x.count('$')%2:x+=' '+lines[i].strip();i+=1
   assert not x.count('$')%2,x
   if x.startswith('# '):
-   title={'main':'Main text','zh':'Main text (Chinese original)'}.get(key,'Appendix '+key+' (Chinese)')
+   title='Main text' if key=='main' else 'Appendix '+key
    a.append(r'\partstart{'+key+'}{'+title+'}{'+inline(x[2:])+'}')
   elif x.startswith('#'):
    tag=x.split(' ')[0]
@@ -117,14 +113,14 @@ def convert(s,key):
   elif x.startswith(('* ','- ')):a.append(r'\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}'+inline(x[2:])+r'\par')
   else:a.append(inline(x)+r'\par')
  return '\n'.join(a)+'\n'
-titles=['Main text, Chinese original','Reflection and contraction','Finite rings and the bulk','Integration and regrouping','Free kernels','Initial heat strips','Spin spectrum','Finite coupling shift','Local integration','Scalar equation','Paired spectrum','Terminal comparison']
-contents=[r'\clearpage\markboth{Contents}{}\section*{Contents}',r'\noindent\hyperlink{main}{\makebox[2.8em][l]{\textbf{1--7}}Main text (English)}\dotfill\pageref{entrymain}\par']
+titles=['Reflection and contraction','Finite rings and the bulk','Integration and regrouping','Free kernels','Initial heat strips','Spin spectrum','Finite coupling shift','Local integration','Scalar equation','Paired spectrum','Terminal comparison']
+contents=[r'\clearpage\markboth{Contents}{}\section*{Contents}',r'\noindent\hyperlink{main}{\makebox[2.8em][l]{\textbf{1--7}}Main text}\dotfill\pageref{entrymain}\par']
 for f,title in zip(files,titles):
  k=labels[f.name];s=f.read_text('utf-8-sig')
  (tex/(k+'.tex')).write_text(convert(s,k),encoding='utf8')
- contents.append(r'\noindent\hyperlink{'+k+r'}{\makebox[2.8em][l]{\textbf{'+('zh' if k=='zh' else k)+'}}'+title+r'}\dotfill\pageref{entry'+k+r'}\par')
+ contents.append(r'\noindent\hyperlink{'+k+r'}{\makebox[2.8em][l]{\textbf{'+k+'}}'+title+r'}\dotfill\pageref{entry'+k+r'}\par')
 main=head+'\n'+'\n'.join(contents)+'\n'
-en=(d/'main-en.md').read_text('utf-8-sig'); (tex/'main.tex').write_text(convert(en,'main'),encoding='utf8'); main+=r'\input{tex/main}'+'\n'
+en=(d/'main.md').read_text('utf-8-sig'); (tex/'main.tex').write_text(convert(en,'main'),encoding='utf8'); main+=r'\input{tex/main}'+'\n'
 for f in files:
  k=labels[f.name]
  main+=r'\input{tex/'+k+'}\n'

@@ -1,25 +1,25 @@
-\partstart{S}{Appendix S (Chinese)}{附录 S　配对谱、热迹与有限周长的奇偶代价}
-本附录计算附录 P §P.1 的极性热环转移算子在两个粒子数奇偶扇区上的范数。粒子数记作 $n$，离散行数记作 $h$。先在随周长增长的粒子数区间内构造接触型的实际本征支。其身份由固定粒子数的大圆极限确定。然后对热环提取该支的本征值，最后用热环的 Gram 表示证明最大点落在已计算的区间。本附录的粒子数 $n$ 对应正文 $d$，行数 $h$ 对应正文 $n$。下文 (5) 的 $d(x)=Z^\prime(x)$ 是密度，§S.4.2 局部的 $d=1/2-j$ 是能级差参数，§S.5.1 的正增量统一记为 $y$。$c$ 表接触强度，下标常数 $c_0,c_1$ 另定。\par
-\section*{\color{ink}S.0　命题和输入}
-固定 $D_0>0$ 和周长比较的两个正常数，令 $b\to\infty$。以下粒子带的常数 $C_{\rm band}>0$ 任意固定。设\par
+\partstart{S}{Appendix S}{Appendix S. Paired spectrum, heat trace and the finite-circumference parity cost}
+This appendix computes the norms of the polar heat-loop transfer operator of Appendix P §P.1 on the two sectors of particle-number parity. The particle number is denoted by $n$ and the number of discrete rows by $h$. We first construct an actual eigenbranch of the contact form in a range of particle numbers that grows with the circumference. It is identified through the large-circle limit at fixed particle number. We then extract the eigenvalue of the heat loop on this branch, and finally use the Gram representation of the heat loop to prove that the maximizers lie in the range already computed. The particle number $n$ of this appendix corresponds to $d$ in the main text, and the row number $h$ corresponds to $n$ in the main text. Below, $d(x)=Z^\prime(x)$ in (5) is a density, the local $d=1/2-j$ in §S.4.2 is an energy-level difference parameter, and the positive increment in §S.5.1 is always written $y$. The letter $c$ denotes the contact strength, while the subscripted constants $c_0,c_1$ are defined separately.\par
+\section*{\color{ink}S.0 Statement and inputs}
+Fix $D_0>0$ and the two positive constants in the comparison for the circumference, and let $b\to\infty$. The constant $C_{\rm band}>0$ of the particle band below is arbitrary but fixed. Let\par
 \begin{equation*}\displayfit{.994}{%
 W_*\asymp b^{-1}e^{2\pi b}(\log b)^{D_0},\qquad
 \tfrac12 b^2\le n/W_*\le b^2+C_{\rm band} b,\qquad n=2M+\ell,\quad \ell=0,1 .
 }\end{equation*}
-在有序室 $0<X_1<\cdots<X_n<W$ 用 Lebesgue 测度，单色空间为 $V=\mathbb C^3$。令\par
+On the ordered chamber $0<X_1<\cdots<X_n<W$ we use Lebesgue measure, and the one-particle color space is $V=\mathbb C^3$. Put\par
 \begin{equation*}\displayfit{.994}{%
 s=3^{-1/2}\sum_{a=1}^3 e_a\otimes e_a,\quad K_0=3ss^\dagger,\qquad
 H_c=-\sum_t\partial_t^2+2c\sum_{r<t}\delta(X_t-X_r)(2I-K_0)_{rt}.
 }\end{equation*}
-取玻色周期边界。$T_n$ 是 §P.1.1 定义的 $\mathcal M=(U(1)\times S^2)/\mathbb Z_2$ 热环 Gram 核，权 $b^{2n}$，行能 $E_{qj}=(q^2+j(j+1))/2$，$j\in\mathbb Z_{\ge0}$，$q\in\mathbb Z$ 且 $j\equiv q\bmod 2$。用 §P.1.2–3 的以下结论。\par
-\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}$H_c$ 在磁量 $\ell$ 扇区基态简单，可取静态球基 $((e_x+i e_y)/\sqrt2,e_z,(e_x-i e_y)/\sqrt2)$ 下非负。该基底中 $s$ 的三个非零分量为正。\par
-\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}$T_n$ 与 $H_1$ 交换，在上述基态线上给 $\|T_n\|$。共同相位扭角 $\zeta$ 时仍交换，核的热标签权乘 $e^{i\zeta q}$，边界条件乘 $e^{i\zeta}$，共轭到周期域的扭角核解析。\par
-本附录沿用 §P.2 的卷积记号\par
+We take periodic bosonic boundary conditions. $T_n$ is the heat-loop Gram kernel on $\mathcal M=(U(1)\times S^2)/\mathbb Z_2$ defined in §P.1.1, with weight $b^{2n}$ and row energy $E_{qj}=(q^2+j(j+1))/2$, where $j\in\mathbb Z_{\ge0}$, $q\in\mathbb Z$ and $j\equiv q\bmod 2$. We use the following conclusions of §P.1.2–3.\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}The ground state of $H_c$ in the sector of magnetization $\ell$ is simple and can be taken nonnegative in the static spherical basis $((e_x+i e_y)/\sqrt2,e_z,(e_x-i e_y)/\sqrt2)$. In this basis the three nonzero components of $s$ are positive.\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}$T_n$ commutes with $H_1$ and attains $\|T_n\|$ on the above ground-state line. With a common phase twist $\zeta$ the operators still commute, the heat-label weight of the kernel is multiplied by $e^{i\zeta q}$, the boundary condition is multiplied by $e^{i\zeta}$, and the twisted kernel conjugated to the periodic domain is analytic.\par
+This appendix keeps the convolution notation of §P.2,\par
 \begin{equation*}\displayfit{.994}{%
 P_a(x)=\frac a{\pi(x^2+a^2)},\quad K=P_3+P_2-P_1,\quad D=I-K,\quad
 S=(2\cosh\pi x)^{-1},\quad H=P_{1/2}-P_{5/2}=DS .
 }\end{equation*}
-对端点 $A\ge0$，$i,o$ 分别截取 $(-A,A)$ 和补集。令 $\rho_A=1/\pi+K(\rho_A)_i$，$N(A)=\int(\rho_A)_i$。由 §P.2.1、§P.2.4 得以下界，常数统一。\par
+For an endpoint $A\ge0$, the subscripts $i,o$ denote restriction to $(-A,A)$ and to its complement, respectively. Let $\rho_A=1/\pi+K(\rho_A)_i$ and $N(A)=\int(\rho_A)_i$. By §P.2.1 and §P.2.4 we have the following bounds with uniform constants.\par
 \begin{equation*}\displayfit{.994}{%
 \begin{gathered}
 D_i\ge c_0/(1+A),\qquad c_0\le\rho_A\le C(1+A),\qquad
@@ -28,62 +28,62 @@ N'(A)=2\pi\rho_A(A)^2,\qquad
 N'(A)\asymp 1+A .
 \end{gathered}
 }\end{equation*}
-取 $p(x)=4\log b-\log((x^2+1)(x^2+4))$，$f(x)=\log(b^2/(x^2+9/4))$。按 §P.2.1、§P.2.4–5 用 $\epsilon=p+K\epsilon_i,\ \epsilon(B_*)=0$ 选端点 $B_*$。$\epsilon$ 内正外负，$\|\epsilon'\|_\infty\le C$，\par
+Take $p(x)=4\log b-\log((x^2+1)(x^2+4))$ and $f(x)=\log(b^2/(x^2+9/4))$. Following §P.2.1 and §P.2.4–5, choose the endpoint $B_*$ through $\epsilon=p+K\epsilon_i,\ \epsilon(B_*)=0$. The function $\epsilon$ is positive inside and negative outside, $\|\epsilon'\|_\infty\le C$, and\par
 \begin{equation*}\displayfit{.994}{%
 B_*\sim 2b,\quad e^{-\pi B_*}\asymp b^{3/2}e^{-2\pi b},\quad
 2N(B_*)=b^2+O(b),\quad m_*=(H*\epsilon_i)(0)-f(0)\sim128\pi b e^{-2\pi b}.
 }\end{equation*}
-\textbf{有限周长定理。} 记 $\tau_\ell=\max_{n\equiv\ell\,({\rm mod}\,2)}\|T_n\|$，定义中 $n$ 遍历全部非负整数，周长为 $W_*$。任取上列带内的 $n$，在 $W=W_*$ 有实中心 $u_a$ 为下文 (4) 的解，并有\par
+\textbf{Finite-circumference theorem.} Write $\tau_\ell=\max_{n\equiv\ell\,({\rm mod}\,2)}\|T_n\|$, where $n$ runs over all nonnegative integers and the circumference is $W_*$. For every $n$ in the above band there are, at $W=W_*$, real centers $u_a$ solving (4) below, and\par
 \begin{equation*}\displayfit{.855}{%
 \log\|T_n\|=\sum_{a=1}^M p(u_a)+\ell f(0)+O_L(W^{-L})
-\qquad\text{对每个固定 }L>0.
+\qquad\text{for every fixed }L>0.
 }\tag{1}\end{equation*}
-取 $C_{\rm band}$ 足够大，则两个奇偶扇区的全部最大点都在此带内。置 $\mathcal P(b)=\pi^{-1}\int_{-B_*}^{B_*}\epsilon$。有\par
+If $C_{\rm band}$ is taken sufficiently large, then all maximizers of both parity sectors lie in this band. Put $\mathcal P(b)=\pi^{-1}\int_{-B_*}^{B_*}\epsilon$. Then\par
 \begin{equation*}\displayfit{.994}{%
 \log\tau_\ell=W_*\mathcal P(b)-\ell m_*+O(W_*^{-1}),\qquad
 \log\tau_0-\log\tau_1\sim128\pi b e^{-2\pi b}.
 }\end{equation*}
-除识别基态的固定 $n$ 大圆极限，误差均在粒子带上一致。下文 $P(b)$ 表示可逐次放大的固定多项式界。$c_0,C$ 表示正常数，$c$ 留作接触强度。由于 §P.1.1 的正迹分解，$\tau_\ell$ 同时是 $\sum_{n\equiv\ell\ {\rm mod}\,2}\operatorname{Tr}T_n^h$ 的最大本征值底数。事实上该和介于 $\tau_\ell^h$ 与 $\tau_\ell^{h-1}Z_{\rm row} e^{b^2 W_*}$ 之间。\par
-\section*{\color{ink}S.1　直线谱与强耦合基态判据}
-\subsection*{\color{ink}S.1.1　交换与可去超平面}
-先在直线有序室 $X_1<\cdots<X_n$ 讨论。其闭型取自 §P.1.2 的全标号定义，将圆周换成直线。沿接触面，反对称迹为零，法向导数的对称投影满足\par
+Except for the large-circle limit at fixed $n$ used to identify the ground state, all errors are uniform over the particle band. Below, $P(b)$ denotes a fixed polynomial bound that may be enlarged from one occurrence to the next. $c_0,C$ denote positive constants, and $c$ is reserved for the contact strength. By the positive trace decomposition of §P.1.1, $\tau_\ell$ is also the base given by the largest eigenvalue in $\sum_{n\equiv\ell\ {\rm mod}\,2}\operatorname{Tr}T_n^h$. Indeed, this sum lies between $\tau_\ell^h$ and $\tau_\ell^{h-1}Z_{\rm row} e^{b^2 W_*}$.\par
+\section*{\color{ink}S.1 The spectrum on the line and the strong-coupling ground-state criterion}
+\subsection*{\color{ink}S.1.1 Exchange and removable hyperplanes}
+We first work in the ordered chamber $X_1<\cdots<X_n$ on the line. The closed quadratic form is taken from the fully labeled definition in §P.1.2, with the circle replaced by the line. Along a contact face the antisymmetric trace vanishes, and the symmetric projection of the normal derivative satisfies\par
 \begin{equation*}\displayfit{.994}{%
 \tfrac{I+P}{2}(\partial_{a+1}-\partial_a)\psi
 =c(2I-K_0)\psi .
 }\end{equation*}
-这里 $P$ 对调相邻颜色。事实上反对称分量在反射到邻室时为奇，只有对称分量的法向导数产生跳跃。取差坐标 $X_{a+1}-X_a$，法向动能为 $-2\partial_{\rm diff}^2$，跨面后差导数跳跃为 $c(2I-K_0)\psi$。因而分室光滑、在这些面及无穷远可分部积分的波只要满足上述条件和体内方程，就满足弱方程。若当前相邻左右动量差为 $x$，置 $t=x/(ic)$。代入 $e^{i\sum k_aX_a}$ 及其相邻互换项得交换后系数等于下式乘原系数\par
+Here $P$ exchanges the adjacent colors. Indeed, the antisymmetric component is odd under reflection into the neighboring chamber, so only the normal derivative of the symmetric component has a jump. In the difference coordinate $X_{a+1}-X_a$ the normal kinetic energy is $-2\partial_{\rm diff}^2$, and the difference derivative jumps by $c(2I-K_0)\psi$ across the face. Hence a wave that is smooth in each chamber and can be integrated by parts at these faces and at infinity satisfies the weak equation as soon as it satisfies the above condition and the equation in the interior. If the current adjacent momenta, left minus right, differ by $x$, put $t=x/(ic)$. Substituting $e^{i\sum k_aX_a}$ and its adjacent exchange term shows that the coefficient after the exchange equals the following expression times the original coefficient\par
 \begin{equation*}\displayfit{.994}{%
 \check R(t)=\frac{tP-2I}{t+2}+\frac{2tK_0}{(t-1)(t+2)} .
 }\end{equation*}
-$P$ 是两色交换。总自旋 $2,1,0$ 上系数依次为 $(t-2)/(t+2),-1,(t+1)/(t-1)$。于是 $\check R(t)\check R(-t)=I$。\par
-\textbf{辫关系的证明。} 同时建立下文需要的站点交换式。令 $(S_a)_{bc}=-i\varepsilon_{abc}$ 为自旋一矩阵，$\boldsymbol\sigma$ 为 Pauli 矩阵。用 $c$ 为动量单位，设 $N_r(w)=wI-i\boldsymbol\sigma\cdot S^{(r)}$。记 $X=x/c$，则\par
+$P$ is the exchange of the two colors. On total spin $2,1,0$ the coefficients are, in order, $(t-2)/(t+2),-1,(t+1)/(t-1)$. Hence $\check R(t)\check R(-t)=I$.\par
+\textbf{Proof of the braid relation.} We establish at the same time the site exchange relation needed below. Let $(S_a)_{bc}=-i\varepsilon_{abc}$ be the spin-one matrices and $\boldsymbol\sigma$ the Pauli matrices. Using $c$ as the unit of momentum, set $N_r(w)=wI-i\boldsymbol\sigma\cdot S^{(r)}$. With $X=x/c$ we have\par
 \begin{equation*}\displayfit{.994}{%
 \check R(X/i)N_2(w+X)N_1(w)
 =N_2(w)N_1(w+X)\check R(X/i).
 }\end{equation*}
-为证此式，令 $Y=S^{(1)}\cdot S^{(2)}$，$D_s=S^{(1)}-S^{(2)}$。中间两矩阵乘积的 Pauli 标量部均为 $w(w+X)-Y$，向量部为\par
+To prove this identity, let $Y=S^{(1)}\cdot S^{(2)}$ and $D_s=S^{(1)}-S^{(2)}$. In both products of the two middle matrices the Pauli scalar part is $w(w+X)-Y$, and the vector part is\par
 \begin{equation*}\displayfit{.994}{%
 -i(w+X/2)(S^{(1)}+S^{(2)})+
 \tfrac12(\mp iX D_s+[Y,D_s]),
 }\end{equation*}
-上号对应左边，因 $[Y,D_s]=2i S^{(1)}\times S^{(2)}$。总自旋与 $Y$ 均同 $\check R$ 交换。$D_s$ 只连交换奇偶相反的两块。由 $Y$ 在 $J=2,1,0$ 上的值 $y_J=1,-1,-2$，余下等式正是\par
+with the upper sign for the left-hand side, since $[Y,D_s]=2i S^{(1)}\times S^{(2)}$. Both the total spin and $Y$ commute with $\check R$. The operator $D_s$ connects only two blocks of opposite exchange parity. From the values $y_J=1,-1,-2$ of $Y$ on $J=2,1,0$, the remaining identities are exactly\par
 \begin{equation*}\displayfit{.994}{%
 \check R_{J'}(t)(t+y_{J'}-y_J)
 =\check R_J(t)(-t+y_{J'}-y_J),\quad
 (J',J)=(2,1),(0,1)
 }\end{equation*}
-及其反向，逐项代入成立。\par
-这也证明三站的两个相邻交换词 $121,212$ 相等。它们都将 $\prod_{r=3}^1N_r(z-k_r/c)$ 交织到反序站点动量的乘积，且在全上态上作用为相同标量，因为每对恰交换一次。令 $B(z)$ 为此乘积的右上元。取 $k_a/c=R d_a$，$d_a$ 实且互异。当 $R\to\infty$，\par
+and their reverses, which hold by direct substitution.\par
+This also proves that the two adjacent exchange words $121,212$ on three sites are equal. Both intertwine $\prod_{r=3}^1N_r(z-k_r/c)$ with the product in which the site momenta are in reversed order, and they act on the all-up state as the same scalar, because each pair is exchanged exactly once. Let $B(z)$ be the upper right entry of this product. Take $k_a/c=R d_a$ with $d_a$ real and distinct. As $R\to\infty$,\par
 \begin{equation*}\displayfit{.994}{%
 B(k_a/c)\big/\prod_{r\ne a}((k_a-k_r)/c)\ \longrightarrow\ -iS_a^- .
 }\end{equation*}
-每个归一化元按固定次序取零、一次或二次幂，相乘作用于全上态，极限得到自旋一的整组张量基乘非零常数。故一般参数下这些向量张成全空间。交织及全上态相等推出两词在此组上相等，再由有理性延拓。结合不相交交换对易和 $\check R(t)\check R(-t)=I$，得到任一排序的系数与所选交换词无关。\par
-配对块 $AB$ 初始动量 $u-ic/2,u+ic/2$，颜色 $s$，称低、高。可把对内逆序的交换放在第一步，该项因 $\check R(-1)s=0$ 消失。$t$ 现指左、右块中心之差除 $ic$。三体 $ABC$，$C$ 为单体。四体 $ABCD$，$CD$ 为另一对。用 $e=s_{12}s_{34},g=s_{14}s_{23},h=s_{13}s_{24}$ 表示向量，三体时去掉第 4 位并把它的伙伴换成单体颜色。整块交换标量为\par
+Take the zeroth, first or second power of each normalized element in a fixed order and apply the product to the all-up state. The limits give the whole spin-one tensor basis up to nonzero constants. Hence for generic parameters these vectors span the entire space. The intertwining and the equality on the all-up state imply that the two words agree on this family, and rationality then extends the equality. Together with the commutation of disjoint exchanges and $\check R(t)\check R(-t)=I$, this shows that the coefficient of any ordering is independent of the chosen exchange word.\par
+A pair block $AB$ has initial momenta $u-ic/2,u+ic/2$ and color $s$. We call its members lower and higher. The exchange that reverses the order within the pair can be placed at the first step, and that term vanishes because $\check R(-1)s=0$. Now $t$ denotes the difference of the centers of the left and right blocks divided by $ic$. In the three-body case $ABC$, $C$ is an unpaired particle. In the four-body case $ABCD$, $CD$ is another pair. We denote vectors by $e=s_{12}s_{34},g=s_{14}s_{23},h=s_{13}s_{24}$, and in the three-body case we delete position 4 and replace its partner by the color of the unpaired particle. The block exchange scalars are\par
 \begin{equation*}\displayfit{.994}{%
 S_{21}=\frac{(2t-5)(2t+1)}{(2t-1)(2t+5)},\qquad
 S_{22}=\frac{(t-3)(t-2)(t+1)}{(t-1)(t+2)(t+3)}.
 }\end{equation*}
-乘局部矩阵所得全表为\par
+Multiplying the local matrices gives the full table\par
 \begin{equation*}\displayfit{.994}{%
 \begin{array}{c|l}
 ABC &e\\
@@ -96,135 +96,135 @@ CADB & (t-2)(t+1)(2e/(t-1)-2g/t+h)/((t+2)(t+3))\\
 CDAB &S_{22}e
 \end{array}
 }\end{equation*}
-表可用三列向量直接复算。$P_{12}$ 对调 $g,h$，$P_{23}$ 对调 $e,h$，$K_{0,12}$ 将三列分别送到 $3e,e,e$，$K_{0,23}$ 送到 $g,3g,g$。四体的末两槽按首两槽同算。先从初行交换 $B,C$，参数为三体的 $t+1/2$ 或四体的 $t+1$。再交换 $A,C$，参数分别为 $t-1/2,t$。四体还可交换 $B,D$，参数为 $t$，两者均换后交换 $A,D$，参数为 $t-1$。单体在左时反射槽位并将所有动量取负，$t$ 仍按初始左减右。实中心之间整块交换均酉。\par
-三体在 $t=1/2$ 后两项留数 $\pm 2g/3$，此时 $C,A$ 同动量，平面相位相同。单体在左的镜像中，单体与高成员同动量。四体在 $t=0$ 四个中间项留数依次为 $(+,-,-,+)2g/3$，$B,D$ 同动量，按首位是 $A$ 或 $C$ 仍分别消去。在 $t=1$，$CADB,CDAB$ 的留数为 $-e/3,e/3$，$A,D$ 同动量，全波中也相消。以下降新中心只用 $0\le\Re t\le1/2$。新对首位指定为低成员的解析伴随在三体只取 $ABC,ACB$，四体只取 $ABCD,ACBD,ACDB$。先在实中心取共轭转置再全纯延拓，系数中的 $t$ 因而换作 $-t$，四体在零的相消仍在所取三项内。故同一闭带内受限伴随也正则。\par
-\textbf{加入任意多个其余载体。} 载体指一个单体或一对。保持低高顺序的和在改变初始载体顺序后，仅右乘相应的整块交换或其逆。事实上先完成整块交换再按新顺序排到各最终排列，由交换词无关性即得。指定新对占据首槽时，始终把新对放在初始首位，仅重排其他载体。\par
-考察任一候选极点超平面的一般点。通过整块移动把涉事两载体放在前面，保持它们的相对次序。移动不使涉事二者互换，故出现的整块矩阵在一般点正则可逆。受限时涉事者含新对便仍以它居首。若只涉及其他载体，则在固定首对之后作同样移动，并以这两载体为一个连续区间、其余为左右两个连续区间。对这些初始区间作如下抛物分解。给定最终次序，在各区间内先依最终出现的顺序排列，再保持各区间内部次序交错插入。分解唯一，因为从最终次序删去其余标签即读出每个内部次序。逆序数是内部逆序数和跨区间逆序数之和，所以此过程可用最短交换词实现。首槽有约束时对应区间的内部次序及最后的交错都固定首槽，正好枚举所有允许项。\par
-固定其他内部次序及交错的槽集，涉事局部表中相消的两项在极点上每槽动量名单一致，交错的后续矩阵因而是同一正则矩阵，平面相位也相同。受限伴随把同一论证转置反序。这样在一般点消除了该超平面的全部极部，包括原展开中可能出现的重因子。有限和通分后分子为整函数，按相应线性因子作局部幂级数除法，低阶系数在超平面稠密开集上消失，故到交点仍消失。逐个除掉各不同因子即得所需闭带内的正则性。\par
-\subsection*{\color{ink}S.1.2　从高轮廓到实直线}
-$l+2m=n$。取 $l$ 个实单体 $k$、$m$ 个实对中心 $u$，将单体保留原色、每对嵌入颜色 $s$，按所定载体顺序作张量积。在 $X$ 处对所有保持低高次序的排列求平面波和，系数按上法生成，记 $E_X^{lm}:V^{\otimes l}\to V^{\otimes n}$。在直线有序室内，热核等于\par
+The table can be recomputed directly with three column vectors. $P_{12}$ exchanges $g,h$, $P_{23}$ exchanges $e,h$, $K_{0,12}$ sends the three columns to $3e,e,e$, respectively, and $K_{0,23}$ sends them to $g,3g,g$. In the four-body case the last two slots are treated like the first two. Starting from the initial row, first exchange $B,C$, with parameter $t+1/2$ in the three-body case or $t+1$ in the four-body case. Then exchange $A,C$, with parameters $t-1/2,t$, respectively. In the four-body case one can also exchange $B,D$ with parameter $t$, and after both of these exchanges exchange $A,D$ with parameter $t-1$. When the unpaired particle is on the left, reflect the slots and negate all momenta, with $t$ still computed as initial left minus right. Between real centers the block exchanges are all unitary.\par
+In the three-body case the last two terms have residues $\pm 2g/3$ at $t=1/2$, where $C,A$ have the same momentum and the plane-wave phases agree. In the mirror image with the unpaired particle on the left, the unpaired particle and the higher member have the same momentum. In the four-body case the residues of the four middle terms at $t=0$ are, in order, $(+,-,-,+)2g/3$. Here $B,D$ have the same momentum, and the terms still cancel separately according to whether the first position is $A$ or $C$. At $t=1$ the residues of $CADB,CDAB$ are $-e/3,e/3$, $A,D$ have the same momentum, and they also cancel in the full wave. In what follows, lowering a new center uses only $0\le\Re t\le1/2$. The analytic adjoint in which the first position of the new pair is prescribed to be the lower member retains only $ABC,ACB$ in the three-body case and only $ABCD,ACBD,ACDB$ in the four-body case. We first take the conjugate transpose at real centers and then continue holomorphically, so $t$ in the coefficients is replaced by $-t$, and the four-body cancellation at zero still takes place within the three retained terms. Hence the restricted adjoint is also regular in the same closed strip.\par
+\textbf{Adding arbitrarily many other carriers.} A carrier means an unpaired particle or a pair. When the initial order of the carriers is changed, the sum preserving the lower-higher order is only multiplied on the right by the corresponding block exchange or its inverse. Indeed, one first completes the block exchanges and then sorts from the new order to each final arrangement, and the claim follows from independence of the exchange word. When a prescribed new pair occupies the first slot, we always keep the new pair in the initial first position and rearrange only the other carriers.\par
+Consider a generic point of any candidate polar hyperplane. By moving blocks, bring the two carriers involved to the front while preserving their relative order. The moves do not exchange these two carriers with each other, so the block matrices that occur are regular and invertible at a generic point. In the restricted case, if the carriers involved include the new pair, it still stays first. If only other carriers are involved, perform the same moves behind the fixed first pair, taking these two carriers as one contiguous interval and the rest as the two contiguous intervals to its left and right. Apply the following parabolic decomposition to these initial intervals. Given a final order, first arrange the labels within each interval in the order in which they finally appear, and then interleave the intervals while preserving the internal order of each. The decomposition is unique, because deleting the other labels from the final order reads off each internal order. The inversion number is the sum of the internal inversion numbers and the number of inversions between intervals, so this procedure can be realized by a shortest exchange word. When the first slot is constrained, both the internal order of the corresponding interval and the final interleaving fix the first slot, and this enumerates exactly all allowed terms.\par
+Fix the other internal orders and the slot sets of the interleaving. The two terms that cancel in the local table involved have the same list of momenta in each slot at the pole. The subsequent matrix of the interleaving is therefore the same regular matrix, and the plane-wave phases also agree. For the restricted adjoint the same argument applies with transposition and reversed order. This removes the entire polar part along the hyperplane at a generic point, including any multiple factors that may occur in the original expansion. After the finite sum is put over a common denominator the numerator is entire. Perform local power-series division by the corresponding linear factor. The low-order coefficients vanish on a dense open subset of the hyperplane and hence also at its intersections with others. Dividing out the distinct factors one at a time gives the required regularity in the closed strip.\par
+\subsection*{\color{ink}S.1.2 From high contours to the real line}
+Let $l+2m=n$. Take $l$ real unpaired particles $k$ and $m$ real pair centers $u$. Keep the original color of each unpaired particle, insert the color $s$ for each pair, and form the tensor product in the prescribed carrier order. At $X$ take the sum of plane waves over all permutations preserving the lower-higher order, with coefficients generated as above, and denote it by $E_X^{lm}:V^{\otimes l}\to V^{\otimes n}$. In the ordered chamber on the line the heat kernel equals\par
 \begin{equation*}\displayfit{.855}{%
 \sum_{l+2m=n}\frac{(2c)^m}{l!m!}
 \int E_X^{lm}(E_Y^{lm})^\dagger\,
 e^{-s_0(\sum k^2+2\sum u^2-mc^2/2)}
 \prod\frac{dk}{2\pi}\prod\frac{du}{2\pi},\qquad s_0>0 .
 }\tag{2}\end{equation*}
-先从 $n$ 个单体的积分出发，在 $X$ 处用 $E_X^{n0}$，在 $Y$ 处只取 $e^{-i\sum k_jY_j}I$，高斯为 $e^{-s_0\sum k_j^2}$。积分线 $\Im k_j=\alpha_j$，取 $\alpha_n=0,\ \alpha_j-\alpha_{j+1}>2c$。热方程和界面条件由构造给出。在 $\Im x>c$ 有\par
+We start from the integral over $n$ unpaired particles, using $E_X^{n0}$ at $X$ and only $e^{-i\sum k_jY_j}I$ at $Y$, with Gaussian $e^{-s_0\sum k_j^2}$. The integration lines are $\Im k_j=\alpha_j$, where $\alpha_n=0,\ \alpha_j-\alpha_{j+1}>2c$. The heat equation and the interface conditions hold by construction. For $\Im x>c$ we have\par
 \begin{equation*}\displayfit{.994}{%
 \check R(x/(ic))=P+\int_0^\infty e^{ixu}
 (2ce^{cu}\Pi_0-4ce^{-2cu}\Pi_2)\,du ,
 }\end{equation*}
-$\Pi_J$ 为自旋 $J$ 投影。每次倒置 $i<j$ 引入 $u_{ij}\ge0$，含零原子。令 $p(i)$ 为标签 $i$ 的槽位，$d=\sum u_{ij}(e_i-e_j)$，$z_i=X_{p(i)}+d_i$。积分动量后为实高斯卷积于 $z$。若非恒等置换的首个非固定槽是 $r$，其标签为 $j>r$，则 $z_r\ge X_{p(r)}> X_r\ge z_j$。对支撑于室内紧集的初值，$z$ 到其支撑有一致正距离。又有\par
+where $\Pi_J$ is the projection onto spin $J$. Each inversion of $i<j$ introduces a variable $u_{ij}\ge0$, including an atom at zero. Let $p(i)$ be the slot of label $i$, $d=\sum u_{ij}(e_i-e_j)$ and $z_i=X_{p(i)}+d_i$. Integrating over the momenta gives a real Gaussian convolution at $z$. If the first slot not fixed by a nonidentity permutation is $r$ and its label is $j>r$, then $z_r\ge X_{p(r)}> X_r\ge z_j$. For initial data supported in a compact subset of the chamber, $z$ is at a uniform positive distance from the support. Moreover,\par
 \begin{equation*}\displayfit{.994}{%
 \sum u_{ij}\le-\sum i d_i\le C_n|d|,\qquad
 \sum_i X_{p(i)}d_i=\sum u_{ij}(X_{p(i)}-X_{p(j)})\ge0 .
 }\end{equation*}
-因而 $|z|^2\ge |X|^2+|d|^2$。在 $|z|$ 有界处用前述正距离，在 $|z|$ 足够大处再用 $|z-Y|\ge |z|/2$，可把非恒等项控制为 $C s_0^{-n/2}e^{-\delta/s_0}$ 乘可积的 $X,u$ 高斯，常数依赖初值、$c,n$。恒等项给标准初值。对 $s_0>0$ 的紧时间段，分部积分、空间及时间微分同由高斯控制。\par
-具体地，对有序室光滑紧支撑初值，高轮廓式给出在每个正紧时间段上连续可微的 $L^2$ 向量，且各室内二阶空间导数在 $L^2$ 中。可先用绝对收敛交换高轮廓高斯与半线积分，因每个逆序都有 $\alpha_i-\alpha_j>2c$。作完实高斯变换，有限阶微分只多出可被高斯吸收的多项式。故上述界延伸到各闭面。反对称迹为零给同时置换延拓后的 $H^1$ 正则性，逐室分部积分时接触面的导数跳跃由 §S.1.1 的投影方程抵消，面交集有面测度零。无穷远用截断再由高斯界去掉。于是对所有 $H^1$ 对称测试函数成立闭型弱方程，时间导数在 $L^2$ 中故每个正时刻处于算子域。差坐标的迹估计给闭型下界 $-C_{n,c}$。两个同初值热解的差 $v$ 满足 $\partial_{s_0}\|v\|_2^2\le 2C_{n,c}\|v\|_2^2$，从正时刻积分再由初值极限得唯一。高轮廓式遂等于热半群。\par
-依次降 $\xi_n,\ldots,\xi_1$。保留 $h$ 个高单体时，后缀 $l+2m=n-h$ 的权为 $(2c)^m/(l!m!)$，积分内的空间因子为\par
+Hence $|z|^2\ge |X|^2+|d|^2$. Where $|z|$ is bounded use the positive distance above, and where $|z|$ is sufficiently large use in addition $|z-Y|\ge |z|/2$. The nonidentity terms are thereby bounded by $C s_0^{-n/2}e^{-\delta/s_0}$ times an integrable Gaussian in $X,u$, with constants depending on the initial data and on $c,n$. The identity term gives the standard initial value. On compact time intervals in $s_0>0$, the integrations by parts and the space and time derivatives are likewise controlled by Gaussians.\par
+Specifically, for smooth initial data with compact support in the ordered chamber, the high-contour formula gives on every compact positive time interval a continuously differentiable $L^2$ vector whose second spatial derivatives inside each chamber are in $L^2$. By absolute convergence we may first interchange the high-contour Gaussian and the half-line integrals, since $\alpha_i-\alpha_j>2c$ for every inversion. After the real Gaussian transform is carried out, derivatives of finite order produce only additional polynomials that the Gaussian absorbs. The above bounds therefore extend to the closed faces. Vanishing of the antisymmetric trace gives $H^1$ regularity of the extension by simultaneous permutation. In the chamber-by-chamber integration by parts, the derivative jumps at the contact faces are canceled by the projection equation of §S.1.1, and the intersections of faces have surface measure zero. At infinity, use a cutoff and then remove it by the Gaussian bounds. Hence the weak equation of the closed form holds for all symmetric $H^1$ test functions, and since the time derivative is in $L^2$, the solution lies in the operator domain at every positive time. The trace estimate in the difference coordinates gives the lower bound $-C_{n,c}$ for the closed form. The difference $v$ of two heat solutions with the same initial value satisfies $\partial_{s_0}\|v\|_2^2\le 2C_{n,c}\|v\|_2^2$. Integrating from a positive time and then using the limit at the initial time gives uniqueness. The high-contour formula therefore equals the heat semigroup.\par
+Now lower $\xi_n,\ldots,\xi_1$ in succession. When $h$ unpaired particles remain on high contours, the suffix with $l+2m=n-h$ has weight $(2c)^m/(l!m!)$, and the spatial factor in the integral is\par
 \begin{equation*}\displayfit{.994}{%
 E_X^{h+l,m}(\xi,k,u)\,
 (I_{V^{\otimes h}}\otimes (E_{Y_{h+1:n}}^{lm}(k,u))^\dagger)
 \,e^{-i\sum_{a=1}^h \xi_aY_a}.
 }\end{equation*}
-高斯按实际各动量平方和取。初始次序为高单体再接后缀各整块。伴随的延拓指 $E(\bar z)^\dagger$。实参数下改变后缀初始块序给两边同一个酉交换，乘积不变。由延拓该相等对后续复参数也成立。\par
-\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}$\xi_h$ 降到实轴的部分是新后缀首槽为指定单体的伴随。把新单体放最前即可看出。对新后缀 $l',m'$，旧权是 $l'$ 倍新权，对称化 $l'$ 种选择后各首槽单体得新权。\par
-\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}跨过旧对时，三体镜像表已排除额外留数。跨过旧单体 $p$ 时，只有 $\xi_h=p+ic$ 的极点。将 $p$ 放到旧后缀最前，令 $x=p+ic$。把这两个相邻单体交换的词可从该交换开始，未交换的词没有这条分母。下降给 $-i$ 乘留数 $2ic\,ss^\dagger$，故得到 $2c$ 和 $X$ 侧按 $p,x$ 排列的单态，中心 $u=p+ic/2$。交换后留下的词恰枚举这对保持低高的全部排列，由 §S.1.1 的分解可见。更明确地，在一般点先交换初始相邻二标签会令所余逆序数恰少一。留数后的后续交换作用于 $s$，刚好产生新 $E_X$，输入颜色端还剩 $s^\dagger$。\par
-逐项核对 $Y$ 侧。略去前 $h-1$ 个恒等单体。令 $R_\pi$ 表示旧后缀初始为 $p,\text{其余载体}$ 时，带有其余对颜色嵌入、到达排列 $\pi$ 的交换矩阵。取完 $X$ 侧留数，旧伴随该项的颜色缩并变成\par
+The Gaussian is taken with the sum of the squares of the actual momenta. The initial order consists of the unpaired particles on high contours followed by the blocks of the suffix. The continuation of the adjoint means $E(\bar z)^\dagger$. At real parameters, changing the initial block order of the suffix gives the same unitary exchange on both sides and leaves the product unchanged. By continuation this equality also holds for the later complex parameters.\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}The part in which $\xi_h$ is lowered to the real axis is the adjoint for which the first slot of the new suffix is a prescribed unpaired particle. This is seen by placing the new unpaired particle first. For the new suffix $l',m'$ the old weight is $l'$ times the new weight, and after symmetrizing over the $l'$ choices each unpaired particle in the first slot gets the new weight.\par
+\hangindent=1.3em\noindent\makebox[1.3em][l]{\color{sea}\textbullet}When an old pair is crossed, the mirror image of the three-body table has already excluded extra residues. When an old unpaired particle $p$ is crossed, the only pole is at $\xi_h=p+ic$. Put $p$ at the front of the old suffix and let $x=p+ic$. The words that exchange these two adjacent unpaired particles can begin with that exchange, and words without this exchange do not contain this denominator. Lowering the contour gives $-i$ times the residue $2ic\,ss^\dagger$. We thus obtain $2c$ and, on the $X$ side, a singlet arranged in the order $p,x$ with center $u=p+ic/2$. The words remaining after the exchange enumerate exactly all permutations preserving the lower-higher order of this pair, as is seen from the decomposition of §S.1.1. More explicitly, at a generic point, exchanging the two initially adjacent labels first reduces the remaining inversion number by exactly one. The subsequent exchanges after the residue act on $s$ and produce precisely the new $E_X$, while $s^\dagger$ remains at the input color end.\par
+We check the $Y$ side term by term. Omit the first $h-1$ identity unpaired particles. Let $R_\pi$ denote the exchange matrix, including the color insertions of the other pairs, that reaches the permutation $\pi$ when the old suffix is initially $p,\text{the other carriers}$. After the residue on the $X$ side is taken, the color contraction of this term of the old adjoint becomes\par
 \begin{equation*}\displayfit{.994}{%
 (s^\dagger\otimes I)(I_V\otimes R_\pi^\dagger).
 }\end{equation*}
-新受限波在取伴随前，以新对为首对、低成员固定在 $Y_h$。所有交换均只在后面进行，后缀初始为高成员及原来的其余载体。作解析伴随须先用 $\bar u$ 构造该波再取共轭转置。在 $u=p+ic/2$ 上，$\bar u+ic/2=p$，所以后缀交换及嵌入正是 $R_\pi$。而 $\overline{\bar u-ic/2}=x$，首槽相位就是 $e^{-ixY_h}$。这给出所示同一缩并及全部旧相位。反之从新受限次序删掉固定首槽，余下高成员视作单体，就唯一恢复 $\pi$。这证明伴随端等式，没有调用其余排列或颜色的完备性。\par
-高斯中 $x^2+p^2=2u^2-c^2/2$，$dp=du$。降 $u$ 到实轴，全波及受限伴随所跨条带均经 §S.1.1 检查。旧后缀为 $l'+1,m'-1$，乘旧单体选择数 $l'+1$ 再乘 $2c$ 得新权的 $m'$ 倍，对称化新旧中心后每个首对都得新权。\par
-所有首槽情形互斥且穷尽。未移动的高单体始终离候选极点有正距离，因为它们只在初始次序左侧，差的虚部超过 $2c$，局部正向交换的极点只有 $ic,-2ic$。轮廓移动先取其余动量两两不同，按上法独立计算各留数。初始和终止线无不可去的交叉极点，跨过的单体极点取留数后的式子也是新对的整波乘受限伴随。§S.1.3 的积圆法在有界 $X,Y$ 上给一致界，因而有高斯支配，无须逐个估计未相消的单波。得到 (2)。矩形轮廓的竖边可先固定其余动量再令实部趋于正负无穷，因移线距离固定、涉及该变量的有理因子在大实部有界，竖边被高斯压低。最后由两横边和合并留数式的绝对可积性逐次使用 Fubini。具体地，在一个降线步骤中将其他实参数的重合集暂时删去。对每个需消去的分母超平面，用其定义线性式作局部横坐标。由 §S.1.1，通分分子的横向 Taylor 系数直到分母重数减一均恒为零。除去一个因子后在其余超平面的一般点仍有原消失阶，故在交点不会留下额外极部。在两端横线和取完留数的新中心线上，未消去的分母与这些线有固定间隔。对已消去者用下节的积圆界，得到紧位置集上一致的多项式乘实高斯控制。于是删去的零测参数集可在合并各留数后恢复。\par
-令 $\mathcal F_c$ 的各 $(l,m)$ 分量用 (2) 中的伴随乘 $[(2c)^m/(l!m!)]^{1/2}$ 对位置积分，谱空间取 $dk/(2\pi),du/(2\pi)$ 的乘积测度再直和。移位 $H_c+Mc^2/2$ 后右侧谱变量为\par
+Before the adjoint is taken, the new restricted wave has the new pair as its first pair, with the lower member fixed at $Y_h$. All exchanges take place only behind it, and the suffix initially consists of the higher member and the original other carriers. To form the analytic adjoint one must first construct this wave with $\bar u$ and then take the conjugate transpose. At $u=p+ic/2$ we have $\bar u+ic/2=p$, so the suffix exchanges and insertions are exactly $R_\pi$. Moreover $\overline{\bar u-ic/2}=x$, so the phase of the first slot is $e^{-ixY_h}$. This gives the same contraction as displayed and all the old phases. Conversely, deleting the fixed first slot from the new restricted order and regarding the remaining higher member as an unpaired particle uniquely recovers $\pi$. This proves the identity at the adjoint end without invoking completeness of the other permutations or colors.\par
+In the Gaussian, $x^2+p^2=2u^2-c^2/2$ and $dp=du$. When $u$ is lowered to the real axis, the strips crossed by both the full wave and the restricted adjoint have been checked in §S.1.1. The old suffix is $l'+1,m'-1$. Multiplying by the number $l'+1$ of choices of an old unpaired particle and then by $2c$ gives $m'$ times the new weight, and after symmetrizing the new and old centers each first pair gets the new weight.\par
+The cases for the first slot are mutually exclusive and exhaustive. The unpaired particles on high contours that have not been moved always stay at a positive distance from the candidate poles, because they lie only to the left in the initial order, the imaginary parts of the differences exceed $2c$, and the poles of the local forward exchanges are only $ic,-2ic$. In moving the contours we first take the other momenta pairwise distinct and compute each residue separately as above. There are no nonremovable crossing poles on the initial and final lines, and the expression obtained from the residue at a crossed pole of an unpaired particle is again the full wave of the new pair times the restricted adjoint. The method of product circles in §S.1.3 gives uniform bounds for bounded $X,Y$ and hence Gaussian domination, so there is no need to estimate individual waves before cancellation. This yields (2). For the vertical edges of the rectangular contours, first fix the other momenta and then let the real part tend to plus or minus infinity. Since the distance by which the line is moved is fixed and the rational factors involving this variable are bounded for large real part, the vertical edges are suppressed by the Gaussian. Finally, Fubini's theorem is applied step by step, using absolute integrability of the two horizontal edges and of the combined residue expressions. Specifically, in one lowering step, temporarily remove the coincidence set of the other real parameters. For each denominator hyperplane to be canceled, use its defining linear form as a local transverse coordinate. By §S.1.1, the transverse Taylor coefficients of the numerator over the common denominator vanish identically up to the multiplicity of the denominator minus one. After one factor is divided out, the original order of vanishing persists at generic points of the remaining hyperplanes, so no additional polar part is left at intersections. On the two horizontal lines and on the new center line after the residue has been taken, the denominators that are not canceled are at a fixed separation from these lines. For those that are canceled, the product-circle bound of the next subsection gives control by a polynomial times a real Gaussian, uniformly on compact sets of positions. The removed parameter set of measure zero can therefore be restored after the residues are combined.\par
+Let the $(l,m)$ component of $\mathcal F_c$ be the integral over positions against the adjoint in (2) multiplied by $[(2c)^m/(l!m!)]^{1/2}$. The spectral space is the direct sum with the product measures $dk/(2\pi),du/(2\pi)$. For the shifted operator $H_c+Mc^2/2$ the spectral variable on the right-hand side is\par
 \begin{equation*}\displayfit{.994}{%
 \Lambda=\sum k^2+2\sum u^2+(M-m)c^2/2\ge0.
 }\end{equation*}
-先在紧支撑初值上令 $s_0\downarrow0$，用强连续性及单调收敛得等距，再由稠密性延拓。移位半群范数至多 1，移位型因而非负，用 $(1-e^{-s_0\Lambda})/s_0$ 的极限得到型能量等于 $\int\Lambda|\mathcal F_c\psi|^2$。只需 $\mathcal F_c^*\mathcal F_c=I$。\par
-\subsection*{\color{ink}S.1.3　强耦合极限与正重叠所需的量词}
-固定 $n,W_0$，在圆周 $W_0$ 令 $c\to\infty$。先证实谱变量任意大小时的衰减。按每对占据槽的闭区间并集取连通分量，夹在内的单体归入该分量，外部单体单独成分量。将各分量的槽与载体集合相同的排列分组。每组波矩阵有界于\par
+First let $s_0\downarrow0$ on compactly supported initial data. Strong continuity and monotone convergence give an isometry, which then extends by density. The shifted semigroup has norm at most 1, so the shifted form is nonnegative, and the limit of $(1-e^{-s_0\Lambda})/s_0$ shows that the form energy equals $\int\Lambda|\mathcal F_c\psi|^2$. We need only $\mathcal F_c^*\mathcal F_c=I$.\par
+\subsection*{\color{ink}S.1.3 The strong-coupling limit and the quantifiers needed for positive overlap}
+Fix $n,W_0$ and let $c\to\infty$ on the circle of circumference $W_0$. We first prove decay for real spectral variables of arbitrary size. Take the connected components of the union of the closed intervals between the slots occupied by each pair. An unpaired particle enclosed in a component is assigned to that component, and each outer unpaired particle forms a component of its own. Group together the permutations for which the slot set and the carrier set of every component are the same. The wave matrix of each group is bounded by\par
 \begin{equation*}\displayfit{.855}{%
 C_n\exp\!\left(-c\,\sum_I\operatorname{span}(X_I)/4\right).
 }\tag{3}\end{equation*}
-每项平面因子给 $-c/2$ 乘各对间距总和，该和至少为分量跨度总和。近实轴仅有两中心重合的表观极点。§S.1.1 的四体相消是组内的，因为交换两相等高成员保持两个重叠区间的并集，也保持分量载体。将各动量先除 $c$。在 $\binom n2+1$ 个依次缩小的互不相交闭环带 $[r,100n^2r]$ 中，至少一个没有任何两点距离。以距离 $<r$ 连边聚类，簇径 $\le nr$，簇间距 $>100n^2r$。各变量以原值为心取互异半径 $3nr,6nr,\ldots,3n^2r$ 的积分圆，最大备选半径预先取 $<1/(16n)$。在积圆上所有分母离零有只依赖 $n$ 的下界，单次有理交换在大参数也有界。每分量先提出左端位置的共同相位，实参数处模为一。剩余相位扰动消耗至多 $c\sum_I\operatorname{span}(X_I)/4$。组和正则，故 Cauchy 公式给 (3)。§S.1.2 的轮廓端点估计也可按到分母超平面的距离选择环带，有非零虚偏移时仅须同时考虑有限个带固定偏移的差。若某差模小于 $r$，用两个半径之差作下界，若大于 $100n^2r$，用距离减两半径之和。备选环带数取大于这些差的个数。\par
-用非负光滑、置换对称的平方单位分解 $\sum_\alpha\vartheta_\alpha^2=1$，各支撑内所有点离其指定缝有固定正距离。可取 $n+1$ 个有互不相交小邻域的缝，先作乘积截断再平方归一。局部态沿该缝展开到直线并补零。若 $\|\psi\|=1$ 且移位型能量有固定上界，则 IMS 公式给局部移位型能量之和至多该上界加 $\sum_\alpha\|\,|\nabla\vartheta_\alpha|\psi\|^2=O(1)$。各项非负。这里在避缝区间按起点沿圆周重新排序，颜色同序循环，分室测度不变。接触项的和由平方分解保持，补零不增加接触或边界项。对每个局部态应用 $\mathcal F_c$，舍去 $m<M$ 及任一动量或中心模 $>R$ 的谱系数，平方损失 $O(c^{-2}+R^{-2})$。用 $\mathcal F_c^*$ 重构，限制到有界支撑盒内，损失不增。具体地，局部化的动能交叉项含 $\sum_\alpha\vartheta_\alpha\nabla\vartheta_\alpha=0$。在谱中，所弃两部分分别有 $\Lambda\ge c^2/2$ 或 $\Lambda\ge R^2$，故平方损失界可对有限个局部态求和。\par
-固定 $R$。重叠或夹单体的组至少有 $M+1$ 个受衰减的间隙，因为每含 $p$ 对与 $s'$ 个夹入单体的分量有 $2p+s'-1$ 个内部间隙。由 (3)，相应重构核的 Hilbert–Schmidt 范数平方为 $O_R(c^M c^{-M-1})$。余下均为相邻整块。每个槽分配有坐标图\par
+The plane-wave factor of each term contributes $-c/2$ times the sum of the pair separations, and this sum is at least the sum of the spans of the components. Near the real axis the only apparent poles are those where two centers coincide. The four-body cancellation of §S.1.1 takes place within a group, because exchanging the two equal higher members preserves the union of the two overlapping intervals and also the carriers of the component. First divide all momenta by $c$. Among $\binom n2+1$ successively smaller, mutually disjoint closed annuli $[r,100n^2r]$, at least one contains none of the distances between two points. Form clusters by joining points at distance $<r$. The cluster diameters are $\le nr$ and the distances between clusters are $>100n^2r$. For the variables take integration circles centered at the original values with distinct radii $3nr,6nr,\ldots,3n^2r$, where the largest candidate radius is taken in advance to be $<1/(16n)$. On the product of the circles all denominators are bounded away from zero by a constant depending only on $n$, and a single rational exchange is bounded also for large parameters. For each component first extract the common phase at its left endpoint, which has modulus one at real parameters. The perturbation of the remaining phases costs at most $c\sum_I\operatorname{span}(X_I)/4$. The group sum is regular, so Cauchy's formula gives (3). For the contour endpoint estimates of §S.1.2 one can likewise choose the annulus according to the distances to the denominator hyperplanes. When there are nonzero imaginary offsets, only finitely many differences with fixed offsets need to be considered simultaneously. If the modulus of such a difference is less than $r$, use the difference of the two radii as a lower bound. If it is greater than $100n^2r$, use the distance minus the sum of the two radii. The number of candidate annuli is taken larger than the number of these differences.\par
+Use a nonnegative, smooth, permutation-symmetric quadratic partition of unity $\sum_\alpha\vartheta_\alpha^2=1$ such that on each support all points are at a fixed positive distance from the assigned seam. One can take $n+1$ seams with mutually disjoint small neighborhoods, first form product cutoffs and then normalize the squares. Cut the local state open along its seam, unfold it to the line and extend it by zero. If $\|\psi\|=1$ and the shifted form energy has a fixed upper bound, the IMS formula shows that the sum of the local shifted form energies is at most this upper bound plus $\sum_\alpha\|\,|\nabla\vartheta_\alpha|\psi\|^2=O(1)$. All terms are nonnegative. Here, on the interval avoiding the seam, the points are reordered along the circle from the starting point, the colors are cycled in the same order, and the chamber measure is unchanged. The sum of the contact terms is preserved by the quadratic decomposition, and extension by zero adds no contact or boundary terms. Apply $\mathcal F_c$ to each local state and discard the spectral coefficients with $m<M$ and those for which any momentum or center has modulus $>R$. The loss in squared norm is $O(c^{-2}+R^{-2})$. Reconstruct with $\mathcal F_c^*$ and restrict to the bounded support box, which does not increase the loss. Specifically, the kinetic cross terms of the localization contain $\sum_\alpha\vartheta_\alpha\nabla\vartheta_\alpha=0$. On the spectral side the two discarded parts satisfy $\Lambda\ge c^2/2$ or $\Lambda\ge R^2$, respectively, so the bounds on the squared loss can be summed over the finitely many local states.\par
+Fix $R$. A group with overlaps or enclosed unpaired particles has at least $M+1$ gaps subject to the decay, because a component containing $p$ pairs and $s'$ enclosed unpaired particles has $2p+s'-1$ internal gaps. By (3), the square of the Hilbert–Schmidt norm of the corresponding reconstruction kernel is $O_R(c^M c^{-M-1})$. Everything that remains consists of adjacent blocks. Each slot assignment has the coordinate chart\par
 \begin{equation*}\displayfit{.994}{%
 q_a=(X_r+X_{r+1})/2,\quad z_a=c(X_{r+1}-X_r),
 }\end{equation*}
-并保留可能的单体位置 $v$ 与颜色，函数乘 $c^{-M/2}$。在中心和单体距离均 $>\delta$、$0<z_a<Z$ 的图上，异分配被固定正间距压低，同分配的核法向因子恰为 $e^{-\sum z_a/2}$。$S_{22}(0)=-1,\ S_{21}(0)=1$，故同分配重构核在各图 Hilbert–Schmidt 收敛。确实，$M$ 个间隙的 Jacobian 为 $c^{-M}$，核中的 $(2c)^{M/2}$ 与图上的 $c^{-M/2}$ 抵消至固定因子。固定谱盒和位置图上由 (3) 可用常量乘 $e^{-\sum z_a/4}$ 控制，平方可积。若图核为 $A_c\to A$ 且谱系数 $v_c\rightharpoonup v$，则 $\|(A_c-A)v_c\|\le\|A_c-A\|_{\rm HS}\sup_c\|v_c\|\to0$，紧性又给 $Av_c\to Av$，得到图中强收敛。固定 $R$ 时同分配核在中心坐标一致有界，法向有上述指数衰减，排除的碰撞邻域及长法向的平方损失为 $O_R(\delta+e^{-Z})$。图在固定 $\delta,Z$ 时最终互斥。先按整数 $R,Z$ 和趋零的正有理 $\delta$ 取共同对角子列再令 $R$ 增大，由舍弃谱系数的一致界知各图极限存在且形如\par
+together with the positions $v$ and colors of any unpaired particle, and the function is multiplied by $c^{-M/2}$. On the chart where the distances between centers and unpaired particles are all $>\delta$ and $0<z_a<Z$, different assignments are suppressed by the fixed positive separation, and the normal factor of the kernel for the same assignment is exactly $e^{-\sum z_a/2}$. Since $S_{22}(0)=-1,\ S_{21}(0)=1$, the reconstruction kernels for the same assignment converge in Hilbert–Schmidt norm on each chart. Indeed, the Jacobian of the $M$ gaps is $c^{-M}$, and the factor $(2c)^{M/2}$ in the kernel cancels the factor $c^{-M/2}$ on the chart up to a fixed factor. On a fixed spectral box and position chart, (3) gives control by a constant times $e^{-\sum z_a/4}$, which is square integrable. If the chart kernels satisfy $A_c\to A$ and the spectral coefficients satisfy $v_c\rightharpoonup v$, then $\|(A_c-A)v_c\|\le\|A_c-A\|_{\rm HS}\sup_c\|v_c\|\to0$, and compactness gives $Av_c\to Av$, so we obtain strong convergence in the chart. For fixed $R$, the kernels for the same assignment are uniformly bounded in the center coordinates and have the above exponential decay in the normal direction. The squared loss from the excluded collision neighborhoods and from long normal coordinates is therefore $O_R(\delta+e^{-Z})$. For fixed $\delta,Z$ the charts are eventually mutually exclusive. First take a common diagonal subsequence over integers $R,Z$ and positive rational $\delta$ tending to zero, and then let $R$ increase. By the uniform bound on the discarded spectral coefficients, the limit on each chart exists and has the form\par
 \begin{equation*}\displayfit{.994}{%
 f_{\alpha,p}(q,v)\exp(-\sum z_a/2)\bigotimes_{a=1}^M s_a .
 }\end{equation*}
-为说明总质量与内积的结论，令 $J_{\alpha,p,\delta,Z}$ 为上述位置图上的限制、变量代换及 $c^{-M/2}$ 乘法，图 $p$ 标明相邻对占用的槽。各中心有序，取到区间端点的距离也大于 $\delta$，为此额外舍去的重构核平方至多 $O_R(\delta)$。图的每个有界谱核在固定盒上逐点收敛且绝对值有与 $c$ 无关的上界，故弱收敛的谱向量经这些核后强收敛。各图之间间距条件令同一 $\alpha$ 的图最终互斥，故合并图算子是压缩。对原局部态和谱截断重构态应用它们，合并后的范数差至多 $C(c^{-1}+R^{-1})$。因而在任一固定图上，所有截断极限随着 $R\to\infty$ 构成 Cauchy 列，未截断态也强收敛。相嵌图的限制彼此相容，极限仍有上式的法向因子和固定单态颜色。图外范数的上极限至多\par
+To explain the conclusions on total mass and inner products, let $J_{\alpha,p,\delta,Z}$ be the restriction to the above position chart, the change of variables and multiplication by $c^{-M/2}$, where the chart index $p$ specifies the slots occupied by the adjacent pairs. The centers are ordered, and we require their distances to the endpoints of the interval also to be greater than $\delta$. The square of the reconstruction kernel additionally discarded for this purpose is at most $O_R(\delta)$. Each bounded spectral kernel on a chart converges pointwise on a fixed box and is bounded in absolute value independently of $c$, so weakly convergent spectral vectors become strongly convergent after application of these kernels. The separation conditions between the charts make the charts for the same $\alpha$ eventually mutually exclusive, so the combined chart operator is a contraction. Apply these operators to the original local states and to the reconstructed states with spectral cutoff. The combined results differ in norm by at most $C(c^{-1}+R^{-1})$. Hence on any fixed chart all the cutoff limits form a Cauchy sequence as $R\to\infty$, and the states without cutoff also converge strongly. The restrictions to nested charts are compatible, and the limits still have the normal factor and the fixed singlet colors of the above formula. The limit superior of the norm outside the charts is at most\par
 \begin{equation*}\displayfit{.994}{%
 C/R+C_R(\delta+e^{-Z})^{1/2},
 }\end{equation*}
-由截断尾、重叠组估计与各相邻分配在自身图外的核平方界得到。先选大 $R$，再取小 $\delta$、大 $Z$，合并所有 $\alpha,p$ 的极限平方范数之和即为 $1$，因 $\sum_\alpha\vartheta_\alpha^2=1$。同理用 Cauchy–Schwarz 得到两列间的内积也被保全。$\vartheta_\alpha(q,0,v)=0$ 处没有局部极限质量，因为固定 $Z$ 上原截断与其中心值之差为 $O_Z(1/c)$，未截断态范数为 1。\par
-若磁量 $\ell$ 的归一化本征支移位能量有上界，并且同一相位调整后，\textbf{每张图上每一个子列极限}在 $\vartheta_\alpha(q,0,v)>0$ 处的中心系数几乎处处严格正，单体为 $+$，则大 $c$ 时这支必是基态。由变分原理和 §P.1.2，真基态也有同样的能量上界且可选非负。若有无界序列不是基态，两列正交，取共同收敛子列。真基态极限有总范数 1，单态及可能的 $+$ 固定，故其非负中心系数与给定支的中心系数内积之和严格正，矛盾。仅在那些没有整体消失的图上要求正尚不足够。\par
-\section*{\color{ink}S.2　实中心与真根}
-\subsection*{\color{ink}S.2.1　随周长延拓的实中心方程}
-令 $e_a(x)=(x+ia)/(x-ia),\ r=1/e_1$，$W\ge W_*$ 保持 $n$ 不变，接触常数 1。引入下列方程，§S.3 将从头验证它们给出的波及边界条件\par
+by the tails of the cutoff, the estimate for overlapping groups and the bounds on the squared kernels of the adjacent assignments outside their own charts. First choose $R$ large and then $\delta$ small and $Z$ large. The sum of the squared norms of the limits over all $\alpha,p$ is then $1$, because $\sum_\alpha\vartheta_\alpha^2=1$. In the same way, the Cauchy–Schwarz inequality shows that the inner product of two sequences is also preserved. There is no local limiting mass where $\vartheta_\alpha(q,0,v)=0$, because for fixed $Z$ the original cutoff differs from its value at the centers by $O_Z(1/c)$ and the state without cutoff has norm 1.\par
+Suppose that the normalized eigenbranch of magnetization $\ell$ has shifted energy bounded above and that, after one common phase adjustment, the center coefficient of \textbf{every subsequential limit on every chart} is strictly positive almost everywhere where $\vartheta_\alpha(q,0,v)>0$, with the unpaired particle in state $+$. Then for large $c$ this branch must be the ground state. By the variational principle and §P.1.2, the true ground state has the same upper energy bound and can be chosen nonnegative. If along an unbounded sequence the branch is not the ground state, the two sequences are orthogonal, and we take a common convergent subsequence. The limit of the true ground states has total norm 1, and its singlets and the possible $+$ are fixed. Hence the sum of the inner products of its nonnegative center coefficients with those of the given branch is strictly positive, a contradiction. It is not enough to require positivity only on those charts where the limit does not vanish identically.\par
+\section*{\color{ink}S.2 Real centers and actual roots}
+\subsection*{\color{ink}S.2.1 The real center equations continued in the circumference}
+Let $e_a(x)=(x+ia)/(x-ia),\ r=1/e_1$, let $W\ge W_*$ with $n$ kept fixed, and set the contact constant to 1. We introduce the following equations. In §S.3 we verify from scratch the wave they give and its boundary conditions.\par
 \begin{equation*}\displayfit{.994}{%
 e^{ik_j W}=\prod_{t\ne j}e_2(k_j-k_t)\prod_s r(k_j-\lambda_s),\qquad
 \prod_t r(\lambda_s-k_t)=\prod_{d\ne s}r(\lambda_s-\lambda_d).
 }\end{equation*}
-共 $n$ 个 $k$，$2M$ 个 $\lambda$。先以每组 $k_\pm=\lambda_\pm=u\pm i/2$ 作形式值，奇数时另有 $k=v$。同组动量两式相乘，先用两辅助式除去内部碰撞再代入。外组的两辅助比为 1，因外组两种形式名单相同。两动量外比乘积为 $e_3 e_2/e_1$，由 $e_a(x+i)e_a(x-i)=e_{a+1}(x)e_{a-1}(x)$ 和 $e_0=1$ 得到。单体则合出 $e_{5/2}e_{3/2}/(e_{1/2}e_{3/2})=e_{5/2}/e_{1/2}$。单体自己的动量式也对每个外组给出此比。用 $e_a(x)=-\exp(-2i\arctan(x/a))$，从 $M-1$ 个外组的负号得到量子数平移。取 $\Theta(0)=\Phi(0)=0,\ \Theta'=K,\ \Phi'=H$，得\par
+There are $n$ variables $k$ and $2M$ variables $\lambda$. First take for each group the formal values $k_\pm=\lambda_\pm=u\pm i/2$, and in the odd case also $k=v$. Multiply the two momentum equations of the same group, and use the two auxiliary equations to remove the internal collisions before substituting. The two auxiliary ratios with an outer group are 1, because the two formal lists of the outer group coincide. The product of the two momentum ratios with an outer group is $e_3 e_2/e_1$, obtained from $e_a(x+i)e_a(x-i)=e_{a+1}(x)e_{a-1}(x)$ and $e_0=1$. The unpaired particle contributes in total $e_{5/2}e_{3/2}/(e_{1/2}e_{3/2})=e_{5/2}/e_{1/2}$. The momentum equation of the unpaired particle itself also gives this ratio for each outer group. Using $e_a(x)=-\exp(-2i\arctan(x/a))$, the minus signs of the $M-1$ outer groups give the shift of the quantum numbers. With $\Theta(0)=\Phi(0)=0,\ \Theta'=K,\ \Phi'=H$, we obtain\par
 \begin{equation*}\displayfit{.855}{%
 Z(x)=x/\pi+W^{-1}\sum_t\Theta(x-u_t)-\ell W^{-1}\Phi(x-v),\quad
 Z(u_a)=(a-(M+1)/2)/W,\quad Wv=2\pi\sum_t\Phi(v-u_t).
 }\tag{4}\end{equation*}
-末式仅在 $\ell=1$ 使用。选反射对称分支，$v=0$。\par
-定义全线 $h_A=H+K(h_A)_i$。由 $H=DS$，\par
-$(h_A)_i=S_i-D_i^{-1}(KS_o)_i$，故 $\|h_A\|_1+\|h_A\|_\infty\le C$。这里内部的逆、区间长度至多损失多项式，$S_o$ 指数小，全线再用卷积。记 $d_A=\rho_A-\ell h_A/W$。取 $A\ge0$ 使 $\int_{-A}^A d_A=M/W$。在 $[0,C'(1+b)]$ 上，空间与端点的任意固定阶导数都至多 $P(b)$。空间微分直接作用于有理卷积核，端点微分产生两边界值乘平移核，再用 $D_i^{-1}$。在零端点亦可重参数到固定区间。取 $C'$ 充分大，$N'\asymp1+A$ 保证该区间末端总质量大于 $M/W$，初端质量为零。质量导数为 $N'+O(P(b)/W)$，故区间内存在唯一这样的 $A$，且 $d_A\ge c_0/2$。由 $2N(B_*)=b^2+O(b)$，射线上均有 $A\le B_*+O(1)$，在 $W_*\le W\le W_*+1$ 又由 $N(A)\le CA(1+A)$ 和粒子带下界知 $A\ge c_1 b$。\par
-按 $s=\int_0^x d_A(y)\,dy$ 取宽 $1/W$ 的胞元，中点对应 $\bar u_a$。复合中点公式给 (4) 残差 $O(P(b)/W^2)$，因为质量区间长度、逆函数导数都至多 $P(b)$，积分版本的 $Z$ 在零点为零、导数恰为 $d_A$。同理 $Z'_{\bar u}=d_A+O(P(b)/W^2)$ 在全线成立，任取固定阶空间导数也成立。在 $v$ 固定为零时，对所有中心同时微分，中心雅可比为\par
+The last equation is used only when $\ell=1$. We choose the reflection-symmetric branch, for which $v=0$.\par
+Define $h_A=H+K(h_A)_i$ on the whole line. From $H=DS$ we get\par
+$(h_A)_i=S_i-D_i^{-1}(KS_o)_i$, hence $\|h_A\|_1+\|h_A\|_\infty\le C$. Here the interior inverse and the interval length cost at most a polynomial, $S_o$ is exponentially small, and on the whole line we then use the convolution. Put $d_A=\rho_A-\ell h_A/W$. Choose $A\ge0$ so that $\int_{-A}^A d_A=M/W$. On $[0,C'(1+b)]$ the derivatives in space and in the endpoint of any fixed order are at most $P(b)$. Spatial derivatives act directly on the rational convolution kernels, while an endpoint derivative produces the two boundary values times translated kernels, after which one applies $D_i^{-1}$. At the zero endpoint one can also reparametrize to a fixed interval. Take $C'$ sufficiently large. Then $N'\asymp1+A$ ensures that the total mass at the upper end of this interval is greater than $M/W$, while the mass at the initial end is zero. The derivative of the mass is $N'+O(P(b)/W)$, so there is a unique such $A$ in the interval, and $d_A\ge c_0/2$. By $2N(B_*)=b^2+O(b)$ we have $A\le B_*+O(1)$ everywhere on the ray. For $W_*\le W\le W_*+1$, the bound $N(A)\le CA(1+A)$ and the lower bound of the particle band also give $A\ge c_1 b$.\par
+In the variable $s=\int_0^x d_A(y)\,dy$ take cells of width $1/W$, and let $\bar u_a$ correspond to their midpoints. The composite midpoint formula gives residuals $O(P(b)/W^2)$ in (4), because the length of the mass interval and the derivatives of the inverse function are at most $P(b)$, and the integral version of $Z$ vanishes at zero and has derivative exactly $d_A$. In the same way, $Z'_{\bar u}=d_A+O(P(b)/W^2)$ holds on the whole line, and so does the analogue for spatial derivatives of any fixed order. With $v$ fixed at zero, differentiating simultaneously in all centers gives the center Jacobian\par
 \begin{equation*}\displayfit{.994}{%
 J_{at}=Z'_{\bar u}(\bar u_a)\delta_{at}-K(\bar u_a-\bar u_t)/W .
 }\end{equation*}
-把向量 $z$ 视作胞元常值函数，$W^{-1}z^*Jz$ 与 $\langle d_Az,D_i(d_Az)\rangle_{dx}$ 相差至多 $(P(b)/W)\|z\|_2^2/W$，其中 $\|z\|_2$ 为向量欧氏范数。第一项积分用 $d_A\,ds$，第二项用 $K(x(s)-x(s'))\,ds\,ds'$。各胞元内核与密度振荡为 $O(P(b)/W)$，再用 $(\sum |z_a|)^2\le M\sum |z_a|^2$ 和 $M/W\le P(b)$ 即得误差。又 $\int |d_Az|^2 dx\ge c_0\|z\|_2^2/(2W)$，故 $J\ge c_0'/(1+A)$。从分量式和 Cauchy–Schwarz 又得\par
+Regard a vector $z$ as a function constant on the cells. Then $W^{-1}z^*Jz$ differs from $\langle d_Az,D_i(d_Az)\rangle_{dx}$ by at most $(P(b)/W)\|z\|_2^2/W$, where $\|z\|_2$ is the Euclidean norm of the vector. For the first term the integral uses $d_A\,ds$, and for the second it uses $K(x(s)-x(s'))\,ds\,ds'$. The oscillation of the kernel and of the density within each cell is $O(P(b)/W)$, and the error follows from $(\sum |z_a|)^2\le M\sum |z_a|^2$ and $M/W\le P(b)$. Moreover $\int |d_Az|^2 dx\ge c_0\|z\|_2^2/(2W)$, so $J\ge c_0'/(1+A)$. The componentwise equation and the Cauchy–Schwarz inequality also give\par
 \begin{equation*}\displayfit{.994}{%
 \|J^{-1}g\|_\infty\le C(\|g\|_\infty+\sqrt M\,\|J^{-1}g\|_2/W)
 \le P(b)\|g\|_\infty .
 }\end{equation*}
-每个分量二阶导数矩阵的逐项绝对值之和至多 $P(b)$，冻结雅可比作 Newton 收缩，半径可取固定逆多项式，真中心位移 $O(P(b)/W^2)$。局部唯一性给反射对称，因而也满足单体式。连续的近似中心与远小于唯一性半径的误差使各局部解析解相接。设 $d=Z'$，以 $Z(B_c)=M/(2W)$ 定义 $B_c$，则\par
+For each component, the sum of the absolute values of the entries of the second-derivative matrix is at most $P(b)$. Freeze the Jacobian and apply a Newton contraction, for which the radius can be taken to be a fixed inverse polynomial. The displacement of the actual centers is $O(P(b)/W^2)$. Local uniqueness gives reflection symmetry, so the equation for the unpaired particle also holds. Since the approximate centers are continuous and the error is much smaller than the uniqueness radius, the local analytic solutions join together. Let $d=Z'$ and define $B_c$ by $Z(B_c)=M/(2W)$. Then\par
 \begin{equation*}\displayfit{.855}{%
 c_0'\le d\le P(b),\qquad |A-B_c|\le P(b)/W^2,\qquad
 d=\rho_{B_c}-\ell h_{B_c}/W+O(P(b)/W^2).
 }\tag{5}\end{equation*}
-$J$ 的界在真中心同样成立。最小间距 $\ge 1/(WP(b))$。固定 $n$ 令 $W\to\infty$，(4) 先给 $u_a=O_n(W^{-1})$，再代回得 $u_a=\pi(a-(M+1)/2)/W+O_n(W^{-2})$。\par
-保留单体未知量，(4) 末式对角元为\par
+The bound on $J$ holds likewise at the actual centers. The minimal spacing is $\ge 1/(WP(b))$. For fixed $n$ and $W\to\infty$, (4) first gives $u_a=O_n(W^{-1})$, and substituting this back gives $u_a=\pi(a-(M+1)/2)/W+O_n(W^{-2})$.\par
+If the unknown of the unpaired particle is retained, the diagonal entry of the last equation in (4) is\par
 \begin{equation*}\displayfit{.994}{%
 W-2\pi\sum_t H(-u_t)
 =2\pi W(S*(\rho_{B_c})_o)(0)+O(1)
 \ge c_0'W\sqrt{1+B_c}\,e^{-\pi B_c}-O(1).
 }\end{equation*}
-用 (5) 与中点公式、$D(\rho_{B_c})_i=1/\pi-(\rho_{B_c})_o$ 及 $\int S=1/2$。$O(1)$ 来自 $h_{B_c}$ 的一致可积。右侧主项至少为 $c_1(W/W_*)b(\log b)^{D_0}$，与 $\log W$ 之比在整条射线上一致趋于无穷。这里用 $B_c\le B_*+O(1)$ 及 §S.0 的 $e^{-\pi B_*}$，沿射线当 $B_c$ 很小时仍成立。消去中心块的修正至多 $O(1)$。具体令 $g_a=H(u_a)$，将 $(h_{B_c}(u_a)/d(u_a))_a$ 代入 $J$，中点公式和 (5) 给残差 $O(P(b)/W)$，故 $J^{-1}g$ 等于该向量加同类误差。两个非对角块为 $g/W$ 与 $2\pi g^{\mathsf T}$，故将 $J^{-1}g$ 与 $g/W$ 配对再乘 $2\pi$ 就是消去修正。该配对的主项以中点公式化为 $\int H(h_{B_c})_i$，有常数界。这给出含单体总雅可比逆的固定 $W$ 幂界。\par
-\subsection*{\color{ink}S.2.2　间距的指数余量}
-上动量的一个外组贡献为\par
+This uses (5) and the midpoint formula, $D(\rho_{B_c})_i=1/\pi-(\rho_{B_c})_o$ and $\int S=1/2$. The $O(1)$ comes from the uniform integrability of $h_{B_c}$. The leading term on the right is at least $c_1(W/W_*)b(\log b)^{D_0}$, and its ratio to $\log W$ tends to infinity uniformly on the entire ray. Here we use $B_c\le B_*+O(1)$ and the value of $e^{-\pi B_*}$ in §S.0, and the statement remains true along the ray when $B_c$ is small. Eliminating the center block gives a correction of at most $O(1)$. Specifically, let $g_a=H(u_a)$. Inserting $(h_{B_c}(u_a)/d(u_a))_a$ into $J$, the midpoint formula and (5) give the residual $O(P(b)/W)$, so $J^{-1}g$ equals this vector plus an error of the same kind. The two off-diagonal blocks are $g/W$ and $2\pi g^{\mathsf T}$, so pairing $J^{-1}g$ with $g/W$ and multiplying by $2\pi$ gives the elimination correction. By the midpoint formula the leading term of this pairing becomes $\int H(h_{B_c})_i$, which is bounded by a constant. This gives a bound by a fixed power of $W$ for the inverse of the total Jacobian including the unpaired particle.\par
+\subsection*{\color{ink}S.2.2 The exponential margin for the separation}
+The contribution of one outer group to the upper momentum is\par
 \begin{equation*}\displayfit{.994}{%
 F_+(x)=e_2(x)e_2(x+i)r(x)r(x+i)=\frac{x(x+3i)}{(x-2i)(x+i)},\qquad A_0(x)=\log |F_+(x)|.
 }\end{equation*}
-下动量的为 $1/\overline{F_+(x)}$。令 $t=e^{-|k|}$，由对 $\log|x+ia|$ 关于 $a$ 微分后积分，\par
-$\widehat A_0=-\pi(1-t)(1-t^2)/|k|$。故\par
+For the lower momentum it is $1/\overline{F_+(x)}$. Let $t=e^{-|k|}$. Differentiating $\log|x+ia|$ in $a$ and then integrating gives\par
+$\widehat A_0=-\pi(1-t)(1-t^2)/|k|$. Hence\par
 \begin{equation*}\displayfit{.994}{%
 \kappa=\tfrac12+A_0*(\rho_{B_c})_i=R_0*(\rho_{B_c})_o,\qquad
 \widehat R_0=\pi\tanh(|k|/2)/|k|,\qquad
 R_0(x)=2\sum_{m\ge0}\frac{e^{-(2m+1)\pi|x|}}{2m+1}.
 }\end{equation*}
-为核对恒等式，$\widehat A_0=-\widehat R_0\widehat D$，而 $D(\rho_{B_c})_i=1/\pi-(\rho_{B_c})_o$。对 $\cosh(k/2)=\prod_{m\ge0}(1+k^2/((2m+1)^2\pi^2))$ 求对数导数再逆变换即得末式，该乘积也由正弦乘积相除得到。$R_0$ 正，质量为 $\pi/2$，由 $B_c$ 最近端点外宽 1 区段的下界可知 $\inf_{|x|\le B_c} W\kappa(x)/\log W\to\infty$，所用尺度正是单体雅可比处的尺度。\par
+To check the identity, note that $\widehat A_0=-\widehat R_0\widehat D$ and $D(\rho_{B_c})_i=1/\pi-(\rho_{B_c})_o$. Taking the logarithmic derivative of $\cosh(k/2)=\prod_{m\ge0}(1+k^2/((2m+1)^2\pi^2))$ and inverting the transform gives the last formula. This product is also obtained by dividing sine products. $R_0$ is positive with mass $\pi/2$. The lower bound on the segment of width 1 just outside the nearest endpoint of $B_c$ shows that $\inf_{|x|\le B_c} W\kappa(x)/\log W\to\infty$, where the scale used is exactly the one in the Jacobian for the unpaired particle.\par
 \begin{equation*}\displayfit{.855}{%
 W/2+\sum_{t\ne a}A_0(u_a-u_t)=W\kappa(u_a)+O(\log W).
 }\tag{6}\end{equation*}
-确实在 $Z$ 质量坐标中，最靠近奇点的三胞元直接积分对数，用 $1/P(b)\le dx/dZ\le C$。其余胞元求振荡之和，以离奇点 $\ge 1/(2WP(b))$ 的总变差控制。总变差为 $O(\log W+\log P(b)+1)=O(\log W)$，因为导数在零处为 $1/x+O(x)$，远处可积。用 (5) 换密度只费 $O(1)$，因 $A_0\in L^1$ 且 $\|h_{B_c}\|_\infty\le C$。\par
-\subsection*{\color{ink}S.2.3　消除同组的奇异方程}
-下文 $\widetilde u_a$ 是真中心，$u_a$ 始终指 (4) 的实解。每组设\par
+Indeed, in the mass coordinate $Z$, integrate the logarithm directly over the three cells closest to the singularity, using $1/P(b)\le dx/dZ\le C$. For the remaining cells sum the oscillations, controlled by the total variation at distance $\ge 1/(2WP(b))$ from the singularity. The total variation is $O(\log W+\log P(b)+1)=O(\log W)$, because the derivative is $1/x+O(x)$ at zero and integrable far away. Changing the density by means of (5) costs only $O(1)$, since $A_0\in L^1$ and $\|h_{B_c}\|_\infty\le C$.\par
+\subsection*{\color{ink}S.2.3 Eliminating the singular equations within a group}
+Below, $\widetilde u_a$ are the actual centers, while $u_a$ always denotes the real solution of (4). For each group set\par
 \begin{equation*}\displayfit{.994}{%
 k_\pm=\widetilde u\pm(i+\delta)/2,\quad
 \lambda_+=k_-+i-Y,\quad\lambda_-=k_+-i-X,\quad
 \Delta=\lambda_+-\lambda_--i=X-Y-\delta .
 }\end{equation*}
-动量式右端去掉所有组内因子后记 $\mathcal F_\pm$，辅助式左端除右端去掉组内因子后记 $\mathcal A_\pm$。形式值时 $\mathcal A_\pm=G_\pm=r(u\pm i/2-v)^\ell$。改用\par
+Let $\mathcal F_\pm$ denote the right-hand side of the momentum equations with all factors internal to the group removed, and let $\mathcal A_\pm$ denote the left-hand side of the auxiliary equations divided by the right-hand side, again with the internal factors removed. At the formal values $\mathcal A_\pm=G_\pm=r(u\pm i/2-v)^\ell$. We use instead\par
 \begin{equation*}\displayfit{.994}{%
 X=\frac{e^{ik_+W}(2i+X)}{\mathcal F_+e_2(i+\delta)r(\delta+Y)},\qquad
 Y=e^{-ik_-W}\mathcal F_-e_2(-i-\delta)r(-\delta+X)(Y-2i),
@@ -233,205 +233,205 @@ Y=e^{-ik_-W}\mathcal F_-e_2(-i-\delta)r(-\delta+X)(Y-2i),
 \Delta=-\mathcal A_+r(-\delta-Y)Y\,\frac{2i+\Delta}{2i-Y},
 \qquad e^{2i\widetilde u W}=\mathcal F_+\mathcal F_-\mathcal A_+\mathcal A_- .
 }\tag{7}\end{equation*}
-其中 $k_+-\lambda_-=i+X,\ k_--\lambda_+=-i+Y$。末式由两辅助式相乘替换全部内部比得到。上动量内的 $r$ 因子为 $r(\delta+Y)$ 与 $X/(2i+X)$，下动量为 $r(-\delta+X)$ 与 $(Y-2i)/Y$，上辅助式为 $\mathcal A_+r(-\delta-Y)(-Y)/(2i-Y)=\Delta/(2i+\Delta)$。末式中，辅助式左端的同组因子正是两动量内 $r$ 因子乘积的倒数，而两个辅助式右端同组因子互消。另保留单体式。末式与单体式在形式值附近取对数，以 (4) 确定分支与归一。\par
-外组分母分子在形式值均有固定逆 $W$ 幂下界，因实中心间距及单体与各组的半整数偏移。故在某个 $W^{-C}$ 球内各外因子的对数一、二阶绝对行和至多 $W$ 的固定幂，因 $n\le WP(b)$。缩小该球使对数增量 $o(1)$。$\mathcal A_\pm$ 模上下都有固定正常数界。由 (6) 前两式右端的模至多 $\exp(-W\kappa(u)+O(\log W))$，这里各组在形式值的贡献由 §S.2.2 的 $F_+$ 及 $1/\overline{F_+}$ 给出，单体贡献有常数界，指数项的对数增量同样可取为 $o(1)$。这两个右端包括前两阶导数后仍小于每个固定 $W^{-L}$。第三式和对数式的导数只费固定幂。\par
-先以零代替前两式右端。雅可比按 $(X,Y),\delta,(\widetilde u,v)$ 分块下三角，前两块对角为 $I,-I$，末块为已估的总雅可比。故其逆绝对行和 $\le W^{C_1}$。真系统在形式点的残差及导数差小于每个固定逆幂，逐分量二阶导数绝对值之和 $\le W^{C_2}$。取指数 $C_3>\max(C,C_1+C_2+2)$，在 $W^{-C_3}$ 球内冻结前一系统雅可比作 Newton 收缩，解偏差对任意固定 $L$ 为 $O_L(W^{-L})$。球内唯一，沿射线解析拼接。固定 $n$ 的大圆端，$F_+(u_a-u_t)$ 及其倒数仅有固定 $n$ 的多项式损失，所以同一收缩给更强偏差 $e^{-W/2}\operatorname{poly}_n(W)$。\par
-$X,Y$ 由前两式非零，继而 $\Delta$ 非零。故可从 (7) 回代原方程，包括由乘积恢复下辅助式。该式给\par
+Here $k_+-\lambda_-=i+X,\ k_--\lambda_+=-i+Y$. The last equation is obtained by multiplying the two auxiliary equations and replacing all internal ratios. The $r$ factors in the upper momentum equation are $r(\delta+Y)$ and $X/(2i+X)$, those in the lower momentum equation are $r(-\delta+X)$ and $(Y-2i)/Y$, and the upper auxiliary equation is $\mathcal A_+r(-\delta-Y)(-Y)/(2i-Y)=\Delta/(2i+\Delta)$. In the last equation, the same-group factors on the left of the auxiliary equations are exactly the reciprocal of the product of the $r$ factors in the two momentum equations, and the same-group factors on the right of the two auxiliary equations cancel each other. The equation for the unpaired particle is retained as well. Take logarithms of the last equation and of the equation for the unpaired particle near the formal values, with the branches and normalization fixed by (4).\par
+The numerators and denominators from outer groups have lower bounds by a fixed inverse power of $W$ at the formal values, because of the spacing of the real centers and the half-integer offsets between the unpaired particle and the groups. Hence in some ball of radius $W^{-C}$ the absolute row sums of the first and second derivatives of the logarithms of the external factors are at most a fixed power of $W$, since $n\le WP(b)$. Shrink the ball so that the logarithmic increments are $o(1)$. The moduli of $\mathcal A_\pm$ have fixed positive upper and lower bounds. By (6), the moduli of the right-hand sides of the first two equations are at most $\exp(-W\kappa(u)+O(\log W))$. Here the contributions of the groups at the formal values are given by $F_+$ and $1/\overline{F_+}$ of §S.2.2, the contribution of the unpaired particle is bounded by a constant, and the logarithmic increment of the exponential term can likewise be made $o(1)$. These two right-hand sides, including their first two derivatives, are still smaller than every fixed $W^{-L}$. The derivatives of the third equation and of the logarithmic equations cost only fixed powers.\par
+First replace the right-hand sides of the first two equations by zero. The Jacobian is block lower triangular in the blocks $(X,Y),\delta,(\widetilde u,v)$. The first two diagonal blocks are $I,-I$, and the last block is the total Jacobian already estimated. Hence the absolute row sums of its inverse are $\le W^{C_1}$. The residual and the derivative difference of the true system at the formal point are smaller than every fixed inverse power, and for each component the sum of the absolute values of the second derivatives is $\le W^{C_2}$. Take an exponent $C_3>\max(C,C_1+C_2+2)$, and in the ball of radius $W^{-C_3}$ apply a Newton contraction with the frozen Jacobian of the former system. The deviation of the solution is $O_L(W^{-L})$ for every fixed $L$. The solution is unique in the ball, and the solutions join analytically along the ray. At the large-circle end with $n$ fixed, $F_+(u_a-u_t)$ and its reciprocal lose only a polynomial depending on the fixed $n$, so the same contraction gives the stronger deviation $e^{-W/2}\operatorname{poly}_n(W)$.\par
+$X,Y$ are nonzero by the first two equations, and therefore $\Delta$ is nonzero. Hence we can substitute back from (7) into the original equations, including the lower auxiliary equation, which is recovered from the product. That equation gives\par
 \begin{equation*}\displayfit{.994}{%
 \Delta=\frac{X}{\mathcal A_-r(\delta-X)}\frac{2i+\Delta}{2i+X}.
 }\end{equation*}
-当 $W\to\infty$ 固定 $n$，$G_+,G_-$ 极限在偶数时为 $1,1$，奇数时为 $-1/3,-3$。故 $\Delta/Y\to\lim G_+$，$X/Y\to-1$，$\delta/Y\to-2-\lim G_+$，最后一个极限为 $-3$ 或 $-5/3$。尤其 $\delta$ 在大圆端不为零。反射取负、倒转组号并交换上下成员保持原方程，且仍在 (7) 的唯一性邻域，对数分支由连续小偏差不变。故真根也反射对称，单体和自配组中心恰为零。动量两两不同，辅助根两两不同。大圆端不同组实部分开，自配组与单体的动量差为 $\pm(i+\delta)/2$，同组动量差为 $\pm(i+\delta)$。于是对一般 $W$，$i(k_a-k_t)$ 在 $a\ne t$ 时不属 $\frac12\mathbb Z$。这里用的是固定 $n$ 的实解析性，例外点可取邻近一般周长逼近。共同根移 $\zeta/W$ 在动量式右端引入 $e^{i\zeta}$，不改变辅助式及根差。\par
-\section*{\color{ink}S.3　从矩阵恒等式到基态线}
-\subsection*{\color{ink}S.3.1　辅助自旋的递推}
-沿用 §S.1.1 的自旋一矩阵 $S_a$。辅助自旋 $j$ 用 $J$，$Y=J\cdot S$，定义\par
+As $W\to\infty$ with $n$ fixed, the limits of $G_+,G_-$ are $1,1$ in the even case and $-1/3,-3$ in the odd case. Hence $\Delta/Y\to\lim G_+$, $X/Y\to-1$ and $\delta/Y\to-2-\lim G_+$, the last limit being $-3$ or $-5/3$. In particular $\delta$ is nonzero at the large-circle end. Reflection, that is, negating the values, reversing the group index and exchanging the upper and lower members, preserves the original equations and stays in the uniqueness neighborhood of (7), with the logarithmic branches unchanged by continuity and the smallness of the deviations. Hence the actual roots are also reflection symmetric, and the unpaired particle and the center of the group paired with itself are exactly zero. The momenta are pairwise distinct, and the auxiliary roots are pairwise distinct. At the large-circle end the real parts of different groups are separated, the momentum differences between the self-paired group and the unpaired particle are $\pm(i+\delta)/2$, and the momentum differences within a group are $\pm(i+\delta)$. Hence for generic $W$, $i(k_a-k_t)$ does not belong to $\frac12\mathbb Z$ when $a\ne t$. This uses real analyticity at fixed $n$, and exceptional points can be approximated by nearby generic circumferences. A common shift $\zeta/W$ of the roots introduces $e^{i\zeta}$ on the right-hand side of the momentum equations and does not change the auxiliary equations or the root differences.\par
+\section*{\color{ink}S.3 From matrix identities to the ground-state line}
+\subsection*{\color{ink}S.3.1 Recursion in the auxiliary spin}
+We keep the spin-one matrices $S_a$ of §S.1.1. For auxiliary spin $j$ write $J$, let $Y=J\cdot S$, and define\par
 \begin{equation*}\displayfit{.994}{%
 L_{j,1/2}(x)=x-iJ\cdot\boldsymbol\sigma,\qquad
 L_{j,1}(x)=x^2+1/4-2ixY-2Y^2-Y+j(j+1),
 }\end{equation*}
-$\boldsymbol\sigma$ 为 Pauli 矩阵。物理自旋 1 等同两二元指标对称子空间。$L_{j,1/2}^{(2)}(x+i/2)L_{j,1/2}^{(1)}(x-i/2)$ 保持该子空间，限制为 $L_{j,1}(x)$。展开时反对称项为 $J\cdot(\boldsymbol\sigma_1-\boldsymbol\sigma_2+i\boldsymbol\sigma_1\times\boldsymbol\sigma_2)/2$，在对称输入上为零。对称压缩下 $(J\cdot\boldsymbol\sigma_2)(J\cdot\boldsymbol\sigma_1)$ 等于 $2Y^2+Y-j(j+1)$，由 $(J\cdot\boldsymbol\sigma_a)^2=j(j+1)-J\cdot\boldsymbol\sigma_a$ 即得。尤其 $L_{1/2,1}(x)=x(x-i\boldsymbol\sigma\cdot S)$。\par
-对物理站点按来者在左的次序，设\par
+where $\boldsymbol\sigma$ are the Pauli matrices. The physical spin 1 is identified with the symmetric subspace of two binary indices. $L_{j,1/2}^{(2)}(x+i/2)L_{j,1/2}^{(1)}(x-i/2)$ preserves this subspace, and its restriction is $L_{j,1}(x)$. In the expansion, the antisymmetric term is $J\cdot(\boldsymbol\sigma_1-\boldsymbol\sigma_2+i\boldsymbol\sigma_1\times\boldsymbol\sigma_2)/2$, which vanishes on symmetric input. Under symmetric compression $(J\cdot\boldsymbol\sigma_2)(J\cdot\boldsymbol\sigma_1)$ equals $2Y^2+Y-j(j+1)$, as follows from $(J\cdot\boldsymbol\sigma_a)^2=j(j+1)-J\cdot\boldsymbol\sigma_a$. In particular $L_{1/2,1}(x)=x(x-i\boldsymbol\sigma\cdot S)$.\par
+For the physical sites, in the order that places each new site on the left, set\par
 \begin{equation*}\displayfit{.994}{%
 T(z)=\prod_{t=n}^1[(z-k_t)I-i\boldsymbol\sigma\cdot S_t]
 =\begin{pmatrix}A(z)&B(z)\\C(z)&D(z)\end{pmatrix},\quad
 F(z)=\prod_t(z-k_t),\quad Q(z)=\prod_a(z-\lambda_a),\quad
 \widetilde F(z)=F(z-i/2)F(z+i/2).
 }\end{equation*}
-这里字母 $T$ 不带下标，专指有限维矩阵。$R_{\rm aux}(z-w)=(z-w)-iP$ 满足\par
-$R_{\rm aux}T_1(z)T_2(w)=T_2(w)T_1(z)R_{\rm aux}$。为证此式，单站点写 $L_{ab}(z)=(z-k)\delta_{ab}-iU_{ab}$，其中 $U_{11}=-U_{22}=S_3,\ U_{12}=S^-,\ U_{21}=S^+$。自旋交换式为 $[U_{ab},U_{cd}]=\delta_{ad}U_{cb}-\delta_{bc}U_{ad}$，代入即得\par
+Here the letter $T$ without a subscript refers specifically to the finite-dimensional matrix. $R_{\rm aux}(z-w)=(z-w)-iP$ satisfies\par
+$R_{\rm aux}T_1(z)T_2(w)=T_2(w)T_1(z)R_{\rm aux}$. To prove this, write the single-site matrix as $L_{ab}(z)=(z-k)\delta_{ab}-iU_{ab}$, where $U_{11}=-U_{22}=S_3,\ U_{12}=S^-,\ U_{21}=S^+$. The spin commutation relations are $[U_{ab},U_{cd}]=\delta_{ad}U_{cb}-\delta_{bc}U_{ad}$, and substitution gives\par
 \begin{equation*}\displayfit{.994}{%
 (z-w)[L_{ab}(z),L_{cd}(w)]
 =i\{L_{cb}(z)L_{ad}(w)-L_{cb}(w)L_{ad}(z)\}.
 }\end{equation*}
-这就是单站点所需的分量式。异站点且不同辅助空间的矩阵可交换，故得乘积版。按分量读出 $B$ 两两对易，$U=A,D$ 分别配 $\sigma=1,-1$，有\par
+This is exactly the componentwise identity needed for a single site. Matrices at different sites and in different auxiliary spaces commute, so the product version follows. Reading off components shows that the $B$ commute pairwise. For $U=A,D$, with $\sigma=1,-1$, respectively, we have\par
 \begin{equation*}\displayfit{.994}{%
 U(z)B(a)=\left(1+\frac{\sigma i}{z-a}\right)B(a)U(z)
 -\frac{\sigma i}{z-a}B(z)U(a).
 }\end{equation*}
-对多个 $B$，不换参的系数为各保持因子之积，换掉 $B(a)$ 的系数为 $-\sigma i/(z-a)$ 乘其他保持因子在 $a$ 的积。用部分分式即可验证，并不需要算子的线性无关性。写 $g(z,a)=1+\sigma i/(z-a), h(z,a)=1-g(z,a)$。向旧根集 $U_0$ 的乘积右端增添 $B(b)$。每个旧换参系数乘 $g(a,b)$，而新换掉 $b$ 的系数为\par
+For several $B$, the coefficient without exchange of parameters is the product of the retention factors, and the coefficient in which $B(a)$ is replaced is $-\sigma i/(z-a)$ times the product of the other retention factors at $a$. This can be verified by partial fractions and does not require linear independence of the operators. Write $g(z,a)=1+\sigma i/(z-a), h(z,a)=1-g(z,a)$. Adjoin $B(b)$ at the right end of the product over the old root set $U_0$. Each old exchange coefficient is multiplied by $g(a,b)$, and the new coefficient for replacing $b$ is\par
 \begin{equation*}\displayfit{.994}{%
 h(z,b)\prod_{a\in U_0}g(z,a)+
 \sum_{a\in U_0} h(z,a)h(a,b)\prod_{d\in U_0\setminus\{a\}}g(a,d)
 =h(z,b)\prod_{a\in U_0}g(b,a).
 }\end{equation*}
-左边在 $z=a$ 的留数逐个为零，在 $z=b$ 的留数与右边相等，且均在无穷远消失。因此系数成立，归纳得证。在全上态上 $A,D$ 为 $F(z-i),F(z+i)$。于是对\par
-$\mathcal B=\prod_a B(\lambda_a)|+\cdots+\rangle$，\par
-辅助方程正好使迹的两种换参项相消。换掉 $a$ 时需有\par
+On the left the residues at $z=a$ vanish one by one, the residue at $z=b$ equals that on the right, and both sides vanish at infinity. Hence the coefficients are correct and the induction is complete. On the all-up state $A,D$ are $F(z-i),F(z+i)$. Therefore, for\par
+$\mathcal B=\prod_a B(\lambda_a)|+\cdots+\rangle$,\par
+the auxiliary equations are exactly what makes the two kinds of parameter-exchange terms in the trace cancel. For the replacement of $a$ one needs\par
 \begin{equation*}\displayfit{.994}{%
 F(a-i)\prod_{d\ne a}\frac{a-d+i}{a-d}=
 F(a+i)\prod_{d\ne a}\frac{a-d-i}{a-d},
 }\end{equation*}
-正是 §S.2.1 的第二个方程。保持项中两个积则分别为 $Q(z+i)/Q(z)$ 与 $Q(z-i)/Q(z)$。\par
-设 $\mathcal T_j(z)=\operatorname{Tr}_j\prod_{t=n}^1L_{j,1}(z-k_t)$。在 $\mathcal B$ 上的本征值为\par
+which is exactly the second equation of §S.2.1. In the retained terms the two products are $Q(z+i)/Q(z)$ and $Q(z-i)/Q(z)$, respectively.\par
+Let $\mathcal T_j(z)=\operatorname{Tr}_j\prod_{t=n}^1L_{j,1}(z-k_t)$. Its eigenvalue on $\mathcal B$ is\par
 \begin{equation*}\displayfit{.855}{%
 t_j(z)=\sum_{m=-j}^j\widetilde F(z-im)
 \frac{Q(z-i(j+1/2))Q(z+i(j+1/2))}
 {Q(z-i(m+1/2))Q(z-i(m-1/2))}.
 }\tag{8}\end{equation*}
-$j=0$ 直接成立。$j=1/2$ 用 $\mathcal T_{1/2}(z)=F(z)(A(z)+D(z))$ 和上段得到，无需除以任何 $F(\lambda_a)$。\par
-为验证任意 $j$，先在物理二元指标上乘\par
-$L_{1/2,1/2}(x+ij)L_{j,1/2}(x-i/2)$。两辅助角动量记 $A_0,B_0$，令 $C_0=A_0+B_0,D_0'=A_0\cdot B_0$。按物理 Pauli 标量和向量分解，标量为 $(x+ij)(x-i/2)-D_0'$，向量为\par
+For $j=0$ this holds directly. For $j=1/2$ it follows from $\mathcal T_{1/2}(z)=F(z)(A(z)+D(z))$ and the preceding paragraph, without dividing by any $F(\lambda_a)$.\par
+To verify it for arbitrary $j$, first multiply on a physical binary index\par
+$L_{1/2,1/2}(x+ij)L_{j,1/2}(x-i/2)$. Denote the two auxiliary angular momenta by $A_0,B_0$, and let $C_0=A_0+B_0,D_0'=A_0\cdot B_0$. Decompose into the physical Pauli scalar and vector parts. The scalar is $(x+ij)(x-i/2)-D_0'$, and the vector is\par
 \begin{equation*}\displayfit{.994}{%
 (-ix+j)C_0-(j+1/2)A_0-[D_0',A_0].
 }\end{equation*}
-$D_0'$ 在总自旋 $j\pm1/2$ 上取 $j/2,-(j+1)/2$，所以从加块到减块的矩阵元为零。$A_0$ 在两块中的投影为 $\pm C_0/(2j+1)$，因为不可约自旋 $l>0$ 的线性算子空间按旋转分解为自旋 $0$ 到 $2l$ 各一次，向量部只有一份，和 $C_0$ 作内积求系数给出 $(3/4+D_0')/(l(l+1))$，零自旋块两边均为零。故两对角块分别为\par
+$D_0'$ takes the values $j/2,-(j+1)/2$ on total spin $j\pm1/2$, so the matrix elements from the plus block to the minus block vanish. The projection of $A_0$ to the two blocks is $\pm C_0/(2j+1)$. Indeed, the space of linear operators on an irreducible spin $l>0$ decomposes under rotations into spins $0$ to $2l$, each occurring once, so there is only one copy of the vector part. Taking the inner product with $C_0$ to find the coefficient gives $(3/4+D_0')/(l(l+1))$. On a spin-zero block both sides vanish. The two diagonal blocks are therefore, respectively,\par
 \begin{equation*}\displayfit{.994}{%
 (x+i(j-1/2))L_{j+1/2,1/2}(x),\qquad
 (x+i(j+1/2))L_{j-1/2,1/2}(x-i).
 }\end{equation*}
-在物理二元链取乘积与辅助迹，再限制每对物理站点至对称子空间，得到\par
+Take the product along the physical binary chain and the auxiliary trace, and then restrict each pair of physical sites to the symmetric subspace. This gives\par
 \begin{equation*}\displayfit{.994}{%
 \mathcal T_{1/2}(z+ij)\mathcal T_j(z-i/2)
 =\widetilde F(z+i(j-1/2))\mathcal T_{j+1/2}(z)
 +\widetilde F(z+i(j+1/2))\mathcal T_{j-1/2}(z-i).
 }\end{equation*}
-将 (8) 代入，左边第一项乘和后以 $m+1/2$ 对应右侧第一和，缺最低项。左边第二项乘和后以 $m-1/2$ 对应第二和，多出的 $m=-j$ 项恰补上述最低项。故在一般 $z$ 可递推，余点按多项式延拓。\par
-\subsection*{\color{ink}S.3.2　周界条件}
-$\check R(x/i)=P L_{1,1}(x-i/2)/((x+2i)(x-i))$，由 $Y$ 的三个值 $1,-1,-2$ 代入得到。$\check R$ 左乘两站点 $T$ 的局部乘积等于两站点动量互换后的该乘积再右乘 $\check R$。这是 §S.1.1 取 $c=1,w=z-k_1,x=k_1-k_2$ 的交换式，提取右上元并依次推动每个 $B(\lambda_a)$ 即可。故动量置换后的平面系数为置换站点上的 $\mathcal B$ 乘全上态各交换标量 $(x-2i)/(x+2i)$ 的积。\par
-把首个动量 $k_a$ 送到最后，输出颜色再循环回原槽序。$L_{1,1}(-i/2)=-2P$，所以这一输运就是 $\mathcal T_1(k_a-i/2)$ 除以 $-2\prod_{t\ne a}(k_a-k_t+2i)(k_a-k_t-i)$。具体地把颜色位置送回后，逐次交换中的 $P$ 均剔除，余下物理矩阵 $L_{1,1}(k_a-k_t-i/2)$ 作用于站点 $1,t$，按 $t=n,\ldots,2$ 排列。这里 $k_2,\ldots,k_n$ 暂按首位动量为 $k_a$ 后的剩余站点顺序重标，$L_{0,t}$ 表示同一物理矩阵作用于辅助站点 $0$ 和站点 $t$。该有序乘积等于附加辅助空间 $0$ 后，取 $\operatorname{Tr}_0 L_{0,n}\dotsm L_{0,2}P_{0,1}$，因为 $P_{0,1}$ 把第一个物理指标送入辅助空间，最后辅助迹把它送回。将 $P_{0,1}$ 换回 $L_{1,1}(-i/2)/(-2)$ 就得到所述公式。由 (8) 在一般点只有 $m=1$ 存留，其值为\par
-$F(k_a-2i)F(k_a-i)Q(k_a+i)/Q(k_a-i)$。若使用 (8) 的逐项代入，$Q(k_a)$ 在大圆端非零，因同组的差为 $\delta+Y$ 或 $-\delta+X$，除以 $Y$ 的极限分别为 $-1-\lim G_+$ 与 $1+\lim G_+$。其他 $Q(k_a\pm i)$ 非零已由 (7) 确认。故一般周长代入合法。所得输运标量乘 $e^{ik_aW}$ 即为 1，扭转时为 $e^{i\zeta}$。任一动量均可置于首位，全部周界条件及其法向导数匹配。按 §S.1.1 的弱方程论证，逐室分部积分时碰撞面与接触型相消，缝上由相位及导数匹配相消，无额外低维边项。因此该波属于 §P.1.2–3 的算子域，若非零就是能量 $\sum k_t^2$、磁量 $n-2M=\ell$ 的本征态。\par
-\subsection*{\color{ink}S.3.3　离壳非零性和逆序衰减}
-直接展开 $\mathcal B$ 时，按将各辅助根分到站点的集合 $I_s$ 求和，每项为\par
+Substitute (8). After multiplying out the sum, the first term on the left corresponds to the first sum on the right through $m+1/2$, with the lowest term missing. After multiplying out the sum, the second term on the left corresponds to the second sum through $m-1/2$, and its extra term $m=-j$ supplies exactly that lowest term. The recursion therefore holds at generic $z$, and the remaining points follow by polynomial continuation.\par
+\subsection*{\color{ink}S.3.2 The boundary conditions around the circle}
+We have $\check R(x/i)=P L_{1,1}(x-i/2)/((x+2i)(x-i))$, by substituting the three values $1,-1,-2$ of $Y$. Multiplying the local product of two sites in $T$ on the left by $\check R$ equals the same product with the two site momenta exchanged, multiplied on the right by $\check R$. This is the exchange relation of §S.1.1 with $c=1,w=z-k_1,x=k_1-k_2$. To see it, extract the upper right entry and move past each $B(\lambda_a)$ in turn. Hence the plane-wave coefficient after a permutation of the momenta is $\mathcal B$ with permuted sites times the product of the exchange scalars $(x-2i)/(x+2i)$ on the all-up state.\par
+Move the first momentum $k_a$ to the end, and then cycle the output colors back to the original slot order. Since $L_{1,1}(-i/2)=-2P$, this transport is $\mathcal T_1(k_a-i/2)$ divided by $-2\prod_{t\ne a}(k_a-k_t+2i)(k_a-k_t-i)$. Specifically, after the color positions are moved back, the factors $P$ in the successive exchanges are all removed, and there remain the physical matrices $L_{1,1}(k_a-k_t-i/2)$ acting on sites $1,t$, arranged in the order $t=n,\ldots,2$. Here $k_2,\ldots,k_n$ are temporarily relabeled according to the order of the remaining sites once the first momentum is $k_a$, and $L_{0,t}$ denotes the same physical matrix acting on the auxiliary site $0$ and site $t$. After an auxiliary space $0$ is adjoined, this ordered product equals $\operatorname{Tr}_0 L_{0,n}\dotsm L_{0,2}P_{0,1}$, because $P_{0,1}$ sends the first physical index into the auxiliary space and the final auxiliary trace sends it back. Replacing $P_{0,1}$ by $L_{1,1}(-i/2)/(-2)$ gives the stated formula. By (8), at a generic point only $m=1$ survives, and its value is\par
+$F(k_a-2i)F(k_a-i)Q(k_a+i)/Q(k_a-i)$. If (8) is substituted term by term, $Q(k_a)$ is nonzero at the large-circle end, because the same-group difference is $\delta+Y$ or $-\delta+X$, whose limits after division by $Y$ are $-1-\lim G_+$ and $1+\lim G_+$, respectively. The other factors $Q(k_a\pm i)$ have already been shown to be nonzero by (7). Hence the substitution is legitimate at generic circumferences. The resulting transport scalar times $e^{ik_aW}$ is 1, or $e^{i\zeta}$ in the twisted case. Any momentum can be placed first, so all the boundary conditions around the circle and the matching of their normal derivatives hold. By the weak-equation argument of §S.1.1, in the chamber-by-chamber integration by parts the collision faces cancel against the contact form, the terms at the seam cancel by the matching of phase and derivative, and there are no additional lower-dimensional boundary terms. Hence this wave belongs to the domain of the operator of §P.1.2–3. If it is nonzero, it is an eigenstate with energy $\sum k_t^2$ and magnetization $n-2M=\ell$.\par
+\subsection*{\color{ink}S.3.3 Off-shell nonvanishing and decay of reversed orders}
+Expand $\mathcal B$ directly as a sum over the sets $I_s$ that assign the auxiliary roots to the sites. Each term is\par
 \begin{equation*}\displayfit{.855}{%
 \bigotimes_s(-iS_s^-)^{|I_s|}|+\rangle\
 \prod_{s,\lambda\in I_s}\Big[\prod_{t>s}(\lambda-k_t-i)\prod_{t<s}(\lambda-k_t+i)\Big]
 \prod_{s<t}\prod_{a\in I_s,b\in I_t}\frac{a-b+i}{a-b}.
 }\tag{9}\end{equation*}
-用两子链 $B=A_2B_1+B_2D_1$ 证明。归纳左乘新 $B(z)$，§S.3.1 的保持项补出 $z$ 与另一组之间的交叉因子。考虑 $A_2(z)$ 从旧组 2 换掉 $b$，或把原来的 $b$ 分至组 1 而由 $D_1(z)$ 换掉它。两种结果组 1 和 2 各多一个 $z$，少去 $b$，真空因子均含 $A_2(b)D_1(b)$。若剩余旧根组为 $U,V$，设 $g(a,b)=(a-b+i)/(a-b)$，两项除共同因子后系数为\par
-$\mp i/(z-b)\prod_{a\in U}g(a,b)\prod_{d\in V}g(b,d)$，相消。故两链分解成立。递归到单站点得 (9)。这一式只要求辅助根互异。\par
-初始各组按低、高相邻排列，单体在末尾。代入形式值。每对的 $\lambda_+$ 若早于低成员则右侧站点因子为零，$\lambda_-$ 若晚于高成员则左侧站点因子为零。$\lambda_-$ 早于 $\lambda_+$ 则交叉因子为零。故每对两根只能分到本对，三种分配合出\par
-$4(|-+\rangle-|00\rangle+|+-\rangle)$，单体留 $+$。以低、高为站点次序，两根都到低站点时因子为 $(-i)(-2i)$，都到高站点时为 $(i)(2i)$，各乘 $(-iS^-)^2|+\rangle=-2|-\rangle$。分居两站点时只有 $\lambda_+$ 在前，因子为 $(-i)(i)\cdot2$，再乘 $(-i\sqrt2)^2$。这里用标准升降基 $|+\rangle=-(e_x+i e_y)/\sqrt2,\ |0\rangle=e_z,\ |-\rangle=(e_x-i e_y)/\sqrt2$，故上述向量为 $-4\sqrt3\,s$。各组外部因子与组内分配无关，由实中心的分离及单体偏移均非零。在固定 $n$ 大圆端它们与倒数均至多 $\operatorname{poly}_n(W)$。真根代入只差 $e^{-W/2}\operatorname{poly}_n(W)$，所以初始系数非零。动量互异使平面波线性无关。\par
-若一个对的两个站点逆序，即使不相邻，只把该组变量复原为形式值，上述三个先后要求已互相矛盾，因此 $\mathcal B$ 为零。对 $r$ 个逆序对分别用恒等算子减去复原算子，复原彼此对易，乘积作用于 $\mathcal B$ 不变。以积分型 Taylor 公式逐组取差得到上界 $e^{-rW/2}\operatorname{poly}_n(W)$，因 $\mathcal B$ 也是 $B$ 的多项式。真空交换因子分母在大圆端远离零，故同一估计用于每个逆序平面系数。\par
-\subsection*{\color{ink}S.3.4　大圆端判定与解析延拓}
-固定 $n$，将圆周 $W$ 缩至固定 $W_0$，接触强度变为 $c=W/W_0$，动量乘 $c$。由 §S.2.1、§S.2.3 能量为 $-Mc^2/2+O_n(1)$。以初始系数的形式单态标量归一。§S.1.3 的各避缝图上，逆序对每对平面因子增幅至多 $e^{(1-\gamma)W/2}$ 乘有界因子，$\gamma>0$ 来自避缝，故含逆序的项消失。正常对若跨越分离中心也指数小。对整块置换，按 §S.3.2 可直接用 $\check R$ 交换真系数。块间 $\check R$ 的分母与倒数损失至多 $\operatorname{poly}_n(W)$，故可先换回形式值再用整块表，误差趋零。对间极限因子 $-1$，对与单体间为 $1$。于是去掉法向、颜色、截断与公共标量后，中心波是\par
+To prove this use the splitting into two subchains, $B=A_2B_1+B_2D_1$. In the induction, multiply on the left by a new $B(z)$. The retained terms of §S.3.1 supply the cross factors between $z$ and the other group. Consider the terms in which $A_2(z)$ replaces $b$ in the old group 2, or in which the original $b$ is assigned to group 1 and is replaced by $D_1(z)$. In both results groups 1 and 2 each gain one $z$ and lose $b$, and the vacuum factors both contain $A_2(b)D_1(b)$. If the remaining groups of old roots are $U,V$ and $g(a,b)=(a-b+i)/(a-b)$, then after common factors are removed the coefficients of the two terms are\par
+$\mp i/(z-b)\prod_{a\in U}g(a,b)\prod_{d\in V}g(b,d)$, which cancel. Hence the decomposition into two chains holds. Recursion down to single sites gives (9). This formula requires only that the auxiliary roots be distinct.\par
+Initially arrange each group with its lower and higher members adjacent in this order, and the unpaired particle at the end. Substitute the formal values. If $\lambda_+$ of a pair is placed before the lower member, a factor from the sites to its right vanishes. If $\lambda_-$ is placed after the higher member, a factor from the sites to its left vanishes. If $\lambda_-$ precedes $\lambda_+$, a cross factor vanishes. Hence the two roots of each pair can be assigned only to that pair itself, and the three assignments combine to\par
+$4(|-+\rangle-|00\rangle+|+-\rangle)$, while the unpaired particle stays $+$. With the sites ordered as lower, higher, the factor is $(-i)(-2i)$ when both roots go to the lower site and $(i)(2i)$ when both go to the higher site, each multiplied by $(-iS^-)^2|+\rangle=-2|-\rangle$. When the roots occupy the two sites separately, $\lambda_+$ must come first, and the factor is $(-i)(i)\cdot2$, multiplied in addition by $(-i\sqrt2)^2$. Here we use the standard raising and lowering basis $|+\rangle=-(e_x+i e_y)/\sqrt2,\ |0\rangle=e_z,\ |-\rangle=(e_x-i e_y)/\sqrt2$, so the above vector is $-4\sqrt3\,s$. The external factors of each group do not depend on the assignment within the group, and they are all nonzero by the separation of the real centers and the offset of the unpaired particle. At the large-circle end with $n$ fixed, they and their reciprocals are at most $\operatorname{poly}_n(W)$. Inserting the actual roots changes the result only by $e^{-W/2}\operatorname{poly}_n(W)$, so the initial coefficient is nonzero. Since the momenta are distinct, the plane waves are linearly independent.\par
+If the two sites of a pair are in reversed order, even when they are not adjacent, restore only the variables of that group to their formal values. The three order requirements above are then already contradictory, so $\mathcal B$ is zero. For each of $r$ reversed pairs take the identity operator minus the restoration operator. The restorations commute, and the product acting on $\mathcal B$ leaves it unchanged. Taking differences group by group with the integral form of Taylor's formula gives the upper bound $e^{-rW/2}\operatorname{poly}_n(W)$, since $\mathcal B$ is also a polynomial in the $B$. The denominators of the vacuum exchange factors stay away from zero at the large-circle end, so the same estimate applies to every plane-wave coefficient with reversed pairs.\par
+\subsection*{\color{ink}S.3.4 Identification at the large-circle end and analytic continuation}
+Fix $n$ and shrink the circumference $W$ to a fixed $W_0$. The contact strength becomes $c=W/W_0$, and the momenta are multiplied by $c$. By §S.2.1 and §S.2.3 the energy is $-Mc^2/2+O_n(1)$. Normalize by the scalar multiplying the formal singlets in the initial coefficient. On the seam-avoiding charts of §S.1.3, the plane-wave factor of each reversed pair grows at most by $e^{(1-\gamma)W/2}$ times a bounded factor, where $\gamma>0$ comes from avoiding the seam, so terms containing reversed pairs vanish in the limit. Correctly ordered pairs that straddle separated centers are also exponentially small. For block permutations, by §S.3.2 we can exchange the actual coefficients directly with $\check R$. The denominators of $\check R$ between blocks and their reciprocals lose at most $\operatorname{poly}_n(W)$, so we may first return to the formal values and then use the block table, with an error tending to zero. The limiting factor is $-1$ between pairs and $1$ between a pair and the unpaired particle. Hence, after the normal factors, colors, cutoffs and the common scalar are removed, the center wave is\par
 \begin{equation*}\displayfit{.994}{%
 \det[e^{2\pi i(a-(M+1)/2)q_j/W_0}]_{a,j=1}^M
 =i^{M(M-1)/2}\prod_{r<t}2\sin(\pi(q_t-q_r)/W_0).
 }\end{equation*}
-单体波常数。标准升降基的 $|+\rangle$ 与 §P.1.2 的 $e_+$ 相差一个固定负号，单体存在时亦计入公共相位。因总动量反射对称而为零，换缝平移及周期槽循环不改变波，故所有图共享此相位。行列式去掉相位后在有序互异中心严格正。\par
-上述收敛对未作最终 $L^2$ 归一的波在固定留用图上一致。归一及坐标 Jacobian 仅乘同一正数，其上界来自某个图的正极限范数。若它沿子列趋零则每张留用图都无极限质量，与 §S.1.3 保全总范数矛盾。故 §S.1.3 的严格判据适用，大圆端已是基态。\par
-固定粒子数 $n$，在未缩放的周长 $W$ 上记 $E_B(W)=\sum_t k_t(W)^2$，记 $E_0(W)$ 为同一磁量 $\ell$ 扇区的最低能量。根的解析支使 $E_B$ 连续，即使 Bethe 波的某个归一化在例外点失效也如此。非例外且波非零的周长稠密，因为大圆端已成立，所涉非零条件由解析或亚纯量给出。缩至固定圆后，闭型有共同域，动能与接触项分别按 $(W_0/W)^2$ 和 $W_0/W$ 缩放。由接触迹的任意小相对界，在任一紧周长邻域有共同下界为固定自由动能的正倍数减常数。紧嵌入和极小极大原理给按重数排列的本征值连续，且有界能区只涉及有限个序号。取非例外点列趋于例外点并抽出序号不变的子列，便得例外点的 $E_B$ 仍属于该点的闭谱。\par
-令 $\mathcal A=\{W\ge W_*:E_B(W)=E_0(W)\}$。由连续性它相对闭，由大圆判据它非空。任取 $W_1\in\mathcal A$，§P.1.2 的简单性使第二本征值与 $E_0(W_1)$ 有正间隙。在充分小的相对邻域，第二本征值仍严格高于 $E_B(W)$。后者处处属于谱，故只能等于 $E_0(W)$。于是 $\mathcal A$ 相对开，射线连通给出 $\mathcal A=[W_*,\infty)$。这里只需固定 $n$ 的大圆阈值。§P.1.3 将此基态线转成 $T_n$ 的范数线。\par
-\section*{\color{ink}S.4　热环本征值，显式控制旋转标签}
-\subsection*{\color{ink}S.4.1　固定平面的系数}
-先取 §S.2.3、§S.3 中的非例外周长 $W$，选磁量 $\ell$ 的归一基态 $\psi$。共同平移根对应 $U_\zeta\psi=\exp(i\zeta\sum X_t/W)\psi$。在固定周期域，共轭后的哈密顿算子等于 $H_1+2\zeta P_{\rm tot}/W+n\zeta^2/W^2$。总动量零空间内简单基态线不变。由 §P.1.3 的型交换、固定扇区谱隙及解析性，实小扭角时该线给本征值\par
+The wave of the unpaired particle is constant. The vector $|+\rangle$ of the standard raising and lowering basis differs from $e_+$ of §P.1.2 by a fixed minus sign, which is also included in the common phase when the unpaired particle is present. Since the total momentum is zero by reflection symmetry, translation when the seam is changed and the periodic cycling of slots do not change the wave, so all charts share this phase. After this phase is removed, the determinant is strictly positive at ordered distinct centers.\par
+The above convergence is uniform on fixed retained charts for the wave before its final $L^2$ normalization. The normalization and the coordinate Jacobian only multiply it by one and the same positive number, whose upper bound comes from the positive limiting norm on some chart. If it tended to zero along a subsequence, no retained chart would have any limiting mass, contradicting the preservation of the total norm in §S.1.3. Hence the strict criterion of §S.1.3 applies, and at the large-circle end the branch is already the ground state.\par
+Fix the particle number $n$. On the unscaled circumference $W$ write $E_B(W)=\sum_t k_t(W)^2$, and let $E_0(W)$ be the lowest energy in the same sector of magnetization $\ell$. The analytic branch of roots makes $E_B$ continuous, even if a particular normalization of the Bethe wave fails at exceptional points. The circumferences that are not exceptional and at which the wave is nonzero are dense, because the statement holds at the large-circle end and the nonvanishing conditions involved are given by analytic or meromorphic quantities. After scaling to a fixed circle the closed forms have a common domain, and the kinetic and contact terms scale as $(W_0/W)^2$ and $W_0/W$, respectively. By the arbitrarily small relative bound for the contact trace, on any compact neighborhood of circumferences there is a common lower bound by a positive multiple of the fixed free kinetic energy minus a constant. Compact embedding and the min-max principle show that the eigenvalues, listed with multiplicity, are continuous and that a bounded energy range involves only finitely many indices. Take a sequence of nonexceptional points tending to an exceptional point and extract a subsequence along which the index is constant. This shows that $E_B$ at the exceptional point still belongs to the closed spectrum at that point.\par
+Let $\mathcal A=\{W\ge W_*:E_B(W)=E_0(W)\}$. By continuity it is relatively closed, and by the large-circle criterion it is nonempty. Take any $W_1\in\mathcal A$. By the simplicity in §P.1.2 there is a positive gap between the second eigenvalue and $E_0(W_1)$. In a sufficiently small relative neighborhood the second eigenvalue is still strictly higher than $E_B(W)$. Since the latter belongs to the spectrum everywhere, it can only equal $E_0(W)$. Hence $\mathcal A$ is relatively open, and connectedness of the ray gives $\mathcal A=[W_*,\infty)$. Only a large-circle threshold for fixed $n$ is needed here. §P.1.3 turns this ground-state line into the norm line of $T_n$.\par
+\section*{\color{ink}S.4 Heat-loop eigenvalues with explicit control of the rotation labels}
+\subsection*{\color{ink}S.4.1 The coefficient of a fixed plane wave}
+First take a nonexceptional circumference $W$ from §S.2.3 and §S.3, and choose the normalized ground state $\psi$ of magnetization $\ell$. A common translation of the roots corresponds to $U_\zeta\psi=\exp(i\zeta\sum X_t/W)\psi$. On the fixed periodic domain the conjugated Hamiltonian is $H_1+2\zeta P_{\rm tot}/W+n\zeta^2/W^2$. The simple ground-state line in the space of zero total momentum is unchanged. By the commutation of forms in §P.1.3, the spectral gap in a fixed sector and analyticity, for small real twist this line gives the eigenvalue\par
 \begin{equation*}\displayfit{.994}{%
 \Lambda_n(\zeta)=\langle\psi,U_\zeta^{-1}T_n(\zeta)U_\zeta\psi\rangle .
 }\end{equation*}
-固定 $n,W$，右边对复扭角解析，热环二次衰减保证可延拓到任意有界扭角盘。后文 $k,\lambda$ 表示共同移 $\zeta/W$ 后的根。\par
-在有序输出室选择非零的一个动量排列系数。先令 $ik_a$ 及不同槽的 $i(k_a-k_t)$ 均不属 $\tfrac12\mathbb Z$，任意非空输入连续块的总积分速率非零。差共振由 §S.2.3 排除，其余条件在一般小 $\zeta$ 满足，因为各非空块总速率随共同移位有非零斜率。将所有输入输出次序分开，对热迹插入角动量本征基。在每个输出间隔 $(a,b)$ 内的输入 $x_1<\cdots<x_r$，相应输入从热标签 $E_{\rm in}$ 变到 $E_{\rm out}$，故指数速率为 $\alpha_j=ik_{\pi(j)}+E_{\rm out}-E_{\rm in}$。逐次积分每项相位都是\par
-$\exp(a\sum_{j\le h}\alpha_j+b\sum_{j>h}\alpha_j)$，包括两端缝的间隔。这可令 $A_l=\sum_{j>l}\alpha_j$，$l=0,\ldots,r$，用间隙 $x_1-a,\ldots,b-x_r$ 的和为 $b-a$ 看出。积分去掉 $e^{a\sum_j\alpha_j}$ 后就是正半线函数 $e^{A_l y}$ 的卷积在 $b-a$ 处的值。拉普拉斯变换部分分式给每个 $h$ 的系数 $\prod_{l\ne h}(A_h-A_l)^{-1}$，诸 $A_l$ 互异正由连续块非共振。因此输入只能按原序分配给输出或缝。若某输出无输入，其指数率为纯热能差，属于半整数格，不能等于指定动量乘 $i$。数目相同强制每个输出恰一个输入，缝没有输入。差非共振又强制输入动量等于指定动量，剩余热能差为零。一对输入输出使荷恢复，故其外侧 $q$ 相同，能量相等又强制 $j$ 相同。因此所有对共享外侧标签 $(q,j)$。同一间隔若有两输入分别给左右端点，即 $r=2,h=1$，其项系数为 $-1/(\alpha_1\alpha_2)$，仍为左、右两端系数 $-1/\alpha_1,1/\alpha_2$ 之积。\par
-无穷项的系数提取亦合法。固定 $n,W$，产生的能量与初末标签能量只差 $O_n(1+|q|+j)$，非零分母由有限多块动量和到半整数格的非零距离控制。故在 $0<\Re Y_1<\cdots<\Re Y_n<W$ 的每一紧集上，按热标签的项以固定多项式乘 $\exp(-WE_{qj}+C(1+|q|+j))$ 正常收敛。模各坐标半整数移位后指数向量只有有限类。平移 $Y_t\mapsto Y_t+4\pi i$ 给各类相应乘子，逐坐标用有限插值选取指定类。除以指定平面，得到 $e^{Y_t/2}$ 的 Laurent 展开，常数项唯一。这就能从核作用等式提取该平面系数。两边在实输出室的算子等式先因连续性逐点成立，再向该复域解析延拓。上述有限插值作用于已积分后的函数，既不要求复空间位置的概率解释，也不需要在无限多个频率之间给出统一谱隙。\par
-\subsection*{\color{ink}S.4.2　局部端点矩阵}
-对单个动量 $k$，令 $z=ik-q,\ a=j+3/2,\ d=1/2-j$。输入在输出之前时，$\bar G$ 先把荷降 1，球坐标乘法从 $j$ 只到 $j\pm1$，由一次函数乘球谐多项式的调和分解可得。两中间能量减外部能量分别为 $a-q,d-q$。在自旋 $j\otimes1$ 上中间投影为\par
+For fixed $n,W$ the right-hand side is analytic in complex twist, and the quadratic decay of the heat loop ensures that it extends to any bounded disk of twists. From now on $k,\lambda$ denote the roots after the common shift by $\zeta/W$.\par
+In the ordered output chamber choose a momentum permutation with nonzero coefficient. First assume that none of the $ik_a$, nor of the $i(k_a-k_t)$ for different slots, belongs to $\tfrac12\mathbb Z$, and that the total integration rate of every nonempty contiguous block of inputs is nonzero. Resonances of the differences are excluded by §S.2.3, and the other conditions hold for generic small $\zeta$, because the total rate of each nonempty block has nonzero slope in the common shift. Separate all orderings of inputs and outputs, and insert the angular-momentum eigenbasis in the heat trace. Let $x_1<\cdots<x_r$ be the inputs in an output interval $(a,b)$. The corresponding input changes the heat label from $E_{\rm in}$ to $E_{\rm out}$, so the exponential rate is $\alpha_j=ik_{\pi(j)}+E_{\rm out}-E_{\rm in}$. After successive integration the phase of every term is\par
+$\exp(a\sum_{j\le h}\alpha_j+b\sum_{j>h}\alpha_j)$, including for the intervals at the two ends next to the seam. This can be seen by putting $A_l=\sum_{j>l}\alpha_j$, $l=0,\ldots,r$, and using that the gaps $x_1-a,\ldots,b-x_r$ add up to $b-a$. After $e^{a\sum_j\alpha_j}$ is removed, the integral is the value at $b-a$ of the convolution of the functions $e^{A_l y}$ on the positive half-line. The partial fractions of the Laplace transform give each $h$ the coefficient $\prod_{l\ne h}(A_h-A_l)^{-1}$, and the $A_l$ are distinct precisely because the contiguous blocks are nonresonant. Hence the inputs can only be assigned to outputs or to the seam in their original order. If some output has no input, its exponential rate is a pure difference of heat energies, which belongs to the half-integer lattice and cannot equal $i$ times the prescribed momentum. Equality of the numbers forces exactly one input for each output and no input for the seam. Nonresonance of the differences then forces the input momentum to equal the prescribed momentum and the remaining difference of heat energies to be zero. An input-output pair restores the charge, so $q$ is the same on its two outer sides, and equality of the energies then forces $j$ to be the same. Hence all pairs share the outer label $(q,j)$. If one interval contains two inputs assigned to its left and right endpoints, respectively, that is, $r=2,h=1$, then the coefficient of this term is $-1/(\alpha_1\alpha_2)$, which is still the product of the left and right endpoint coefficients $-1/\alpha_1,1/\alpha_2$.\par
+Extraction of coefficients from the infinite sum is also legitimate. For fixed $n,W$, the energies produced differ from the energies of the initial and final labels only by $O_n(1+|q|+j)$, and the nonzero denominators are controlled by the nonzero distances from finitely many block sums of momenta to the half-integer lattice. Hence, on every compact subset of $0<\Re Y_1<\cdots<\Re Y_n<W$, the terms indexed by the heat labels converge normally with bounds by a fixed polynomial times $\exp(-WE_{qj}+C(1+|q|+j))$. Modulo half-integer shifts in each coordinate, there are only finitely many classes of exponent vectors. The translation $Y_t\mapsto Y_t+4\pi i$ gives each class a corresponding multiplier, and finite interpolation in each coordinate selects a prescribed class. Dividing by the prescribed plane wave gives a Laurent expansion in $e^{Y_t/2}$, whose constant term is unique. In this way the plane-wave coefficient can be extracted from the equation for the action of the kernel. The operator equality on the real output chamber first holds pointwise by continuity and is then continued analytically to this complex domain. The finite interpolation is applied to functions after integration. It requires neither a probabilistic interpretation of complex spatial positions nor a uniform spectral gap between infinitely many frequencies.\par
+\subsection*{\color{ink}S.4.2 The local endpoint matrices}
+For a single momentum $k$ let $z=ik-q,\ a=j+3/2,\ d=1/2-j$. When the input comes before the output, $\bar G$ first lowers the charge by 1. Multiplication by the spherical coordinates takes $j$ only to $j\pm1$, by the harmonic decomposition of a linear function times a spherical harmonic polynomial. The two intermediate energies minus the external energy are $a-q,d-q$, respectively. On spin $j\otimes1$ the intermediate projections are\par
 \begin{equation*}\displayfit{.994}{%
 P_+=\frac{(Y+j+1)(Y+1)}{(2j+1)(j+1)},\qquad
 P_-=\frac{(Y-j)(Y+1)}{(2j+1)j},\qquad Y=J\cdot S .
 }\end{equation*}
-坐标乘法去回的矩阵由旋转等变性及无重数性为 $c_\pm P_\pm$。在原自旋空间上对三坐标作部分迹，其两系数和为 1，按两中间 Laplace 本征值加权之和为 $j(j+1)+2$，由 $\sum n_i(-\Delta)n_i=-\Delta+2$ 得。故部分迹为 $(j+1)/(2j+1)$ 和 $j/(2j+1)$ 倍单位阵。再除以投影的部分迹，$c_+=(j+1)/(2j+3),\ c_-=j/(2j-1)$。\par
-输入在输出之后时，实物理指标转置，故 $Y^T=-Y,\ (Y^2)^T=Y^2+Y$。此处 $T$ 只转置实物理颜色指标，第二式由 $\sum J_aJ_b\otimes [S_b,S_a]=Y$ 得到。此时中间荷为 $q+1$，输入的指数速率为 $z-a$ 或 $z-d$。从上端点 $1/(a+z)$ 和下端点 $1/(a-z)$ 等合并，通分得\par
+By rotational equivariance and freedom from multiplicity, the matrices of multiplication by coordinates out and back are $c_\pm P_\pm$. Take the partial trace over the three coordinates on the original spin space. The two resulting coefficients have sum 1, and their sum weighted by the two intermediate Laplace eigenvalues is $j(j+1)+2$, by $\sum n_i(-\Delta)n_i=-\Delta+2$. Hence the partial traces are $(j+1)/(2j+1)$ and $j/(2j+1)$ times the identity matrix. Dividing by the partial traces of the projections gives $c_+=(j+1)/(2j+3),\ c_-=j/(2j-1)$.\par
+When the input comes after the output, the real physical indices are transposed, so $Y^T=-Y,\ (Y^2)^T=Y^2+Y$. Here $T$ transposes only the real physical color indices, and the second formula follows from $\sum J_aJ_b\otimes [S_b,S_a]=Y$. In this case the intermediate charge is $q+1$, and the exponential rate of the input is $z-a$ or $z-d$. Combine the terms such as $1/(a+z)$ from the upper endpoint and $1/(a-z)$ from the lower endpoint, and put them over a common denominator to obtain\par
 \begin{equation*}\displayfit{.994}{%
 c_+\left(\frac{P_+}{a+z}+\frac{P_+^T}{a-z}\right)+
 c_-\left(\frac{P_-}{d+z}+\frac{P_-^T}{d-z}\right)
 =\frac{L_{j,1}(iz)}{(a^2-z^2)(d^2-z^2)}.
 }\end{equation*}
-直接核对时令 $r=a,d$，则 $c_\pm P_\pm=\pm (Y+1)(Y+r-1/2)/(2r(2j+1))$。将各自转置项合入，得到\par
+For a direct check let $r=a,d$. Then $c_\pm P_\pm=\pm (Y+1)(Y+r-1/2)/(2r(2j+1))$. Combining each with its transposed term gives\par
 \begin{equation*}\displayfit{.994}{%
 \pm\frac{Y^2+(1/2-z)Y+r-1/2}{(2j+1)(r^2-z^2)} .
 }\end{equation*}
-利用 $a+d=2,a-d=2j+1$ 相减通分即得。$j=0$ 略去减块，结果为 $1/(9/4-z^2)$。$iz=-iq-k$，沿圆周按序相乘取辅助迹正好是 (8) 的矩阵。由 §S.3.2，指定平面系数是按该顺序列站点所得 $\mathcal B$ 的非零倍数，所以 (8) 给出它的标量。乘上热环缝迹并消去非零平面系数得\par
+Subtracting with $a+d=2,a-d=2j+1$ and putting the result over a common denominator gives the formula. For $j=0$ the minus block is omitted, and the result is $1/(9/4-z^2)$. Since $iz=-iq-k$, multiplying in order around the circle and taking the auxiliary trace gives exactly the matrix of (8). By §S.3.2 the coefficients of the prescribed plane wave form a nonzero multiple of the $\mathcal B$ obtained by listing the sites in this order, so (8) gives its scalar. Multiplying by the seam trace of the heat loop and canceling the nonzero plane-wave coefficient, we obtain\par
 \begin{equation*}\displayfit{.855}{%
 \Lambda_n(\zeta)=b^{2n}\sum_{j\ge0,\ q\in\mathbb Z,\ j\equiv q\bmod2}
 e^{-WE_{qj}+i\zeta q}\,
 \frac{t_j(-iq)}{\prod_t[(j+3/2)^2-(ik_t-q)^2][(j-1/2)^2-(ik_t-q)^2]} .
 }\tag{10}\end{equation*}
-式 (10) 起初在一般实参数得到。右边用多项式迹或逐项 (8) 延拓，固定 $n$ 时在紧扭角盘上仅有有限种不同的分母零点，离开它们有正常收敛，故恒等式可解析续接。这一续接以 §S.4.1 的内积为左端，右端各项无须在盘内分别解析。\par
-\subsection*{\color{ink}S.4.3　真根换回形式对与零宽度因子}
-在 $W=W_*$ 只需估 (10) 与其零标签项 $Z_n(\zeta)=\prod_t b^2/(k_t^2+9/4)$ 之比。取 $|\zeta|=W^{-C_4}$，$C_4\ge3$ 固定。由 $n\le WP(b)$ 及 $b=O(\log W)$，有 $n|\zeta|P(b)=o(1)$。又由 (7)，$|\zeta|/W$ 远大于真根与相应形式根之差。用 (8) 展成每个 $m$ 一项，所有线性因子在移位形式根处都有固定逆 $W$ 幂下界。实中心非零时靠反射和间距给 $1/(2WP(b))$，非零虚偏移离零至少 $1/2$，两者均零则靠 $|\zeta|/W$。所以各项的每个真根可换回形式根，乘法相对误差 $O_L(W^{-L})$ 对每个 $L$ 成立，已计入 $O(n)$ 个因子，且对所有 $j,m,q$ 一致。无需控制有相消的和的相对误差。\par
-对每个形式对 $F_{\rm pair}=Q_{\rm pair}$，(8) 中的 $\widetilde F$ 消掉两项分母，留下 $Q_{\rm pair}(-iq\pm i(j+1/2))$ 的乘积。这再消掉 (10) 的宽度 $q\pm j,q\pm(j+1)$，余下四个绝对宽度为\par
+Equation (10) is obtained initially at generic real parameters. The right-hand side is continued by using the polynomial trace or (8) term by term. For fixed $n$ there are only finitely many different denominator zeros on a compact disk of twists, and away from them the convergence is normal, so the identity can be continued analytically. In this continuation the left-hand side is the inner product of §S.4.1, and the individual terms on the right-hand side need not be analytic in the disk.\par
+\subsection*{\color{ink}S.4.3 Replacing actual roots by formal pairs, and the zero-width factors}
+At $W=W_*$ we need only estimate the ratio of (10) to its zero-label term $Z_n(\zeta)=\prod_t b^2/(k_t^2+9/4)$. Take $|\zeta|=W^{-C_4}$ with $C_4\ge3$ fixed. By $n\le WP(b)$ and $b=O(\log W)$ we have $n|\zeta|P(b)=o(1)$. Moreover, by (7), $|\zeta|/W$ is much larger than the difference between an actual root and the corresponding formal root. Expand by (8) into one term for each $m$. All linear factors are bounded below by a fixed inverse power of $W$ at the shifted formal roots. When the real center is nonzero, reflection and the spacing give $1/(2WP(b))$. A nonzero imaginary offset is at distance at least $1/2$ from zero. When both are zero, one uses $|\zeta|/W$. Hence each actual root in each term can be replaced by the formal root with a multiplicative relative error $O_L(W^{-L})$ for every $L$. This already accounts for the $O(n)$ factors and is uniform in all $j,m,q$. There is no need to control the relative error of a sum with cancellations.\par
+For each formal pair, $F_{\rm pair}=Q_{\rm pair}$, and the factor $\widetilde F$ in (8) cancels two denominator factors, leaving the product of $Q_{\rm pair}(-iq\pm i(j+1/2))$. This in turn cancels the widths $q\pm j,q\pm(j+1)$ in (10), and the four remaining absolute widths are\par
 \begin{equation*}\displayfit{.994}{%
 |q\pm(j+2)|,\qquad |q\pm(j-1)|.
 }\end{equation*}
-零标签对应 $2,2,1,1$。由奇偶性，前两个为偶，后两个为奇。若两个偶宽都非零，每对对零标签的模比均 $\le1$，这里忽略扭角微移，乘积代价 $1+o(1)$，因为所有宽度至少为 1 且 $n|\zeta|/W=o(1)$。若 $|q|=j+2$，四宽为 $0,2j+4,3,2j+1$。至多一个零中心支付固定 $W$ 幂，其余总对数比上界\par
+For the zero label they are $2,2,1,1$. By parity the first two are even and the last two are odd. If both even widths are nonzero, the modulus ratio of each pair to the zero label is $\le1$, where the slight shift by the twist is neglected. The cost in the product is $1+o(1)$, because all widths are at least 1 and $n|\zeta|/W=o(1)$. If $|q|=j+2$, the four widths are $0,2j+4,3,2j+1$. At most one zero center costs a fixed power of $W$, and the total logarithm of the remaining ratios is bounded above by\par
 \begin{equation*}\displayfit{.994}{%
 \sum_{u_a\ne0}g(u_a)+o(1),\qquad
 g(x)=\log\frac{(x^2+1)(x^2+4)}
 {|x|\sqrt{x^2+16}\sqrt{x^2+9}\sqrt{x^2+1}} .
 }\end{equation*}
-仍可忽略微移，因为总损失至多 $Cn|\zeta|P(b)=o(1)$。$g$ 在零点仅有对数奇性，无穷远为 $O(x^{-2})$。如 (6) 估中点误差，最小绝对值处为两个相邻中心时直接处理两胞元即可。得\par
+The slight shift can still be neglected, because the total loss is at most $Cn|\zeta|P(b)=o(1)$. The function $g$ has only a logarithmic singularity at zero and is $O(x^{-2})$ at infinity. Estimate the midpoint error as in (6). When the smallest absolute value is attained at two adjacent centers, it suffices to treat the two cells directly. This gives\par
 \begin{equation*}\displayfit{.994}{%
 \sum_{u_a\ne0}g(u_a)=W\int g(\rho_{B_c})_i+O(\log W)
 \le W/2+O(\log W).
 }\end{equation*}
-末步直接由\par
+The last step follows directly from\par
 \begin{equation*}\displayfit{.994}{%
 g(x)+A_0(x)=\tfrac12\log\frac{x^2+4}{x^2+16}\le0,\qquad
 \int g(\rho_{B_c})_i\le 1/2-\kappa(0)
 }\end{equation*}
-及 §S.2.2 的正卷积得出。例外宽度满足 $|q|=j+2$，故 $E_{qj}\ge2$，热迹权足以吸收这个损失。奇数时一个单体额外至多费 $(1+W+j+|q|)^{C'}$，再有 $2j+1$ 个 $m$。所有非平凡标签被 $e^{-WE_{qj}+|\zeta||q|}$ 压到总量 $O(e^{-c_0W})$。这些估计也对 $W_*$ 右邻域如 $[W_*,W_*+1]$ 成立，因为 §S.2 的中心、根和间距界都沿射线成立。\par
-圆盘上 $\Lambda_n/Z_n-1$ 解析，因 $Z_n$ 的倒数是多项式。这里 $\Lambda_n$ 始终用 §S.4.1 的内积定义。(10) 的单项分母可在盘内为零，圆周上的下界只用于估计边界值。对解析的 $\Lambda_n/Z_n-1$ 应用最大模原理即得零扭角同一指数估计。例外周长由邻近一般点取极限，核及范数连续，后者也可由有界室上连续核的 Hilbert–Schmidt 收敛得到。$Z_n(0)$ 的每对形式值恰为 $e^{p(u_a)}$，单体为 $e^{f(0)}$。用真根偏差的任意负幂界再乘 $O(n)$，即得 (1)。\par
-\section*{\color{ink}S.5　奇偶优化及误差阶}
-\subsection*{\color{ink}S.5.0　带内上界和中央候选}
-现固定 $W=W_*$，截断下标 $i$ 取 $B_*$。由 $p=\epsilon-K\epsilon_i$ 及 (4)，\par
+and the positive convolution of §S.2.2. The exceptional width satisfies $|q|=j+2$, so $E_{qj}\ge2$, and the heat-trace weight suffices to absorb this loss. In the odd case the single unpaired particle costs at most an additional factor $(1+W+j+|q|)^{C'}$, and there are $2j+1$ values of $m$. All nontrivial labels are suppressed by $e^{-WE_{qj}+|\zeta||q|}$ to a total of $O(e^{-c_0W})$. These estimates also hold in a right neighborhood of $W_*$ such as $[W_*,W_*+1]$, because the bounds of §S.2 on the centers, roots and spacings hold along the ray.\par
+On the disk $\Lambda_n/Z_n-1$ is analytic, because the reciprocal of $Z_n$ is a polynomial. Here $\Lambda_n$ is always defined by the inner product of §S.4.1. Denominators of individual terms in (10) may vanish inside the disk, and the lower bounds on the circle are used only to estimate the boundary values. Applying the maximum modulus principle to the analytic function $\Lambda_n/Z_n-1$ gives the same exponential estimate at zero twist. At exceptional circumferences take the limit from nearby generic points, where the kernel and the norm are continuous. The latter also follows from Hilbert–Schmidt convergence of continuous kernels on bounded chambers. The formal value of each pair in $Z_n(0)$ is exactly $e^{p(u_a)}$, and that of the unpaired particle is $e^{f(0)}$. Multiplying the bound of the root deviations by an arbitrary negative power by $O(n)$ gives (1).\par
+\section*{\color{ink}S.5 Parity optimization and the order of the errors}
+\subsection*{\color{ink}S.5.0 The upper bound within the band and the central candidates}
+Now fix $W=W_*$ and let the restriction subscript $i$ refer to $B_*$. By $p=\epsilon-K\epsilon_i$ and (4),\par
 \begin{equation*}\displayfit{.994}{%
 \sum_a p(u_a)+\ell f(0)=
 \frac W\pi\int\epsilon_i-\ell m_*+
 \left[\sum_a\epsilon(u_a)-W\!\int\epsilon_i(x)d(x)dx\right].
 }\end{equation*}
-这是任意带内 $M,\ell$ 的精确等式，把 (4) 微分后代入积分，利用 $K$ 的偶性即可。无论 $B_c$ 与 $B_*$ 的大小次序如何，方括号都有上界 $C/W$。实轴换成 $s=Z(x)$，$\epsilon(x(s))$ 的一阶导数一致有界，其他固定阶为 $P(b)$，后者由卷积微分、(5) 和 $d\ge c_0'$ 得。和中换正部只增，积分在质量胞元外的正部只降上界。至多两个切口胞元以一阶界付 $O(W^{-1})$。整段光滑胞元上，复合中点的和减 $W$ 倍积分等于导数端点差乘 $-1/(24W)$ 加 $O(P(b)/W^2)$。这是逐胞元二阶 Taylor 后对二阶导再用一个一阶和积误差得出的。故该常数不随 $b$ 增长。\par
-下界对 $\ell=0,1$ 同取最靠近 $WN(B_*)$ 的整数 $M$。由 §S.0 的 $2N(B_*)$ 估计，该候选在充分大的固定带中。由 (5) 积分并用 $h$ 一致可积，$|N(B_c)-N(B_*)|=O(1/W)$，于是 $|B_c-B_*|=O(1/(W(1+B_*)))$。将方括号积分截到 $B_c$ 的误差至多 $CW(1+B_*)|B_c-B_*|^2$，因 $\epsilon(B_*)=0$、$\epsilon'$ 有界且 $d\le C(1+B_*)$。在完整质量区间用同一中点公式得下界 $-C/W$。\par
-\subsection*{\color{ink}S.5.1　两个扇区的最大点都在带内}
-令 $\mu$ 为原未归一化热环路径测度，$x=b^2$。在所有有序室颜色 Hilbert 空间的直和中取\par
+This is an exact identity for all $M,\ell$ in the band. It follows by substituting the derivative of (4) into the integral and using that $K$ is even. Regardless of the relative size of $B_c$ and $B_*$, the bracket has the upper bound $C/W$. Change the real variable to $s=Z(x)$. The first derivative of $\epsilon(x(s))$ is uniformly bounded, and the derivatives of other fixed orders are $P(b)$. The latter follows from differentiation of the convolution, (5) and $d\ge c_0'$. Replacing the terms of the sum by their positive parts only increases it, and the positive part of the integral outside the mass cells only decreases the upper bound. At most two cut cells cost $O(W^{-1})$ by the first-order bound. On the complete smooth cells, the composite midpoint sum minus $W$ times the integral equals the difference of the endpoint derivatives times $-1/(24W)$ plus $O(P(b)/W^2)$. This is obtained by a second-order Taylor expansion on each cell, followed by one more application of the first-order quadrature error to the second derivative. Hence this constant does not grow with $b$.\par
+For the lower bound, for both $\ell=0,1$ take the integer $M$ closest to $WN(B_*)$. By the estimate for $2N(B_*)$ in §S.0, this candidate lies in a sufficiently large fixed band. Integrating (5) and using the uniform integrability of $h$, we get $|N(B_c)-N(B_*)|=O(1/W)$, and hence $|B_c-B_*|=O(1/(W(1+B_*)))$. Truncating the integral in the bracket at $B_c$ produces an error of at most $CW(1+B_*)|B_c-B_*|^2$, because $\epsilon(B_*)=0$, $\epsilon'$ is bounded and $d\le C(1+B_*)$. On the complete mass interval the same midpoint formula gives the lower bound $-C/W$.\par
+\subsection*{\color{ink}S.5.1 The maximizers of both sectors lie in the band}
+Let $\mu$ be the original unnormalized heat-loop path measure and $x=b^2$. In the direct sum over all color Hilbert spaces on ordered chambers take\par
 \begin{equation*}\displayfit{.994}{%
 v_x(\omega)_n(X,A)=x^{n/2}\prod_{i=1}^n G_{A_i}(\omega(X_i)),
 \qquad \|v_x(\omega)\|^2=e^{xW}.
 }\end{equation*}
-令 $L_x f=\int v_x(\omega) f(\omega)d\mu(\omega)$，这是 Hilbert–Schmidt 算子。整体相位不变给 $L_xL_x^*=\bigoplus_n T_n(x)$，非对角粒子数块恰为零。记 $\tau(x)=\max_n\|T_n(x)\|$。于是 $\Gamma_x=L_x^*L_x$ 在路径空间有范数 $\tau(x)$，其核是\par
+Let $L_x f=\int v_x(\omega) f(\omega)d\mu(\omega)$, which is a Hilbert–Schmidt operator. Invariance under a global phase gives $L_xL_x^*=\bigoplus_n T_n(x)$, with the off-diagonal particle-number blocks exactly zero. Write $\tau(x)=\max_n\|T_n(x)\|$. Then $\Gamma_x=L_x^*L_x$ has norm $\tau(x)$ on path space, and its kernel is\par
 \begin{equation*}\displayfit{.994}{%
 \langle v_x(\omega),v_x(\omega')\rangle
 =\exp\!\left(x\int_0^W\overline{G(\omega(y))}\cdot G(\omega'(y))\,dy\right).
 }\end{equation*}
-任意 $y>0$，$Vf(\omega)=f(\omega)e^{-yW/2}v_y(\omega)$ 为等距嵌入，故\par
+For every $y>0$, $Vf(\omega)=f(\omega)e^{-yW/2}v_y(\omega)$ is an isometric embedding, so\par
 \begin{equation*}\displayfit{.855}{%
 e^{-yW}\Gamma_{x+y}=V^*(\Gamma_x\otimes I)V,\qquad
 (1+y/x)^n\|T_n(x)\|\le e^{yW}\tau(x).
 }\tag{11}\end{equation*}
-第一式直接逐核计算，第二式用每个粒子块按 $x^n$ 缩放。对全体最大点令 $y\downarrow0$，得 $n/W\le x$。这一步只用热环给出的 Gram 核和常对角，不需实核逐点非负，也不改变几何参数或热环。\par
-由 §P.2.6，边界值零且 $\partial_b\epsilon=(4\pi/b)\rho_{B_*}$，故 $\mathcal P'(b)=4N(B_*)/b=2b+O(1)$，从而 $\mathcal P(b)=b^2+O(b)$。两个奇偶中央候选取 $M$ 为 $WN(B_*)$ 的最近整数，上段的下界已给\par
+The first formula follows by direct computation of the kernels, and the second uses the scaling of each particle block by $x^n$. Letting $y\downarrow0$ for an unrestricted maximizer gives $n/W\le x$. This step uses only the Gram kernel given by the heat loop and its constant diagonal. It does not require pointwise nonnegativity of the real kernel, and it does not change the geometric parameters or the heat loop.\par
+By §P.2.6 the boundary value is zero and $\partial_b\epsilon=(4\pi/b)\rho_{B_*}$, so $\mathcal P'(b)=4N(B_*)/b=2b+O(1)$ and hence $\mathcal P(b)=b^2+O(b)$. For the two parity central candidates take $M$ to be the nearest integer to $WN(B_*)$. The lower bound of the preceding subsection has already given\par
 \begin{equation*}\displayfit{.855}{%
 \log\tau_\ell\ge W\mathcal P(b)-\ell m_*-C/W.
 }\tag{12}\end{equation*}
-另一方面 $\operatorname{Tr}T_n=Z_{\rm row}(xW)^n/n!$，$Z_{\rm row}=O(1)$。若 $n\le xW/2$，由 $n!\ge(n/e)^n$ 得\par
-$\log\|T_n\|\le O(1)+ xW(1+\log2)/2$，$n=0$ 亦然。这与 (12) 冲突，故两奇偶最大点都满足 §S.0 的粒子带的下端。\par
-全体最大点由 (11) 满足 §S.0 的粒子带的上端，因此用本节已证的带内上界得 $\log\tau(x)\le W\mathcal P(b)+C/W$。与 (12) 比较，$\log(\tau(x)/\tau_\ell)\le m_*+2C/W=o(1)$。再在 (11) 取 $y=b$，对任一奇偶最大点有\par
+On the other hand, $\operatorname{Tr}T_n=Z_{\rm row}(xW)^n/n!$ and $Z_{\rm row}=O(1)$. If $n\le xW/2$, then $n!\ge(n/e)^n$ gives\par
+$\log\|T_n\|\le O(1)+ xW(1+\log2)/2$, also for $n=0$. This contradicts (12), so the maximizers of both parities satisfy the lower end of the particle band of §S.0.\par
+By (11) an unrestricted maximizer satisfies the upper end of the particle band of §S.0. The upper bound within the band already proved in this section therefore gives $\log\tau(x)\le W\mathcal P(b)+C/W$. Comparison with (12) gives $\log(\tau(x)/\tau_\ell)\le m_*+2C/W=o(1)$. Taking $y=b$ in (11), for a maximizer of either parity we have\par
 \begin{equation*}\displayfit{.994}{%
 n\log(1+1/b)\le bW+o(1),\qquad n/W\le b^2+b/2+O(1).
 }\end{equation*}
-故两个最大点全落在 §S.0 的粒子带，分别应用本节的上、下界，便得\par
+Hence the maximizers of both parities all lie in the particle band of §S.0. Applying the upper and lower bounds of this section to each, we obtain\par
 \begin{equation*}\displayfit{.994}{%
 \log\tau_\ell=W\mathcal P(b)-\ell m_*+O(W^{-1}),\qquad
 \log\tau_0-\log\tau_1=m_*+O(W^{-1}).
 }\end{equation*}
-常数与 $b$ 无关。由于 $Wm_*\asymp(\log b)^{D_0}\to\infty$，这证明了 §S.0 的定理。\par
-\subsection*{\color{ink}S.5.2　方法出处}
-文献 [EST]（arXiv:0811.0844v1，2008 年 11 月 5 日）§3 (35)–(38) 给出相应的自旋一接触 Bethe 方程和形式配对。该文在 (40) 前略去串偏差。这里从去掉自项的方程重算量子数和真根，不假设根串的完备性。中心的半整数平移与其 (45) 一致。\par
-热环与可积接触谱结合的思路、直线热核和强耦合判别的框架参照文献 [O4] §§6.1–6.7。这里对三色体系给出相应交换表、允许的轮廓移动、有限圆上双辅助根的消奇、基态判别及热标签的逐项估计。\par
+The constants are independent of $b$. Since $Wm_*\asymp(\log b)^{D_0}\to\infty$, this proves the theorem of §S.0.\par
+\subsection*{\color{ink}S.5.2 Sources of the methods}
+Reference [EST] (arXiv:0811.0844v1, November 5, 2008), §3 (35)–(38), gives the corresponding spin-one contact Bethe equations and the formal pairing. That paper neglects the string deviations before (40). Here we recompute the quantum numbers and the actual roots from the equations with the self-terms removed, without assuming completeness of the root strings. The half-integer shift of the centers agrees with its (45).\par
+The idea of combining the heat loop with an integrable contact spectrum, and the framework of the line heat kernel and the strong-coupling criterion, follow [O4] §§6.1–6.7. For the three-color system we give here the corresponding exchange table, the admissible contour moves, the removal of the singularities from the two auxiliary roots on a finite circle, the ground-state identification and the term-by-term estimates over the heat labels.\par

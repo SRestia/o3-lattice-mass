@@ -100,7 +100,7 @@ For each color at its current shape, start from the corresponding bare scalar ke
 $$
  K^+=I-Q(K+Q^*Q)^{-1}Q^* .
 $$
-Here $Q$ denotes the centered nonnegative block average of [Appendix D](附录D-自由核.md) §1, as in [O3] (3.2). When the shape changes, recompute the entire free recursion at the new shape. Split each color's quadratic form into a direct difference $\sqrt{c_0}\,d$ and the remaining square rows $X_{2,e}$. The latter may have several components. Truncate them to a finite stencil and correct their response to constant slopes. The spherical input uses signed transport, and the real input is $\sqrt\chi\,u$. Take $0<d_0<c_0/16$ and set
+Here $Q$ denotes the centered nonnegative block average of [Appendix D](appendix-D.md) §1, as in [O3] (3.2). When the shape changes, recompute the entire free recursion at the new shape. Split each color's quadratic form into a direct difference $\sqrt{c_0}\,d$ and the remaining square rows $X_{2,e}$. The latter may have several components. Truncate them to a finite stencil and correct their response to constant slopes. The spherical input uses signed transport, and the real input is $\sqrt\chi\,u$. Take $0<d_0<c_0/16$ and set
 $$
  h_e=|\nabla_e q|^2+\chi u_e^2,\qquad
  S_j(e)=
@@ -113,7 +113,7 @@ If every $f$ in the second row's finite stencil and its transport paths satisfie
 $$
  E^{\rm num}_{\bf a}=B\sum_e\{S_j(e)+m_e|X_{2,e}|^2/2\}.
 $$
-For a heat-strip row involving both endpoints, apply the same activation condition at the strip center. For the row decompositions, paths and cutoff radii see Appendix D §§3–6, [Appendix E](附录E-球面热条.md) §§2 and 6, and [Appendix K](附录K-局部积分与预测.md) §1.
+For a heat-strip row involving both endpoints, apply the same activation condition at the strip center. For the row decompositions, paths and cutoff radii see Appendix D §§3–6, [Appendix E](appendix-E.md) §§2 and 6, and [Appendix K](appendix-K.md) §1.
 
 Each local term below has an anchor, a full support and a positive integer $s_X$. Record the support by balls of radius $O(M)$ and connecting paths, including all data read, edge integers, transport paths, positive and negative queries for marks, covariance windows and masks. We call $s_X$ the load. The record has at most $CM^2s_X$ sites and total length at most $CMs_X$ for the connections between centers. Write $n_*$ for the shortest period. We call all terms of load $\ge c_{\rm w}n_*/M$ winding terms, using the record before folding. All other terms lift uniquely to the covering lattice once anchored. The indicator $1_X$ of a graph requires all its designated edges to be unmarked. Extend the local function smoothly in the fixed chart $r_e<4t_j$ and set the whole product to zero off the graph. Continue the real coordinate within the chart.
 
@@ -176,7 +176,7 @@ $$
 $$
 The four stiffnesses, canonical coefficients, new phase coefficient and volume constant per site are independent of the periods and seam. The initial heat-loop constant per site is $br-3\log(b^{-1/2})+V_{\rm init}+O_L(1/b)$. Each subsequent output site contributes $3(L^2-1)\log g+V_{L,h}+O_L(J^{-1})$ in addition to the propagated constant. Both zeroth-order functions satisfy uniform Lipschitz bounds in the shapes, the conversion of real units and the normalization ratios.
 
-**Observation.** Use the weights of [Appendix G](附录G-普通轨道与自旋谱.md) (G1), denoted by $Q$. In a flat block take the real mean and normalized spherical mean in a common lift. If the latter mean before normalization has norm below $1/2$, choose a constituent spin according to $Q$. In a nonflat block choose a constituent point minimizing the $Q$-weighted sum of quotient distances to all points, splitting ties equally. At the chosen target apply the spherical chord kernel (G1) and an independent real Gaussian of variance $(B\chi)^{-1}$ in the lift, then convert units by $T$ and reduce to the fundamental domain. When the union of two blocks is flat, fit the coarse edge integer using the common lift. Otherwise minimize the output quotient distance, splitting ties equally. Appendix K §1 details the tree-coordinate bijection, seam and output Jacobian. Each step simply inserts a probability kernel, so integration preserves the partition function.
+**Observation.** Use the weights of [Appendix G](appendix-G.md) (G1), denoted by $Q$. In a flat block take the real mean and normalized spherical mean in a common lift. If the latter mean before normalization has norm below $1/2$, choose a constituent spin according to $Q$. In a nonflat block choose a constituent point minimizing the $Q$-weighted sum of quotient distances to all points, splitting ties equally. At the chosen target apply the spherical chord kernel (G1) and an independent real Gaussian of variance $(B\chi)^{-1}$ in the lift, then convert units by $T$ and reduce to the fundamental domain. When the union of two blocks is flat, fit the coarse edge integer using the common lift. Otherwise minimize the output quotient distance, splitting ties equally. Appendix K §1 details the tree-coordinate bijection, seam and output Jacobian. Each step simply inserts a probability kernel, so integration preserves the partition function.
 
 ### 2.3 Proof of Proposition 2
 
@@ -195,11 +195,11 @@ In Appendix E §§1–4, the endpoints first determine which heat-strip rows to 
 
 Tree differences and one observation displacement per block control the frozen integral. Sum the remaining edge integers using (K8). Within one component, simultaneously fix the physical values at all sites read by hard tests, leaving the hard weights themselves undifferentiated. Equation (K10) gives the density derivative for this single change of variables. A single Gaussian tilt for the normal square residuals, the ratio chains and the original set of failures gives (K11). For a list adjacent to output curvature, there is at least one actual fine-curvature witness with a corresponding old owner. Retaining that owner's restricted bound and the new factor in (K9) gives (K12). In the separate difference estimate we can set the reference value of this branch to zero and use $e^{-F_h}\le L^{-h}$ without multiplying by another old difference. Thus arbitrarily large old phases never enter the difference estimate.
 
-**Connected decomposition and extraction of low orders.** [Appendix C](附录C-积分与重组.md) §§C.1–C.4 first justifies interchanging the sum over choices with integration in finite volume. Marginals are factored only when their full supports are disjoint. We take the connected logarithm only of the background with empty lists and expand with a minus sign the background terms forbidden by forced components. Sections C.5–C.7 treat the enlargement of masks, corrections and restoration of clipped terms. Each regrouping retains all original lists, avoiding division by the signed sum $\Xi$.
+**Connected decomposition and extraction of low orders.** [Appendix C](appendix-C.md) §§C.1–C.4 first justifies interchanging the sum over choices with integration in finite volume. Marginals are factored only when their full supports are disjoint. We take the connected logarithm only of the background with empty lists and expand with a minus sign the background terms forbidden by forced components. Sections C.5–C.7 treat the enlargement of masks, corrections and restoration of clipped terms. Each regrouping retains all original lists, avoiding division by the signed sum $\Xi$.
 
-[Appendix A](附录A-规范槽与收缩.md) §§1–3 shows that reflections permute the original table with its probabilities. Grouping uses the same integer anchor on the current lattice. First transfer the images to a common good graph and use Appendix C to reattach the differences at the marks encountered. Only then take derivative norms. Symmetry and the four stiffness corrections ensure that each new remainder satisfies (A7). At the next step, approximate the conditional prediction for an isolated old remainder at its own fine anchor by a constant plus a linear function. The constant, linear and affine quadratic contributions vanish. The nonaffine cross terms of the second variation gain at least $L^{-3}$, and the odd moments of centered noise at low orders vanish. By (A11)–(A16), including the exponential tail at large loads, one counts only $L^2$ fine anchors per coarse anchor, leaving $C_{\rm iso}/L+o_H(1)$. Here $C_{\rm iso}$ is fixed before $L$.
+[Appendix A](appendix-A.md) §§1–3 shows that reflections permute the original table with its probabilities. Grouping uses the same integer anchor on the current lattice. First transfer the images to a common good graph and use Appendix C to reattach the differences at the marks encountered. Only then take derivative norms. Symmetry and the four stiffness corrections ensure that each new remainder satisfies (A7). At the next step, approximate the conditional prediction for an isolated old remainder at its own fine anchor by a constant plus a linear function. The constant, linear and affine quadratic contributions vanish. The nonaffine cross terms of the second variation gain at least $L^{-3}$, and the odd moments of centered noise at low orders vanish. By (A11)–(A16), including the exponential tail at large loads, one counts only $L^2$ fine anchors per coarse anchor, leaving $C_{\rm iso}/L+o_H(1)$. Here $C_{\rm iso}$ is fixed before $L$.
 
-Appendix A §§5–6 treats the remaining graphs. A connected Wick graph with $v$ positive-order vertices has at least $v-1$ pairings between vertices. Thus the residual prefactor has degree at most one in $B$, and through fourth order we obtain exactly (2.2) and the lower-order extractions. The linear response of each leg gives $C/L$. The affine cancellation at a common anchor gains a further order for quadratic terms. Combining the finite-order terms with the tree remainder gives (A24)–(A27). [Appendix B](附录B-有限环与体相.md) §B.2 proves termwise equality of the local and bulk expressions on short records. Equation (9) controls the total weight of long records. Equation (12) applies to every bulk term of load $s\ge w$, including terms with counterparts on the torus. Here $w$ is the load threshold of Appendix B. First add the low-order part to the common coefficients and then fold back a bounded term with a minus sign along the original path. Both this counterterm and the actual long term retain their provenance and lower bound on the load. Equations (16)–(18) separately control the coefficient errors in replacing the computational windows by the full kernels. Hence the low-order extractions coincide for both time lengths and both seams.
+Appendix A §§5–6 treats the remaining graphs. A connected Wick graph with $v$ positive-order vertices has at least $v-1$ pairings between vertices. Thus the residual prefactor has degree at most one in $B$, and through fourth order we obtain exactly (2.2) and the lower-order extractions. The linear response of each leg gives $C/L$. The affine cancellation at a common anchor gains a further order for quadratic terms. Combining the finite-order terms with the tree remainder gives (A24)–(A27). [Appendix B](appendix-B.md) §B.2 proves termwise equality of the local and bulk expressions on short records. Equation (9) controls the total weight of long records. Equation (12) applies to every bulk term of load $s\ge w$, including terms with counterparts on the torus. Here $w$ is the load threshold of Appendix B. First add the low-order part to the common coefficients and then fold back a bounded term with a minus sign along the original path. Both this counterterm and the actual long term retain their provenance and lower bound on the load. Equations (16)–(18) separately control the coefficient errors in replacing the computational windows by the full kernels. Hence the low-order extractions coincide for both time lengths and both seams.
 
 **Closing the estimates.** Write $D_T=\operatorname{diag}(1,1,T^2,T^2)$. The preliminary and final stiffnesses are
 $$
@@ -287,7 +287,7 @@ Here $C_L$ absorbs the fixed $\rho$ and $D=D(L,\rho)$. No continuous choice of s
 
 ### 4.3 Two seams and two time lengths
 
-At the final level (IV) makes the unbounded direct tails identical. The remaining difference of exponents and the difference of covering sums at a given site are $O_H(wt e^{-c_H\beta})$ and $O_H(e^{-c_H\beta})$, respectively. This uses $N\asymp\beta$ and the exponential moments of the active rows. [Appendix T](附录T-终层与两种时长.md) §§T.2–T.6 gives the following integral comparisons.
+At the final level (IV) makes the unbounded direct tails identical. The remaining difference of exponents and the difference of covering sums at a given site are $O_H(wt e^{-c_H\beta})$ and $O_H(e^{-c_H\beta})$, respectively. This uses $N\asymp\beta$ and the exponential moments of the active rows. [Appendix T](appendix-T.md) §§T.2–T.6 gives the following integral comparisons.
 
 * A nonflat plaquette forces at least one restricted list. The product of the restriction factors over the first half of the steps is less than $e^{-c_L\beta^{3/2}(\log\beta)^{P_0}}$, enough to absorb $e^{C_Hwt}$ since $wt=O(\beta^{3/2}(\log\beta)^6)$. The one period of translation left by tree integration also occurs in the reference lower bound.
 * In the flat region the reference law is positive. For both seams we control exponential moments of specified sets of rows by averaging lift shifts at interfaces and reflecting bricks. Fill the connected components of the region above threshold. The spherical extension avoids the antipodes of the boundary curve, and the real lift controls the slope. For covering weights touching these components, first expand the product difference and apply inclusion–exclusion for compatibility. The untreated part remains a complete nonnegative reference sum, so the gain from filling can now be used to bound absolute values. The tree sum costs only $\exp(C_H wt e^{-c_H\beta})-1$. We never divide by $\Xi$.
@@ -313,7 +313,7 @@ $$
  |2\log Z_G(t)-\log Z_G(2t)|\le C(1+\log\beta+w/t)=o(t).
 $$
 
-Let $\tau_\ell$ be the norm of the heat-loop operator of [Appendix P](附录P-极性热环与标量方程.md) §P.1.1 on the direct sum over particle numbers of the indicated parity. Expand the exponential for adjacent rows. Phase conservation on each row fixes the same particle number on all rows, and integration over ordered positions exactly cancels the factorials. Thus $Z_\ell^B$ is the trace of the $n$-th power of this positive trace-class operator. Consequently
+Let $\tau_\ell$ be the norm of the heat-loop operator of [Appendix P](appendix-P.md) §P.1.1 on the direct sum over particle numbers of the indicated parity. Expand the exponential for adjacent rows. Phase conservation on each row fixes the same particle number on all rows, and integration over ordered positions exactly cancels the factorials. Thus $Z_\ell^B$ is the trace of the $n$-th power of this positive trace-class operator. Consequently
 $$
  0\le\log Z_\ell^B(t)-n\log\tau_\ell
  \le 2\log Z_\ell^B(t)-\log Z_\ell^B(2t)=o(t).
@@ -350,7 +350,7 @@ Moreover $\rho_A\ge c$ and $\rho_A\le C(1+A)$, with $\rho_A\ge c\sqrt{1+A}$ with
 
 ### 5.2 From the contact spectrum to the heat trace
 
-Write $d=2M+\ell$ for the particle number, denoted in [Appendix S](附录S-配对谱与热迹.md) by $n$. The target circumference $W_*$ in that appendix is $W$ here. Appendix P §P.1 proves that the heat-loop Gram kernel $T_d$ commutes, in the sense of quadratic forms, at $c=1$ with the contact operator
+Write $d=2M+\ell$ for the particle number, denoted in [Appendix S](appendix-S.md) by $n$. The target circumference $W_*$ in that appendix is $W$ here. Appendix P §P.1 proves that the heat-loop Gram kernel $T_d$ commutes, in the sense of quadratic forms, at $c=1$ with the contact operator
 $$
  H_c=-\sum_{j=1}^d\partial_j^2+2c\sum_{i<j}\delta(X_i-X_j)(2I-3|s\rangle\langle s|)_{ij},
  \qquad s=3^{-1/2}\sum_{a=1}^3 e_a\otimes e_a .
@@ -410,7 +410,7 @@ $$
 
 ## 6 The finite shift of the lattice stiffnesses and proof of the main theorem
 
-We still need the constant term in $b-\beta$. [Appendix H](附录H-有限位移.md) applies the same bulk extraction to a short sequence of observations. Fix the number of steps $s$, separately from the temperature offset of §1. Let $d=L^s$ and take $m$ to be the smallest power of two at least $(\log\beta)^6$. Use a square torus without a seam and with microscopic side $md$, performing only the first $s$ steps. The windows at each level fit within the corresponding period, so the four stiffnesses obtained are exactly those after step $s$ in (IV). At the last level set the real field and integers to zero and perturb the spherical field along a common great circle by $g\eta h$, where $g=\beta^{-1/2}$, $h=\sin(px_i),\cos(px_i)$ and $p=2\pi/m$. Add the two second derivatives of the negative logarithm of the actual density and divide by $g^2m^2p^2$.
+We still need the constant term in $b-\beta$. [Appendix H](appendix-H.md) applies the same bulk extraction to a short sequence of observations. Fix the number of steps $s$, separately from the temperature offset of §1. Let $d=L^s$ and take $m$ to be the smallest power of two at least $(\log\beta)^6$. Use a square torus without a seam and with microscopic side $md$, performing only the first $s$ steps. The windows at each level fit within the corresponding period, so the four stiffnesses obtained are exactly those after step $s$ in (IV). At the last level set the real field and integers to zero and perturb the spherical field along a common great circle by $g\eta h$, where $g=\beta^{-1/2}$, $h=\sin(px_i),\cos(px_i)$ and $p=2\pi/m$. Add the two second derivatives of the negative logarithm of the actual density and divide by $g^2m^2p^2$.
 
 For each model subtract its own bare harmonic response at full momentum in both the retained representation and the microscopic integral. Replacing that response directly by $\beta$ could introduce an error of order $\beta p^2$. Appendix H (H2)–(H4) cancels this term exactly. Changes of observation precision have zero affine contribution. Sections 3–4 of that appendix expand the integral directly in a volume growing as a power of the logarithm, controlling the tails outside the good chart and the third-order remainder inside it. After a common rotation at each level, change variables in the horizontal heat integral by a rotational drift. Summation by parts bounds the linear part of the first-order source by $O_s(p^2)$. The remaining Gaussian terms give the quadratic response to a microscopic unit slope.
 
@@ -445,19 +445,19 @@ This proves (I). We first obtain the logarithmic spin decay rate at fixed temper
 
 First fix the contraction margin according to [O3] (12.3) and (13.7). Next fix the sampling function, support operations, path exponent, local threshold constants (including the observation multiplier $W$ of Appendix K) and parameters of the energy row decomposition. Choose a power of two $L$ satisfying simultaneously the positive completion conditions of Appendix D, the margins in Appendix K, the contraction in Appendix A and the ordinary trajectory requirements of Appendix G. Next take $\max(1/2,L^{-1})<\rho<1$, fix the canonical bounds and comparison weights, and choose $P_0$ greater than twice the largest required fixed window exponent plus 20. Then fix the temperature offset range and the ball radius in §4. Finally increase $H$ to meet all requirements for logarithmic losses, admissibility and comparison at the last level. After fixing $M_*,K_0$ for the square-torus test, take $\beta$ sufficiently large. All constants are chosen in this order.
 
-### 7.1 Index of the eleven appendices (in Chinese)
+### 7.1 Index of the eleven appendices
 
-* [Appendix A. Canonical slots and contraction](附录A-规范槽与收缩.md)
-* [Appendix B. Finite tori and bulk coefficients](附录B-有限环与体相.md)
-* [Appendix C. Integration and regrouping](附录C-积分与重组.md)
-* [Appendix D. Free kernels](附录D-自由核.md)
-* [Appendix E. Spherical heat strips](附录E-球面热条.md)
-* [Appendix G. The ordinary trajectory and the spin spectrum](附录G-普通轨道与自旋谱.md)
-* [Appendix H. The finite shift](附录H-有限位移.md)
-* [Appendix K. Local integration and prediction](附录K-局部积分与预测.md)
-* [Appendix P. The polar heat loop and the scalar equation](附录P-极性热环与标量方程.md)
-* [Appendix S. The paired spectrum and the heat trace](附录S-配对谱与热迹.md)
-* [Appendix T. The final level and two time lengths](附录T-终层与两种时长.md)
+* [Appendix A. Canonical slots and contraction](appendix-A.md)
+* [Appendix B. Finite tori and bulk coefficients](appendix-B.md)
+* [Appendix C. Integration and regrouping](appendix-C.md)
+* [Appendix D. Free kernels](appendix-D.md)
+* [Appendix E. Spherical heat strips](appendix-E.md)
+* [Appendix G. The ordinary trajectory and the spin spectrum](appendix-G.md)
+* [Appendix H. The finite shift](appendix-H.md)
+* [Appendix K. Local integration and prediction](appendix-K.md)
+* [Appendix P. The polar heat loop and the scalar equation](appendix-P.md)
+* [Appendix S. The paired spectrum and the heat trace](appendix-S.md)
+* [Appendix T. The final level and two time lengths](appendix-T.md)
 
 ### 7.2 References and results used
 

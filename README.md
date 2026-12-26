@@ -22,9 +22,9 @@ The constant is the Hasenfratz–Maggiore–Niedermayer prediction $m/\Lambda_{\
 
 This paper proves the O(3) prefactor for the lattice spin correlation, with relative error tending to zero.
 
-[Zenodo (DOI 10.5281/zenodo.25465303)](https://doi.org/10.5281/zenodo.25465303) · [Paper (PDF)](paper/o3-lattice-mass.pdf) · [English main text (Markdown)](manuscript/main-en.md) · [Chinese sources and appendices](manuscript/) · [Verification record](verification/README.md)
+[Zenodo (DOI 10.5281/zenodo.25665905)](https://doi.org/10.5281/zenodo.25665905) · [Paper (PDF)](paper/o3-lattice-mass.pdf) · [Manuscript (Markdown)](manuscript/main.md) · [Chinese original](manuscript/zh/) · [Verification record](verification/README.md)
 
-The main text is in English, and the PDF also includes its Chinese original. The eleven appendices are in Chinese.
+The paper and its eleven appendices are in English. Version 1.1 (27 December 2026) translates the appendices, which were in Chinese in version 1.0. The mathematics is unchanged, and the Chinese original is kept in [`manuscript/zh/`](manuscript/zh/).
 
 ## Dependence on the OpenAI preprints
 
@@ -83,18 +83,18 @@ In our project this problem is rated **110/120, layer 6-medium**. The score rate
 | | Contribution |
 |---|---|
 | **Shuo Zhang** (author, [ORCID 0009-0001-3612-7703](https://orcid.org/0009-0001-3612-7703)) | Selected the problem, designed the research process and its acceptance standards, and made the strategic decisions |
-| **GPT** (OpenAI; GPT-6.3 Astra) | Found the route and wrote the proof, the paper, the revisions and the English translation |
-| **Claude** (Anthropic; Opus 5.5) | Independent review of each version, including the final review; prior-art search; release |
+| **GPT** (OpenAI; GPT-6.3 Astra) | Found the route and wrote the proof, the paper, the revisions and the English main text |
+| **Claude** (Anthropic; Opus 5.5) | Independent review of each version, including the final review; prior-art search; English translation of the appendices; release |
 | **GPT-6.3 Astra** (OpenAI) | Independent pre-release prior-art search |
 | **Gemini** (Google) | Problem screening; independent pre-release prior-art search |
 
 ## How to cite
 
-Shuo Zhang, *Low-temperature asymptotics of the exponential mass in the square-lattice O(3) model*, preprint, version 1.0, Zenodo, 2026. [doi:10.5281/zenodo.25465303](https://doi.org/10.5281/zenodo.25465303) (all versions: [doi:10.5281/zenodo.25465302](https://doi.org/10.5281/zenodo.25465302)).
+Shuo Zhang, *Low-temperature asymptotics of the exponential mass in the square-lattice O(3) model*, preprint, version 1.1, Zenodo, 2026. [doi:10.5281/zenodo.25665905](https://doi.org/10.5281/zenodo.25665905) (all versions: [doi:10.5281/zenodo.25465302](https://doi.org/10.5281/zenodo.25465302)).
 
 ## Building the PDF
 
-The Markdown sources in `manuscript/` are converted to LaTeX by `paper/build.py`. Compile the result twice with XeLaTeX. The xeCJK package and a CJK font such as SimSun are required.
+The Markdown sources in `manuscript/` are converted to LaTeX by `paper/build.py`. Compile the result twice with XeLaTeX.
 
     cd paper
     python build.py

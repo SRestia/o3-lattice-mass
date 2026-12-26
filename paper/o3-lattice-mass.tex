@@ -1,11 +1,7 @@
 \documentclass[11pt,a4paper]{article}
-\usepackage{xeCJK,amsmath,amssymb,graphicx,booktabs,geometry,fancyhdr,xcolor}
+\usepackage{fontspec,amsmath,amssymb,graphicx,booktabs,geometry,fancyhdr,xcolor}
 \usepackage[unicode,bookmarksopen=true,bookmarksopenlevel=0]{hyperref}
 \geometry{left=23mm,right=23mm,top=25mm,bottom=24mm,headheight=16pt}
-\IfFontExistsTF{SimSun}{\setCJKmainfont[BoldFont=SimHei]{SimSun}}{\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}}
-
-
-\xeCJKsetup{CJKmath=true}
 \providecommand{\mathscr}{\mathcal}
 \definecolor{ink}{HTML}{142F43}
 \definecolor{sea}{HTML}{006862}
@@ -26,7 +22,7 @@
 \newcommand{\partstart}[3]{\clearpage\phantomsection\hypertarget{#1}{}\label{entry#1}\pdfbookmark[0]{#2}{part#1}\markboth{#2}{}\noindent{\color{sea}\sffamily\bfseries #2}\par\medskip{\LARGE\bfseries\color{ink}#3\par}\medskip}
 \begin{document}
 \thispagestyle{empty}
-{\color{sea}\sffamily\bfseries MATHEMATICAL PHYSICS\hfill PREPRINT \quad 21 DECEMBER 2026}\par
+{\color{sea}\sffamily\bfseries MATHEMATICAL PHYSICS\hfill PREPRINT \quad 27 DECEMBER 2026 (V1.1)}\par
 \vspace{2mm}{\color{sea}\hrule height .9pt}\vspace{8mm}
 {\fontsize{21}{26}\selectfont\raggedright\bfseries\color{ink}Low-temperature asymptotics of the\\exponential mass in the\\square-lattice \(O(3)\) model\par}
 \vspace{4mm}
@@ -41,13 +37,12 @@ The coefficient is the physical prediction of Hasenfratz, Maggiore and Niedermay
 \medskip
 \textbf{Dependencies.} The argument uses specified results from the OpenAI preprints [O3], [Pole] and [Sharp], and develops the comparison method of [O4] for three components. The cited results have not been independently re-proved here. See Section 7.2 for the versions and scope of use.\par
 \medskip
-\textbf{AI assistance.} Shuo Zhang directed the project and made the research and publication decisions. OpenAI GPT models developed and wrote the argument. Anthropic Claude models reviewed the manuscript in separate sessions. This is an AI-assisted preprint. Internal checks do not constitute external peer review or formal verification.\par
+\textbf{AI assistance.} Shuo Zhang directed the project and made the research and publication decisions. OpenAI GPT models developed and wrote the argument. Anthropic Claude models reviewed the manuscript in separate sessions and translated the appendices from Chinese into English. This is an AI-assisted preprint. Internal checks do not constitute external peer review or formal verification.\par
 \vfill
-{\small\color{ink}Version 1.0\quad\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}\hfill\href{https://github.com/SRestia/o3-lattice-mass}{github.com/SRestia/o3-lattice-mass}}
+{\small\color{ink}Version 1.1\quad\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}\hfill\href{https://github.com/SRestia/o3-lattice-mass}{github.com/SRestia/o3-lattice-mass}}
 
 \clearpage\markboth{Contents}{}\section*{Contents}
-\noindent\hyperlink{main}{\makebox[2.8em][l]{\textbf{1--7}}Main text (English)}\dotfill\pageref{entrymain}\par
-\noindent\hyperlink{zh}{\makebox[2.8em][l]{\textbf{zh}}Main text, Chinese original}\dotfill\pageref{entryzh}\par
+\noindent\hyperlink{main}{\makebox[2.8em][l]{\textbf{1--7}}Main text}\dotfill\pageref{entrymain}\par
 \noindent\hyperlink{A}{\makebox[2.8em][l]{\textbf{A}}Reflection and contraction}\dotfill\pageref{entryA}\par
 \noindent\hyperlink{B}{\makebox[2.8em][l]{\textbf{B}}Finite rings and the bulk}\dotfill\pageref{entryB}\par
 \noindent\hyperlink{C}{\makebox[2.8em][l]{\textbf{C}}Integration and regrouping}\dotfill\pageref{entryC}\par
@@ -60,7 +55,6 @@ The coefficient is the physical prediction of Hasenfratz, Maggiore and Niedermay
 \noindent\hyperlink{S}{\makebox[2.8em][l]{\textbf{S}}Paired spectrum}\dotfill\pageref{entryS}\par
 \noindent\hyperlink{T}{\makebox[2.8em][l]{\textbf{T}}Terminal comparison}\dotfill\pageref{entryT}\par
 \input{tex/main}
-\input{tex/zh}
 \input{tex/A}
 \input{tex/B}
 \input{tex/C}
