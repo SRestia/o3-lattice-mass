@@ -2,6 +2,8 @@
 
 **Status:** complete proof with a verification record. Not peer reviewed. The proof depends on results from unrefereed OpenAI preprints (see below).
 
+> [Project difficulty · v2](https://github.com/SRestia/ai-for-math-research/blob/main/docs/scoring-v2.md)　 6-medium ── **114.2** ── 6-high　 ·　 Near the 114 boundary · filed under **6-high**
+
 Consider the nearest-neighbour classical Heisenberg model on the square lattice: spins $q_x\in S^2$, zero field, Gibbs weight $\exp(\beta\sum_{\langle x,y\rangle}q_x\cdot q_y)$ with each bond counted once. Let $\langle\cdot\rangle_\beta$ be the periodic thermodynamic limit state; the free-boundary limit in square boxes gives the same state. Write
 
 $$
@@ -64,6 +66,14 @@ Until it has been independently refereed, please read this as a carefully checke
 4. **Finite shift (§6).** A low-frequency test fixes $\beta-b=\tfrac14-(1+\tfrac12\log2)/(2\pi)+o(1)$, which survives in the prefactor. Substituting it gives the constant above.
 
 ## Difficulty in our project
+
+**[v2 · S17](https://github.com/SRestia/ai-for-math-research/blob/main/docs/scoring-v2.md#收藏册怎样读) · 2026-12-30**　**114.2 · 6-high** · Claude 114.2 · GPT 114.2. Within two points of the 114 boundary.
+
+The separate catalogue card A2-30 gives 113.2, just below the same boundary. [Both records](https://github.com/SRestia/ai-for-math-research/blob/main/docs/scoring-v2.md#同题多卡) are retained. The paper underwent three rounds of internal review and a revision check. Some checks were structural, and three external inputs are unrefereed preprints. This rating update involved no new proof review. See the [verification record](verification/README.md).
+
+The rating estimates the difficulty of the full original problem before a solution. It does not certify the proof or establish priority. Scores on the two scales are not directly comparable.
+
+### Original rating and scale (v1, historical)
 
 In our project this problem is rated **110/120, layer 6-medium**. The score rates the problem itself, the exact low-temperature mass of the lattice O(3) model predicted in 1990, as it stood before it was solved. By the rule below it is not lowered because OpenAI's recent O(3) and O(4) preprints supply inputs and methods.
 
